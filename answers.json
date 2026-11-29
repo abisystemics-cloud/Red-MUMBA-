@@ -1,18 +1,18 @@
 {
- "answered_at": "2026-11-28T23:41:43Z",
+ "answered_at": "2026-11-29T23:41:00Z",
  "answers": {
   "risk_check": {
-   "level": "elevated",
-   "summary": "Le stablecoin USD1 de World Liberty est brièvement descendu à 94 cents (28/11 vers 07:00 UTC) avant de repasser au-dessus de 0,99, après un effondrement de moitié du jeton WLFI en 90 minutes. Le bitcoin (~59 200 $) reste à moins de 1 000 $ de son plus bas de juin, huitième jour de sorties des ETF, Fear & Greed à 10 ; aucune panne d'Hyperliquid ni piratage d'exchange majeur relevés.",
+   "level": "none",
+   "summary": "Aucun événement grave nouveau trouvé avec une source fiable et datée des dernières 24 heures (pas de panne d'Hyperliquid, de piratage d'exchange majeur ni de choc réglementaire relevés). Le léger décrochage du stablecoin USD1 du 28/11 était déjà signalé hier et rétabli selon la source citée.",
    "sources": [
     "https://thecryptodesk.substack.com/p/the-crypto-desk-saturday-28-november"
    ]
   },
   "keel_status": {
-   "return_pct": 0.31,
+   "return_pct": -0.14,
    "max_dd_pct": 1.68,
-   "days": 16,
-   "note": "Paper run actif depuis le 13/11 (16 évaluations, Sharpe 0,69, 175 trades, frais 3,7 $, perte réalisée -47 $ compensée par les positions ouvertes). 52 % des ordres des 7 derniers jours refusés sous le minimum de 10 $ ; graduation Keel : âge 15/21 jours et évaluations 16/20 non atteints, parité et drawdown OK."
+   "days": 17,
+   "note": "Paper run actif depuis le 13/11 (17 évaluations, Sharpe -0,22, 182 trades, frais 3,85 $, perte réalisée -51,7 $). 55 % des ordres des 7 derniers jours refusés sous le minimum de 10 $ ; graduation Keel non atteinte (âge 16/21 jours, évaluations 17/20), parité et drawdown OK."
   }
  }
 }
