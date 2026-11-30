@@ -1,18 +1,18 @@
 {
- "answered_at": "2026-11-29T23:41:00Z",
+ "answered_at": "2026-11-30T23:41:04Z",
  "answers": {
   "risk_check": {
    "level": "none",
-   "summary": "Aucun événement grave nouveau trouvé avec une source fiable et datée des dernières 24 heures (pas de panne d'Hyperliquid, de piratage d'exchange majeur ni de choc réglementaire relevés). Le léger décrochage du stablecoin USD1 du 28/11 était déjà signalé hier et rétabli selon la source citée.",
+   "summary": "Aucun événement grave daté des dernières 24 heures trouvé (les piratages et pannes remontés par la recherche datent d'avant). Dans le doute sans source fiable et datée, niveau none.",
    "sources": [
-    "https://thecryptodesk.substack.com/p/the-crypto-desk-saturday-28-november"
+    "https://www.theblock.co/newsletters/the-daily/2026-10-30-binance-hack-polymarket-more-crypto-news-432181"
    ]
   },
   "keel_status": {
-   "return_pct": -0.14,
-   "max_dd_pct": 1.68,
-   "days": 17,
-   "note": "Paper run actif depuis le 13/11 (17 évaluations, Sharpe -0,22, 182 trades, frais 3,85 $, perte réalisée -51,7 $). 55 % des ordres des 7 derniers jours refusés sous le minimum de 10 $ ; graduation Keel non atteinte (âge 16/21 jours, évaluations 17/20), parité et drawdown OK."
+   "return_pct": -2.01,
+   "max_dd_pct": 3.22,
+   "days": 18,
+   "note": "Paper depuis le 13/11, 18 evaluations, net -53 $ sur 1000 $ simules, Sharpe -3.04. 52 % des ordres refuses (< 10 $ minimum) sur 7 jours."
   }
  }
 }
