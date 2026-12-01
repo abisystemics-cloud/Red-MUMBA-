@@ -1,18 +1,18 @@
 {
- "answered_at": "2026-11-30T23:41:04Z",
+ "answered_at": "2026-12-01T23:41:51Z",
  "answers": {
   "risk_check": {
    "level": "none",
-   "summary": "Aucun événement grave daté des dernières 24 heures trouvé (les piratages et pannes remontés par la recherche datent d'avant). Dans le doute sans source fiable et datée, niveau none.",
+   "summary": "Aucun événement grave daté des dernières 24 heures trouvé (piratage d'exchange, panne ou exploit d'Hyperliquid, décrochage de stablecoin, choc réglementaire, escalade militaire majeure) ; les résultats de recherche portaient sur des incidents plus anciens.",
    "sources": [
-    "https://www.theblock.co/newsletters/the-daily/2026-10-30-binance-hack-polymarket-more-crypto-news-432181"
+    "https://decrypt.co/382225/morning-minute-binances-6-4b-hack-overshadows-hyperliquids-biggest-day?amp=1"
    ]
   },
   "keel_status": {
-   "return_pct": -2.01,
-   "max_dd_pct": 3.22,
-   "days": 18,
-   "note": "Paper depuis le 13/11, 18 evaluations, net -53 $ sur 1000 $ simules, Sharpe -3.04. 52 % des ordres refuses (< 10 $ minimum) sur 7 jours."
+   "return_pct": -2.68,
+   "max_dd_pct": 3.88,
+   "days": 19,
+   "note": "Paper simulé, 1 000 $, 19 évaluations sur 18 jours ; 51 % des ordres récents refusés (< 10 $ minimum Hyperliquid), dont 19 sorties ; frais 4,46 $."
   }
  }
 }
