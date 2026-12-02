@@ -1,18 +1,1 @@
-{
- "answered_at": "2026-12-01T23:41:51Z",
- "answers": {
-  "risk_check": {
-   "level": "none",
-   "summary": "Aucun événement grave daté des dernières 24 heures trouvé (piratage d'exchange, panne ou exploit d'Hyperliquid, décrochage de stablecoin, choc réglementaire, escalade militaire majeure) ; les résultats de recherche portaient sur des incidents plus anciens.",
-   "sources": [
-    "https://decrypt.co/382225/morning-minute-binances-6-4b-hack-overshadows-hyperliquids-biggest-day?amp=1"
-   ]
-  },
-  "keel_status": {
-   "return_pct": -2.68,
-   "max_dd_pct": 3.88,
-   "days": 19,
-   "note": "Paper simulé, 1 000 $, 19 évaluations sur 18 jours ; 51 % des ordres récents refusés (< 10 $ minimum Hyperliquid), dont 19 sorties ; frais 4,46 $."
-  }
- }
-}
+{"answered_at": "2026-12-02T23:41:31Z", "answers": {"risk_check": {"level": "none", "summary": "Aucun événement grave daté des dernières 24 heures n'a été trouvé (piratage ou faillite d'exchange, incident Hyperliquid, décrochage de stablecoin, choc réglementaire, escalade militaire majeure). Les résultats de recherche ne contenaient que des articles plus anciens, donc niveau par défaut.", "sources": []}, "keel_status": {"return_pct": -2.96, "max_dd_pct": 4.15, "days": 20, "note": "Paper simulé 1000 $, 19 jours d'ancienneté, 20 évaluations ; 48 % des ordres récents refusés (< 10 $ minimum), positions résiduelles bloquées (ex. AVAX) ; dernier passage 2 déc. 12:00 UTC."}}}
