@@ -1,1 +1,16 @@
-{"answered_at": "2026-12-02T23:41:31Z", "answers": {"risk_check": {"level": "none", "summary": "Aucun événement grave daté des dernières 24 heures n'a été trouvé (piratage ou faillite d'exchange, incident Hyperliquid, décrochage de stablecoin, choc réglementaire, escalade militaire majeure). Les résultats de recherche ne contenaient que des articles plus anciens, donc niveau par défaut.", "sources": []}, "keel_status": {"return_pct": -2.96, "max_dd_pct": 4.15, "days": 20, "note": "Paper simulé 1000 $, 19 jours d'ancienneté, 20 évaluations ; 48 % des ordres récents refusés (< 10 $ minimum), positions résiduelles bloquées (ex. AVAX) ; dernier passage 2 déc. 12:00 UTC."}}}
+{
+ "answered_at": "2026-12-03T23:41:20Z",
+ "answers": {
+  "risk_check": {
+   "level": "none",
+   "summary": "Aucune source fiable et datée des dernières 24 heures ne signale de piratage ou faillite d'exchange, de panne d'Hyperliquid, de décrochage de stablecoin, de choc réglementaire ou d'escalade militaire majeure. Les résultats de recherche trouvés concernent des événements plus anciens.",
+   "sources": []
+  },
+  "keel_status": {
+   "return_pct": -5.91,
+   "max_dd_pct": 7.07,
+   "days": 21,
+   "note": "Paper Keel (1 000 $ simulés), run en cours, 21 évaluations ; 47 % des ordres de la semaine refusés car < 10 $ (compte de 941 $), positions résiduelles bloquées."
+  }
+ }
+}
