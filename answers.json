@@ -1,16 +1,1 @@
-{
- "answered_at": "2026-12-03T23:41:20Z",
- "answers": {
-  "risk_check": {
-   "level": "none",
-   "summary": "Aucune source fiable et datée des dernières 24 heures ne signale de piratage ou faillite d'exchange, de panne d'Hyperliquid, de décrochage de stablecoin, de choc réglementaire ou d'escalade militaire majeure. Les résultats de recherche trouvés concernent des événements plus anciens.",
-   "sources": []
-  },
-  "keel_status": {
-   "return_pct": -5.91,
-   "max_dd_pct": 7.07,
-   "days": 21,
-   "note": "Paper Keel (1 000 $ simulés), run en cours, 21 évaluations ; 47 % des ordres de la semaine refusés car < 10 $ (compte de 941 $), positions résiduelles bloquées."
-  }
- }
-}
+{"answered_at": "2026-12-04T23:50:00Z", "answers": {"risk_check": {"level": "none", "summary": "Aucun événement grave daté des dernières 24 heures n'a pu être confirmé par une source fiable (les résultats de recherche portent sur des incidents plus anciens). Niveau laissé à none faute de source datée.", "sources": []}, "keel_status": {"return_pct": -5.55, "max_dd_pct": 7.11, "days": 22, "note": "Paper run simulé de 1000 $, lancé le 13/11 ; 22 évaluations, Sharpe -5.43, taux de gain 21.6 %, frais 5.7 $. Avertissement Keel : 48 % des ordres des 7 derniers jours refusés car sous le minimum de 10 $ de Hyperliquid (positions AVAX bloquées)."}}}
