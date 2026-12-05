@@ -1,1 +1,40 @@
-{"answered_at": "2026-12-04T23:50:00Z", "answers": {"risk_check": {"level": "none", "summary": "Aucun événement grave daté des dernières 24 heures n'a pu être confirmé par une source fiable (les résultats de recherche portent sur des incidents plus anciens). Niveau laissé à none faute de source datée.", "sources": []}, "keel_status": {"return_pct": -5.55, "max_dd_pct": 7.11, "days": 22, "note": "Paper run simulé de 1000 $, lancé le 13/11 ; 22 évaluations, Sharpe -5.43, taux de gain 21.6 %, frais 5.7 $. Avertissement Keel : 48 % des ordres des 7 derniers jours refusés car sous le minimum de 10 $ de Hyperliquid (positions AVAX bloquées)."}}}
+{
+ "answered_at": "2026-12-05T23:45:00Z",
+ "answers": {
+  "risk_check": {
+   "level": "none",
+   "summary": "Aucun piratage ou faillite d'exchange, panne d'Hyperliquid, décrochage de stablecoin ni choc réglementaire trouvé dans des sources fiables datées des dernières 24 h. Seule une forte vague de liquidations de marché (baisse du bitcoin vers 49 000 $) est signalée.",
+   "sources": [
+    "https://liqwall.com/liquidations/2026-12-04",
+    "https://www.cryptotimes.io/2026/12/05/crypto-liquidations-hit-1-02b-as-bitcoin-slides-below-49k/"
+   ]
+  },
+  "keel_status": {
+   "return_pct": -5.5,
+   "max_dd_pct": 7.11,
+   "days": 23,
+   "note": "Paper Keel (1 000 $ simulés) : -5,5 % net, drawdown courant 6,7 %, 44 % des ordres refusés sous le minimum de 10 $ à 945 $ de capital."
+  },
+  "move_TIA": {
+   "summary": "Aucune cause propre à TIA trouvée dans des sources datées. Le 4 décembre était une journée de liquidations massives sur tout le marché (environ 2,47 Md$ selon liqwall), ce qui est l'explication la plus plausible mais non confirmée.",
+   "sources": [
+    "https://liqwall.com/liquidations/2026-12-04",
+    "https://www.cryptotimes.io/2026/12/05/crypto-liquidations-hit-1-02b-as-bitcoin-slides-below-49k/"
+   ]
+  },
+  "move_RUNE": {
+   "summary": "Aucune cause propre à RUNE trouvée dans des sources datées. Le 4 décembre était une journée de liquidations massives sur tout le marché (environ 2,47 Md$ selon liqwall), ce qui est l'explication la plus plausible mais non confirmée.",
+   "sources": [
+    "https://liqwall.com/liquidations/2026-12-04",
+    "https://www.cryptotimes.io/2026/12/05/crypto-liquidations-hit-1-02b-as-bitcoin-slides-below-49k/"
+   ]
+  },
+  "move_DOT": {
+   "summary": "Aucune cause propre à DOT trouvée dans des sources datées. Le 4 décembre était une journée de liquidations massives sur tout le marché (environ 2,47 Md$ selon liqwall), ce qui est l'explication la plus plausible mais non confirmée.",
+   "sources": [
+    "https://liqwall.com/liquidations/2026-12-04",
+    "https://www.cryptotimes.io/2026/12/05/crypto-liquidations-hit-1-02b-as-bitcoin-slides-below-49k/"
+   ]
+  }
+ }
+}
