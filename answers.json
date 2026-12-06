@@ -1,40 +1,24 @@
 {
- "answered_at": "2026-12-05T23:45:00Z",
+ "answered_at": "2026-12-06T23:41:06Z",
  "answers": {
   "risk_check": {
    "level": "none",
-   "summary": "Aucun piratage ou faillite d'exchange, panne d'Hyperliquid, décrochage de stablecoin ni choc réglementaire trouvé dans des sources fiables datées des dernières 24 h. Seule une forte vague de liquidations de marché (baisse du bitcoin vers 49 000 $) est signalée.",
-   "sources": [
-    "https://liqwall.com/liquidations/2026-12-04",
-    "https://www.cryptotimes.io/2026/12/05/crypto-liquidations-hit-1-02b-as-bitcoin-slides-below-49k/"
-   ]
+   "summary": "Aucun événement grave (piratage ou faillite d'exchange, panne d'Hyperliquid, décrochage de stablecoin, choc réglementaire, escalade militaire) trouvé dans une source fiable datée des dernières 24 h. Les résultats de recherche étaient anciens ou non datés.",
+   "sources": []
   },
   "keel_status": {
-   "return_pct": -5.5,
+   "return_pct": -5.36,
    "max_dd_pct": 7.11,
-   "days": 23,
-   "note": "Paper Keel (1 000 $ simulés) : -5,5 % net, drawdown courant 6,7 %, 44 % des ordres refusés sous le minimum de 10 $ à 945 $ de capital."
+   "days": 24,
+   "note": "Paper Keel (1 000 $ simulés) : -5,36 % net, drawdown courant 6,5 %, 42 % des ordres des 7 derniers jours refusés sous le minimum de 10 $ (compte à 947 $)."
   },
-  "move_TIA": {
-   "summary": "Aucune cause propre à TIA trouvée dans des sources datées. Le 4 décembre était une journée de liquidations massives sur tout le marché (environ 2,47 Md$ selon liqwall), ce qui est l'explication la plus plausible mais non confirmée.",
-   "sources": [
-    "https://liqwall.com/liquidations/2026-12-04",
-    "https://www.cryptotimes.io/2026/12/05/crypto-liquidations-hit-1-02b-as-bitcoin-slides-below-49k/"
-   ]
+  "move_HBAR": {
+   "summary": "Aucune cause propre à HBAR trouvée dans des sources datées du 5 décembre 2026 ; les résultats retournés sont anciens ou non datés.",
+   "sources": []
   },
-  "move_RUNE": {
-   "summary": "Aucune cause propre à RUNE trouvée dans des sources datées. Le 4 décembre était une journée de liquidations massives sur tout le marché (environ 2,47 Md$ selon liqwall), ce qui est l'explication la plus plausible mais non confirmée.",
-   "sources": [
-    "https://liqwall.com/liquidations/2026-12-04",
-    "https://www.cryptotimes.io/2026/12/05/crypto-liquidations-hit-1-02b-as-bitcoin-slides-below-49k/"
-   ]
-  },
-  "move_DOT": {
-   "summary": "Aucune cause propre à DOT trouvée dans des sources datées. Le 4 décembre était une journée de liquidations massives sur tout le marché (environ 2,47 Md$ selon liqwall), ce qui est l'explication la plus plausible mais non confirmée.",
-   "sources": [
-    "https://liqwall.com/liquidations/2026-12-04",
-    "https://www.cryptotimes.io/2026/12/05/crypto-liquidations-hit-1-02b-as-bitcoin-slides-below-49k/"
-   ]
+  "move_XLM": {
+   "summary": "Aucune cause propre à XLM trouvée dans des sources datées du 5 décembre 2026 ; les résultats retournés sont anciens ou non datés.",
+   "sources": []
   }
  }
 }
