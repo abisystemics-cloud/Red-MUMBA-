@@ -1,1 +1,19 @@
-{"answered_at": "2026-12-07T23:50:00Z", "answers": {"risk_check": {"level": "none", "summary": "Aucune source fiable et datee des dernieres 24 heures n'a ete trouvee pour un evenement grave (piratage ou faillite d'exchange, panne d'Hyperliquid, decrochage de stablecoin, choc reglementaire, escalade militaire majeure).", "sources": []}, "keel_status": {"return_pct": -6.34, "max_dd_pct": 7.49, "days": 25, "note": "Paper Keel simule 1000 $, 24 jours, 25 evaluations ; 41 % des ordres recents refuses car < 10 $ (22 sorties bloquees) ; profit factor 0.52, frais 6.6 $."}, "move_BCH": {"summary": "Aucune cause fiable et datee du 6 decembre 2026 n'a ete trouvee pour le mouvement de BCH.", "sources": []}, "move_APT": {"summary": "Aucune cause fiable et datee du 6 decembre 2026 n'a ete trouvee pour le mouvement d'APT.", "sources": []}}}
+{
+ "answered_at": "2026-12-08T23:41:43Z",
+ "answers": {
+  "risk_check": {
+   "level": "none",
+   "summary": "Aucun piratage d'exchange, panne d'Hyperliquid, nouveau décrochage de stablecoin ni choc réglementaire confirmé et daté des dernières 24 h ; le marché reste sous tension après la chute du 3-4 décembre (BTC ~47 000 $, peur sur la cryptographie post-quantique), un événement plus ancien. Un exploit ApeChain (non daté, non vérifié) et la décision de la Fed du 9 décembre sont à surveiller.",
+   "sources": [
+    "https://thelibraryestate.com/cryptocurrency-markets-global-crypto-morning-brief-bitcoin-holds-near-47800-in-choppy-asia-trading-as-coinbase-and-the-bitcoin-security-consortium-put-real-money-behind-the-post-quantum-f/",
+    "https://stealthex.io/blog/crypto-crash-quantum-fears-usd1-probe-binance-hack-recovery-news"
+   ]
+  },
+  "keel_status": {
+   "return_pct": -5.19,
+   "max_dd_pct": 7.5,
+   "days": 26,
+   "note": "Paper Keel (1 000 $ simulé) : Sharpe -4,3, drawdown actuel 6,4 %, 43 % des ordres refusés (< 10 $), 25 jours depuis le 13/11. Parité hors bande (-52,8 bps)."
+  }
+ }
+}
