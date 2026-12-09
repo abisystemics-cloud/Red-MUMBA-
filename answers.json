@@ -1,19 +1,16 @@
 {
- "answered_at": "2026-12-08T23:41:43Z",
+ "answered_at": "2026-12-09T23:41:10Z",
  "answers": {
   "risk_check": {
    "level": "none",
-   "summary": "Aucun piratage d'exchange, panne d'Hyperliquid, nouveau décrochage de stablecoin ni choc réglementaire confirmé et daté des dernières 24 h ; le marché reste sous tension après la chute du 3-4 décembre (BTC ~47 000 $, peur sur la cryptographie post-quantique), un événement plus ancien. Un exploit ApeChain (non daté, non vérifié) et la décision de la Fed du 9 décembre sont à surveiller.",
-   "sources": [
-    "https://thelibraryestate.com/cryptocurrency-markets-global-crypto-morning-brief-bitcoin-holds-near-47800-in-choppy-asia-trading-as-coinbase-and-the-bitcoin-security-consortium-put-real-money-behind-the-post-quantum-f/",
-    "https://stealthex.io/blog/crypto-crash-quantum-fears-usd1-probe-binance-hack-recovery-news"
-   ]
+   "summary": "Aucun événement grave daté des dernières 24 heures n'a été trouvé (pas de source fiable et datée sur un piratage d'exchange, une panne d'Hyperliquid, un décrochage de stablecoin, un choc réglementaire ou une escalade militaire majeure).",
+   "sources": []
   },
   "keel_status": {
-   "return_pct": -5.19,
+   "return_pct": -5.71,
    "max_dd_pct": 7.5,
-   "days": 26,
-   "note": "Paper Keel (1 000 $ simulé) : Sharpe -4,3, drawdown actuel 6,4 %, 43 % des ordres refusés (< 10 $), 25 jours depuis le 13/11. Parité hors bande (-52,8 bps)."
+   "days": 27,
+   "note": "Paper run Keel (capital simulé 1000 $), 26 jours, 27 évaluations ; profit factor 0,58, taux de gain 23,7 %. 47 % des ordres des 7 derniers jours refusés car < 10 $ (compte ~943 $) : positions bloquées sous le minimum."
   }
  }
 }
