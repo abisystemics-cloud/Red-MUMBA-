@@ -1,16 +1,16 @@
 {
- "answered_at": "2026-12-09T23:41:10Z",
+ "answered_at": "2026-12-10T23:40:49Z",
  "answers": {
   "risk_check": {
    "level": "none",
-   "summary": "Aucun événement grave daté des dernières 24 heures n'a été trouvé (pas de source fiable et datée sur un piratage d'exchange, une panne d'Hyperliquid, un décrochage de stablecoin, un choc réglementaire ou une escalade militaire majeure).",
+   "summary": "Aucun événement grave récent et daté (moins de 24 h) trouvé par la recherche web : pas de source fiable pour un piratage d'exchange, une panne d'Hyperliquid, un décrochage de stablecoin ou un choc réglementaire. Par défaut : none.",
    "sources": []
   },
   "keel_status": {
-   "return_pct": -5.71,
+   "return_pct": -6.21,
    "max_dd_pct": 7.5,
-   "days": 27,
-   "note": "Paper run Keel (capital simulé 1000 $), 26 jours, 27 évaluations ; profit factor 0,58, taux de gain 23,7 %. 47 % des ordres des 7 derniers jours refusés car < 10 $ (compte ~943 $) : positions bloquées sous le minimum."
+   "days": 28,
+   "note": "Paper Keel (blend momentum+funding, 1000 $ simulés) : rendement -6,21 %, Sharpe négatif, profit factor 0,57 ; 49 % des ordres des 7 derniers jours refusés car < 10 $ (compte ~938 $). Dernier passage 10/12 12:00 UTC."
   }
  }
 }
