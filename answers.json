@@ -1,18 +1,16 @@
 {
- "answered_at": "2026-12-11T23:40:00Z",
+ "answered_at": "2026-12-12T23:40:55Z",
  "answers": {
   "risk_check": {
    "level": "none",
-   "summary": "Aucun événement grave (piratage ou faillite d'exchange, panne d'Hyperliquid, décrochage de stablecoin, choc réglementaire, escalade militaire) trouvé avec une source fiable datée des dernières 24 heures. Hyperliquid : activité et frais hebdomadaires en records, sans incident signalé.",
-   "sources": [
-    "https://www.fxstreet.com/cryptocurrencies/news/hyperliquid-weekly-fees-hit-record-39m-as-hype-price-falls-202612091121"
-   ]
+   "summary": "Aucun événement grave confirmé par une source fiable et datée des dernières 24 heures (la recherche ne remonte que des articles non datés ou anciens sur Hyperliquid et l'Iran).",
+   "sources": []
   },
   "keel_status": {
-   "return_pct": -6.38,
-   "max_dd_pct": 7.53,
-   "days": 29,
-   "note": "Paper simulé 1000 $, Sharpe -5.0, frais 7.1 $. 52 % des ordres récents refusés (< 10 $ minimum) : le livre exécuté diffère du livre calculé. Évaluation du 11/12 12:00 UTC."
+   "return_pct": -7.11,
+   "max_dd_pct": 8.25,
+   "days": 30,
+   "note": "Paper Keel (1 000 $ simulés) : rendement -7,11 %, pire baisse 8,25 % (en cours), profit factor 0,59, 30 évaluations ; 60 % des ordres des 7 derniers jours refusés car < 10 $. Critères de passage Keel remplis, mais performance négative."
   }
  }
 }
