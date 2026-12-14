@@ -1,16 +1,1 @@
-{
- "answered_at": "2026-12-13T23:41:00Z",
- "answers": {
-  "risk_check": {
-   "level": "none",
-   "summary": "Aucun événement grave confirmé par une source fiable et datée des dernières 24 heures (la recherche ne remonte que des articles non datés ou plus anciens).",
-   "sources": []
-  },
-  "keel_status": {
-   "return_pct": -7.42,
-   "max_dd_pct": 8.56,
-   "days": 31,
-   "note": "Paper run Keel simulé (1000 $), sharpe -5.67, profit factor 0.61, 62 % des ordres des 7 derniers jours refusés car < 10 $ ; critères de passage Keel remplis mais performance négative."
-  }
- }
-}
+{"answered_at": "2026-12-14T23:50:00Z", "answers": {"risk_check": {"level": "none", "summary": "Aucune source fiable et datee des dernieres 24 heures n'a ete trouvee pour un evenement grave (piratage ou faillite d'exchange, panne d'Hyperliquid, decrochage de stablecoin, choc reglementaire, escalade militaire).", "sources": []}, "keel_status": {"return_pct": -6.83, "max_dd_pct": 8.59, "days": 32, "note": "Paper Keel simule 1000 $, 31 jours, 32 evaluations ; 66 % des ordres des 7 derniers jours refuses (< 10 $ minimum). Sharpe -5,0, taux de gain 24 %."}}}
