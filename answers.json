@@ -1,1 +1,16 @@
-{"answered_at": "2026-12-14T23:50:00Z", "answers": {"risk_check": {"level": "none", "summary": "Aucune source fiable et datee des dernieres 24 heures n'a ete trouvee pour un evenement grave (piratage ou faillite d'exchange, panne d'Hyperliquid, decrochage de stablecoin, choc reglementaire, escalade militaire).", "sources": []}, "keel_status": {"return_pct": -6.83, "max_dd_pct": 8.59, "days": 32, "note": "Paper Keel simule 1000 $, 31 jours, 32 evaluations ; 66 % des ordres des 7 derniers jours refuses (< 10 $ minimum). Sharpe -5,0, taux de gain 24 %."}}}
+{
+ "answered_at": "2026-12-15T23:40:53Z",
+ "answers": {
+  "risk_check": {
+   "level": "none",
+   "summary": "Aucun événement grave daté des dernières 24 heures n'a été trouvé (piratage ou faillite d'exchange, panne d'Hyperliquid, décrochage de stablecoin, choc réglementaire, escalade militaire). Les résultats de recherche ne contenaient que des articles plus anciens, donc niveau neutre.",
+   "sources": []
+  },
+  "keel_status": {
+   "return_pct": -6.96,
+   "max_dd_pct": 8.59,
+   "days": 33,
+   "note": "Paper run simulé de 1 000 $ au 15/12 : rendement net -6,96 %, Sharpe négatif, 63 % des ordres refusés (< 10 $ minimum Hyperliquid), positions BTC/ETH/PAXG/PUMP bloquées sous le minimum."
+  }
+ }
+}
