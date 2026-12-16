@@ -1,16 +1,16 @@
 {
- "answered_at": "2026-12-15T23:40:53Z",
+ "answered_at": "2026-12-16T23:41:11Z",
  "answers": {
   "risk_check": {
    "level": "none",
-   "summary": "Aucun événement grave daté des dernières 24 heures n'a été trouvé (piratage ou faillite d'exchange, panne d'Hyperliquid, décrochage de stablecoin, choc réglementaire, escalade militaire). Les résultats de recherche ne contenaient que des articles plus anciens, donc niveau neutre.",
+   "summary": "Aucun événement grave daté des dernières 24 heures n'a pu être confirmé par une source fiable (les recherches ne renvoient que des articles plus anciens).",
    "sources": []
   },
   "keel_status": {
-   "return_pct": -6.96,
+   "return_pct": -6.78,
    "max_dd_pct": 8.59,
-   "days": 33,
-   "note": "Paper run simulé de 1 000 $ au 15/12 : rendement net -6,96 %, Sharpe négatif, 63 % des ordres refusés (< 10 $ minimum Hyperliquid), positions BTC/ETH/PAXG/PUMP bloquées sous le minimum."
+   "days": 34,
+   "note": "Paper Keel (capital simulé 1000 $) : Sharpe -4,81, profit factor 0,56, 63 % des ordres de la semaine refusés car sous le minimum de 10 $ ; positions BTC/ETH/PAXG/PUMP bloquées sous le minimum."
   }
  }
 }
