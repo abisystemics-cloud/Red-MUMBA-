@@ -1,16 +1,1 @@
-{
- "answered_at": "2026-12-16T23:41:11Z",
- "answers": {
-  "risk_check": {
-   "level": "none",
-   "summary": "Aucun événement grave daté des dernières 24 heures n'a pu être confirmé par une source fiable (les recherches ne renvoient que des articles plus anciens).",
-   "sources": []
-  },
-  "keel_status": {
-   "return_pct": -6.78,
-   "max_dd_pct": 8.59,
-   "days": 34,
-   "note": "Paper Keel (capital simulé 1000 $) : Sharpe -4,81, profit factor 0,56, 63 % des ordres de la semaine refusés car sous le minimum de 10 $ ; positions BTC/ETH/PAXG/PUMP bloquées sous le minimum."
-  }
- }
-}
+{"answered_at": "2026-12-17T23:41:01Z", "answers": {"risk_check": {"level": "none", "summary": "Aucune source fiable et datee des dernieres 24 heures n'a ete trouvee pour un evenement grave (piratage ou faillite d'exchange, panne d'Hyperliquid, decrochage de stablecoin, choc reglementaire, escalade militaire majeure). Les resultats de recherche concernent des episodes plus anciens.", "sources": []}, "keel_status": {"return_pct": -6.88, "max_dd_pct": 8.59, "days": 35, "note": "Paper simule, capital 1000 USD, rendement positions ouvertes incluses; 86 ordres sur 141 sur 7 jours refuses sous le minimum de 10 USD; ecart au backtest -38.8 bps."}}}
