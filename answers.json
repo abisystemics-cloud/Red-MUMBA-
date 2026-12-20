@@ -1,16 +1,18 @@
 {
- "answered_at": "2026-12-19T23:41:05Z",
+ "answered_at": "2026-12-20T23:41:36Z",
  "answers": {
   "risk_check": {
    "level": "none",
-   "summary": "Aucun événement grave daté des dernières 24 h n'a été trouvé (recherche web sur piratage d'exchange, panne Hyperliquid, décrochage de stablecoin, choc réglementaire, escalade militaire). Absence de source fiable et datée : niveau none.",
-   "sources": []
+   "summary": "Aucun événement grave daté des dernières 24 h trouvé (le piratage de Binance de 6,4 Md$ date du 29/10/2026, sans incident Hyperliquid signalé depuis). Pas de source fiable et datée de moins de 24 h pour un autre choc.",
+   "sources": [
+    "https://www.fxstreet.com/cryptocurrencies/news/is-your-exchange-collateral-safe-after-the-binance-hack-and-mica-202612180901"
+   ]
   },
   "keel_status": {
-   "return_pct": -5.98,
+   "return_pct": -5.85,
    "max_dd_pct": 8.59,
-   "days": 37,
-   "note": "Paper run simulé 1 000 $ depuis le 13/11 : -59,79 $ avec positions ouvertes, solde 940,21 $, 37 évaluations sur 36 jours, Sharpe négatif, 49 % des ordres sous le minimum de 10 $ de Hyperliquid. Écart de -38 bps vs backtest Keel. Données Keel du 19/12 23:40 UTC."
+   "days": 38,
+   "note": "Paper simulé 1000 $, démarré le 13/11 ; rendement positions ouvertes incluses ; 48 % des ordres refusés (< 10 $ minimum) ; écart au backtest Keel -36,8 bps."
   }
  }
 }
