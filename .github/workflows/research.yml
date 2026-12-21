@@ -1,0 +1,65 @@
+name: research
+
+# Recherche à distance sur données publiques (Yahoo, API Hyperliquid) — simulation uniquement, aucun secret.
+# Lancement : un push sur la branche `research-requests` contenant request.json {"id": "...", "task": "crossasset"},
+# ou onglet Actions → research → Run workflow. Résultats : branche `research-results` (reports/<id>/).
+on:
+  workflow_dispatch:
+    inputs:
+      task: { description: "crossasset", default: "crossasset" }
+  push:
+    branches: [research-requests]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: research
+  cancel-in-progress: false
+
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Paramètres
+        id: p
+        run: |
+          if [ -f request.json ]; then
+            echo "id=$(jq -r .id request.json)" >> "$GITHUB_OUTPUT"
+            echo "task=$(jq -r '.task // "crossasset"' request.json)" >> "$GITHUB_OUTPUT"
+          else
+            echo "id=manual-$(date -u +%Y%m%dT%H%M%S)" >> "$GITHUB_OUTPUT"
+            echo "task=${{ inputs.task }}" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install numpy
+
+      - name: Recherche
+        id: r
+        run: |
+          mkdir -p data/reports
+          set +e
+          case "${{ steps.p.outputs.task }}" in
+            crossasset) python scripts/crossasset_research.py --out data/reports/${{ steps.p.outputs.id }} > data/reports/${{ steps.p.outputs.id }}.log 2>&1 ;;
+            *) echo "tâche inconnue" > data/reports/${{ steps.p.outputs.id }}.log; false ;;
+          esac
+          echo "rc=$?" >> "$GITHUB_OUTPUT"
+          exit 0
+
+      - name: Publier sur la branche research-results
+        run: |
+          ID="${{ steps.p.outputs.id }}"
+          git config user.name "hl-swarm-research"
+          git config user.email "actions@users.noreply.github.com"
+          git fetch origin research-results || true
+          git worktree add /tmp/results -B research-results origin/research-results 2>/dev/null \
+            || (git worktree add --detach /tmp/results && cd /tmp/results && git checkout --orphan research-results && git rm -rf --quiet . || true)
+          mkdir -p "/tmp/results/reports/$ID"
+          cp -r data/reports/* "/tmp/results/reports/$ID/" 2>/dev/null || true
+          cd /tmp/results && git add -A && git commit -q -m "research $ID (exit ${{ steps.r.outputs.rc }})" && git push origin research-results
