@@ -1,12 +1,12 @@
 name: research
 
 # Recherche à distance sur données publiques (Yahoo, API Hyperliquid) — simulation uniquement, aucun secret.
-# Lancement : un push sur la branche `research-requests` contenant request.json {"id": "...", "task": "crossasset | options"},
+# Lancement : un push sur la branche `research-requests` contenant request.json {"id": "...", "task": "crossasset | options | hip3"},
 # ou onglet Actions → research → Run workflow. Résultats : branche `research-results` (reports/<id>/).
 on:
   workflow_dispatch:
     inputs:
-      task: { description: "crossasset | options", default: "crossasset" }
+      task: { description: "crossasset | options | hip3", default: "crossasset" }
   push:
     branches: [research-requests]
 
@@ -20,7 +20,7 @@ concurrency:
 jobs:
   research:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
 
@@ -48,6 +48,7 @@ jobs:
           case "${{ steps.p.outputs.task }}" in
             crossasset) python scripts/crossasset_research.py --out data/reports/${{ steps.p.outputs.id }} > data/reports/${{ steps.p.outputs.id }}.log 2>&1 ;;
             options) python scripts/options_research.py --out data/reports/${{ steps.p.outputs.id }} > data/reports/${{ steps.p.outputs.id }}.log 2>&1 ;;
+            hip3) python scripts/hip3_funding_research.py --out data/reports/${{ steps.p.outputs.id }} > data/reports/${{ steps.p.outputs.id }}.log 2>&1 ;;
             *) echo "tâche inconnue" > data/reports/${{ steps.p.outputs.id }}.log; false ;;
           esac
           echo "rc=$?" >> "$GITHUB_OUTPUT"
