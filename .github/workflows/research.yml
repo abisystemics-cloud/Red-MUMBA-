@@ -1,12 +1,12 @@
 name: research
 
 # Recherche à distance sur données publiques (Yahoo, API Hyperliquid) — simulation uniquement, aucun secret.
-# Lancement : un push sur la branche `research-requests` contenant request.json {"id": "...", "task": "crossasset"},
+# Lancement : un push sur la branche `research-requests` contenant request.json {"id": "...", "task": "crossasset | options"},
 # ou onglet Actions → research → Run workflow. Résultats : branche `research-results` (reports/<id>/).
 on:
   workflow_dispatch:
     inputs:
-      task: { description: "crossasset", default: "crossasset" }
+      task: { description: "crossasset | options", default: "crossasset" }
   push:
     branches: [research-requests]
 
@@ -47,6 +47,7 @@ jobs:
           set +e
           case "${{ steps.p.outputs.task }}" in
             crossasset) python scripts/crossasset_research.py --out data/reports/${{ steps.p.outputs.id }} > data/reports/${{ steps.p.outputs.id }}.log 2>&1 ;;
+            options) python scripts/options_research.py --out data/reports/${{ steps.p.outputs.id }} > data/reports/${{ steps.p.outputs.id }}.log 2>&1 ;;
             *) echo "tâche inconnue" > data/reports/${{ steps.p.outputs.id }}.log; false ;;
           esac
           echo "rc=$?" >> "$GITHUB_OUTPUT"
