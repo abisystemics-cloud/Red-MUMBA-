@@ -1,0 +1,11 @@
+hip3: 157 marchés, funding trouvé pour 157
+native: 30 marchés, funding trouvé pour 30
+règle | Sharpe fenêtre (IC95 bas) | rend. | rend. ×2 coûts | Sharpe 1re moitié | Sharpe 2e moitié | DD | Sharpe déflaté | porte
+hip3:carry7_hold1 | 0.73 (-1.28) | 7.6 % | 1.6 % | -1.53 | 3.05 | 9.2 % | 0.507 | non
+hip3:carry3_hold1 | 0.18 (-1.71) | 1.1 % | -9.3 % | 0.05 | 0.32 | 10.0 % | 0.337 | non
+hip3:carry7_hold7 | 0.15 (-1.87) | 0.7 % | -2.2 % | -0.9 | 1.18 | 9.0 % | 0.327 | non
+native:carry3_hold7 | -0.01 (-2.45) | -0.7 % | -3.7 % | -0.37 | 0.28 | 11.1 % | 0.281 | non
+hip3:carry3_hold7 | -0.08 (-2.11) | -1.4 % | -4.9 % | -0.77 | 0.64 | 9.2 % | 0.263 | non
+native:carry7_hold7 | -0.16 (-2.76) | -2.0 % | -4.4 % | -1.48 | 0.67 | 11.6 % | 0.244 | non
+native:carry3_hold1 | -0.82 (-3.26) | -7.5 % | -15.0 % | -3.22 | 1.15 | 18.6 % | 0.11 | non
+native:carry7_hold1 | -0.83 (-3.37) | -6.9 % | -11.0 % | -3.04 | 0.82 | 15.9 % | 0.112 | non
