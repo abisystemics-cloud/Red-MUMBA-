@@ -1,16 +1,16 @@
 {
- "answered_at": "2026-12-21T23:41:05Z",
+ "answered_at": "2026-12-22T23:40:59Z",
  "answers": {
   "risk_check": {
    "level": "none",
-   "summary": "Aucun événement grave daté des dernières 24 h trouvé (recherches sur piratage d'exchange, panne Hyperliquid, décrochage de stablecoin, choc réglementaire). Sans source fiable et datée, niveau par défaut.",
+   "summary": "Aucun événement grave daté des dernières 24 heures n'a été trouvé par la recherche (les résultats sur Hyperliquid/Corée du Nord et les frappes en Iran sont anciens ou non datés). Par prudence, niveau none.",
    "sources": []
   },
   "keel_status": {
-   "return_pct": -5.16,
+   "return_pct": -6.73,
    "max_dd_pct": 8.59,
-   "days": 39,
-   "note": "Paper simulé 1000 $, démarré le 13/11 ; rendement positions ouvertes incluses ; 44 % des ordres récents refusés (< 10 $ minimum) ; écart au backtest Keel -38,2 bps."
+   "days": 40,
+   "note": "Paper simulé 1 000 $, 40 évaluations en 39 jours ; Sharpe -4.04, profit factor 0.59 ; 47 % des ordres récents refusés (< 10 $ minimum)."
   }
  }
 }
