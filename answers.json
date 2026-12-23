@@ -1,16 +1,16 @@
 {
- "answered_at": "2026-12-22T23:40:59Z",
+ "answered_at": "2026-12-23T23:41:08Z",
  "answers": {
   "risk_check": {
    "level": "none",
-   "summary": "Aucun événement grave daté des dernières 24 heures n'a été trouvé par la recherche (les résultats sur Hyperliquid/Corée du Nord et les frappes en Iran sont anciens ou non datés). Par prudence, niveau none.",
+   "summary": "Aucun événement grave confirmé par une source fiable et datée des dernières 24 heures (les articles trouvés sur un piratage d'exchange et des sorties de Hyperliquid datent de plusieurs jours).",
    "sources": []
   },
   "keel_status": {
-   "return_pct": -6.73,
+   "return_pct": -5.78,
    "max_dd_pct": 8.59,
-   "days": 40,
-   "note": "Paper simulé 1 000 $, 40 évaluations en 39 jours ; Sharpe -4.04, profit factor 0.59 ; 47 % des ordres récents refusés (< 10 $ minimum)."
+   "days": 41,
+   "note": "Paper simulé, 1 000 $ de départ ; 45 % des ordres récents refusés (< 10 $ minimum) ; écart au backtest -49 bps."
   }
  }
 }
