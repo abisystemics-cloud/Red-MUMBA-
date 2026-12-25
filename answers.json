@@ -1,16 +1,16 @@
 {
- "answered_at": "2026-12-24T23:40:50Z",
+ "answered_at": "2026-12-25T23:41:31Z",
  "answers": {
   "risk_check": {
    "level": "none",
-   "summary": "Aucun événement grave confirmé par une source fiable et datée des dernières 24 heures (les articles trouvés sur Hyperliquid et un piratage datent de plusieurs jours ou mois).",
+   "summary": "Aucun événement grave avec source fiable et datée des dernières 24 heures n'a été trouvé (les recherches ne remontent que des articles plus anciens).",
    "sources": []
   },
   "keel_status": {
-   "return_pct": -6.1,
+   "return_pct": -5.96,
    "max_dd_pct": 8.59,
-   "days": 42,
-   "note": "Paper simulé, 1 000 $ de départ ; 51 % des ordres récents refusés (< 10 $ minimum) ; écart au backtest -41 bps."
+   "days": 43,
+   "note": "Paper 1000 $ depuis le 13/11, capital simulé 940 $ ; Sharpe -3,3 ; 50 % des ordres refusés (< 10 $ minimum) ; écart au backtest -38 bps."
   }
  }
 }
