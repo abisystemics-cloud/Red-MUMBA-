@@ -1,16 +1,18 @@
 {
- "answered_at": "2026-12-25T23:41:31Z",
+ "answered_at": "2026-12-26T23:41:00Z",
  "answers": {
   "risk_check": {
    "level": "none",
-   "summary": "Aucun événement grave avec source fiable et datée des dernières 24 heures n'a été trouvé (les recherches ne remontent que des articles plus anciens).",
-   "sources": []
+   "summary": "Aucun événement grave daté des dernières 24 heures n'a été trouvé : les résultats de recherche sont des articles anciens (piratage Hyperliquid de 2025, dépeg USX) ou du contexte de marché général. Niveau none par défaut faute de source fiable et datée.",
+   "sources": [
+    "https://kucoin.com/news/articles/crypto-daily-market-report-december-23-2026"
+   ]
   },
   "keel_status": {
-   "return_pct": -5.96,
+   "return_pct": -5.51,
    "max_dd_pct": 8.59,
-   "days": 43,
-   "note": "Paper 1000 $ depuis le 13/11, capital simulé 940 $ ; Sharpe -3,3 ; 50 % des ordres refusés (< 10 $ minimum) ; écart au backtest -38 bps."
+   "days": 44,
+   "note": "Paper simulé, rendement incluant positions ouvertes au 26/12 23:37 UTC ; suivi du backtest Keel à -0,28 % près ; 53 % des ordres récents ignorés (< 10 $ minimum)."
   }
  }
 }
