@@ -1,1 +1,18 @@
-{"answered_at": "2026-12-27T23:50:00Z", "answers": {"risk_check": {"level": "none", "summary": "Aucun événement grave confirmé par une source fiable et datée des dernières 24 heures (pas de faillite d'exchange, de panne d'Hyperliquid ni de décrochage de stablecoin majeur trouvés). Les résultats de recherche étaient surtout des rétrospectives de 2026 ou non datés.", "sources": ["https://theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061"]}, "keel_status": {"return_pct": -5.46, "max_dd_pct": 8.59, "days": 45, "note": "Paper simulé 1000 $, capital actuel 945 $ ; Sharpe -2,95 ; 54 % des ordres récents refusés (< 10 $ minimum) ; écart au backtest Keel -22 bps."}}}
+{
+ "answered_at": "2026-12-28T23:41:13Z",
+ "answers": {
+  "risk_check": {
+   "level": "none",
+   "summary": "Aucun événement grave daté des dernières 24 heures trouvé dans les recherches (les résultats portent sur des bilans annuels et d'anciens épisodes). Par défaut : none.",
+   "sources": [
+    "https://theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061"
+   ]
+  },
+  "keel_status": {
+   "return_pct": -4.58,
+   "max_dd_pct": 8.59,
+   "days": 46,
+   "note": "Paper Keel (1000 $ simulés) au 28/12 23:37 UTC, 45 jours, Sharpe -2.38 ; 59 % des ordres refusés (< 10 $ minimum) ; écart au backtest Keel -26 bps."
+  }
+ }
+}
