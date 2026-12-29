@@ -1,18 +1,1 @@
-{
- "answered_at": "2026-12-28T23:41:13Z",
- "answers": {
-  "risk_check": {
-   "level": "none",
-   "summary": "Aucun événement grave daté des dernières 24 heures trouvé dans les recherches (les résultats portent sur des bilans annuels et d'anciens épisodes). Par défaut : none.",
-   "sources": [
-    "https://theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061"
-   ]
-  },
-  "keel_status": {
-   "return_pct": -4.58,
-   "max_dd_pct": 8.59,
-   "days": 46,
-   "note": "Paper Keel (1000 $ simulés) au 28/12 23:37 UTC, 45 jours, Sharpe -2.38 ; 59 % des ordres refusés (< 10 $ minimum) ; écart au backtest Keel -26 bps."
-  }
- }
-}
+{"answered_at": "2026-12-29T23:40:59Z", "answers": {"risk_check": {"level": "none", "summary": "Aucun événement grave daté des dernières 24 heures trouvé (pas de piratage d'exchange, de panne d'Hyperliquid ni de décrochage de stablecoin confirmés). Le contexte géopolitique reste celui d'une trêve fragile Russie-Ukraine, sans escalade majeure nouvelle.", "sources": []}, "keel_status": {"return_pct": -5.41, "max_dd_pct": 8.59, "days": 47, "note": "Paper 1000 $ depuis le 13/11 ; 61 % des ordres refusés (< 10 $ minimum) sur 7 jours ; écart au backtest Keel -27 bps."}}}
