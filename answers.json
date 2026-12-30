@@ -1,1 +1,18 @@
-{"answered_at": "2026-12-29T23:40:59Z", "answers": {"risk_check": {"level": "none", "summary": "Aucun événement grave daté des dernières 24 heures trouvé (pas de piratage d'exchange, de panne d'Hyperliquid ni de décrochage de stablecoin confirmés). Le contexte géopolitique reste celui d'une trêve fragile Russie-Ukraine, sans escalade majeure nouvelle.", "sources": []}, "keel_status": {"return_pct": -5.41, "max_dd_pct": 8.59, "days": 47, "note": "Paper 1000 $ depuis le 13/11 ; 61 % des ordres refusés (< 10 $ minimum) sur 7 jours ; écart au backtest Keel -27 bps."}}}
+{
+ "answered_at": "2026-12-30T23:41:27Z",
+ "answers": {
+  "risk_check": {
+   "level": "none",
+   "summary": "Aucun événement grave daté des dernières 24 h trouvé (pas de piratage d'exchange, panne d'Hyperliquid, décrochage de stablecoin, choc réglementaire ni escalade majeure). Vague de piratages de Noël (24-27/12), plus ancienne et sans lien avec Hyperliquid.",
+   "sources": [
+    "https://en.cryptonomist.ch/2026/12/28/christmas-crypto-hacks/"
+   ]
+  },
+  "keel_status": {
+   "return_pct": -5.63,
+   "max_dd_pct": 8.59,
+   "days": 48,
+   "note": "Paper simulé 1000 $ depuis le 13/11 ; 48 évaluations, 47 jours ; écart au backtest Keel -21,6 bps (suivi correct) ; 56 % des ordres sous le minimum de 10 $."
+  }
+ }
+}
