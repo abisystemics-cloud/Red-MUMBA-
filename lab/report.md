@@ -1,6 +1,6 @@
 # Laboratoire hl-swarm — rapport
 
-Généré le 2026-12-30 07:56 UTC · 30 marchés Hyperliquid, dernier jour clôturé 2026-12-29
+Généré le 2026-12-31 07:57 UTC · 30 marchés Hyperliquid, dernier jour clôturé 2026-12-30
 
 Simulation uniquement : aucun ordre réel.
 
@@ -8,29 +8,29 @@ Simulation uniquement : aucun ordre réel.
 
 **carry(carry=7,hold=7,k=3)** depuis le 2026-12-11
 
-- positions simulées pour 1000 $ : OP +189 $, BCH +189 $, RUNE +189 $, LINK -189 $, NEAR -189 $, TIA -189 $
+- positions simulées pour 1000 $ : OP +188 $, BCH +188 $, RUNE +188 $, LINK -188 $, NEAR -188 $, TIA -188 $
 - positions simulées pour 50 $ : aucune (ordres sous le minimum de 10 $)
 
 ## Contexte du jour (macro, institutions, géopolitique)
 
 | indicateur | feu | source |
 |---|---|---|
-| Nasdaq au-dessus de sa moyenne 100 j | rouge | yahoo, 2156 jours |
-| Stablecoins en hausse sur 30 j | rouge | DefiLlama, 3319 jours |
+| Nasdaq au-dessus de sa moyenne 100 j | rouge | yahoo, 2157 jours |
+| Stablecoins en hausse sur 30 j | rouge | DefiLlama, 3320 jours |
 | Prime Coinbase positive (7 j) | rouge | Coinbase vs Binance spot, 502 jours |
-| Gérants d'actifs CME en hausse (4 sem.) | vert | CFTC, 456 semaines |
+| Gérants d'actifs CME en hausse (4 sem.) | vert | CFTC, 457 semaines |
 | Risque géopolitique calme | vert | indice GPR, 15337 jours |
 | Hors fenêtre de décision de la Fed | vert | calendrier de la Fed (liste jusqu'à fin 2026) |
 | Ton de la presse mondiale sur les cryptos en amélioration | rouge | GDELT, 467 jours |
 | Presse mondiale : tensions géopolitiques calmes | vert | GDELT, 467 jours |
-| Indice Fear & Greed au-dessus de sa moyenne 30 j | vert | alternative.me, 3251 jours |
+| Indice Fear & Greed au-dessus de sa moyenne 30 j | vert | alternative.me, 3252 jours |
 
 ## Échanges avec Claude (connecteurs)
 
-Dernière lecture : 2026-12-30 — réponses de Claude du 2026-12-29T23:40Z lues : risque none, Keel.
+Dernière lecture : 2026-12-31 — réponses de Claude du 2026-12-30T23:41Z lues : risque none, Keel.
 
-- Risque signalé pour le 2026-12-29 : **none** — Aucun événement grave daté des dernières 24 heures trouvé (pas de piratage d'exchange, de panne d'Hyperliquid ni de décrochage de stablecoin confirmés). Le contexte géopolitique reste celui d'une trêve fragile Russie-Ukraine, sans escalade majeure nouvelle. 
-- Paper trading Keel au 2026-12-29 : -5.41 % en 47 jours, pire baisse 8.59 %. Paper 1000 $ depuis le 13/11 ; 61 % des ordres refusés (< 10 $ minimum) sur 7 jours ; écart au backtest Keel -27 bps.
+- Risque signalé pour le 2026-12-30 : **none** — Aucun événement grave daté des dernières 24 h trouvé (pas de piratage d'exchange, panne d'Hyperliquid, décrochage de stablecoin, choc réglementaire ni escalade majeure). Vague de piratages de Noël (24-27/12), plus ancienne et sans lien avec Hyperliquid. [source](https://en.cryptonomist.ch/2026/12/28/christmas-crypto-hacks/)
+- Paper trading Keel au 2026-12-30 : -5.63 % en 48 jours, pire baisse 8.59 %. Paper simulé 1000 $ depuis le 13/11 ; 48 évaluations, 47 jours ; écart au backtest Keel -21,6 bps (suivi correct) ; 56 % des ordres sous le minimum de 10 $.
 - Gros traders au 2026-11-25 : les plus acheteurs ADA +25, DOT +19, ARB +17 ; les plus vendeurs TIA -62, HBAR -70, LTC -75
 - 2026-12-05 · DOT : Aucune cause propre à DOT trouvée dans des sources datées. Le 4 décembre était une journée de liquidations massives sur tout le marché (environ 2,47 Md$ selon liqwall), ce qui est l'explication la plus plausible mais non confirmée. [source](https://liqwall.com/liquidations/2026-12-04) [source](https://www.cryptotimes.io/2026/12/05/crypto-liquidations-hit-1-02b-as-bitcoin-slides-below-49k/)
 - 2026-12-06 · HBAR : Aucune cause propre à HBAR trouvée dans des sources datées du 5 décembre 2026 ; les résultats retournés sont anciens ou non datés. 
@@ -40,194 +40,194 @@ Dernière lecture : 2026-12-30 — réponses de Claude du 2026-12-29T23:40Z lues
 
 ## Machine learning
 
-Dernier entraînement le 2026-12-30 sur l'historique 2020-01 → 2026-11 (62102 exemples). Modèles en service aujourd'hui : gbm, ridge.
+Dernier entraînement le 2026-12-31 sur l'historique 2020-01 → 2026-11 (62102 exemples). Modèles en service aujourd'hui : gbm, ridge.
 
 Ce que la régression a appris (poids les plus forts) : carry7 +0.051, brk21 +0.046, vol30 -0.046, mom7 -0.040, spring14 +0.031.
 
 ## Évolution (règles inventées par le laboratoire)
 
-99604297 règles explorées depuis le début en 314 passages (jugées sur l'apprentissage seul), 298 présentées à la validation, 2 en service.
+99792537 règles explorées depuis le début en 315 passages (jugées sur l'apprentissage seul), 304 présentées à la validation, 2 en service.
 
 Balayage exhaustif : 92490684 combinaisons sur 92490684 essayées (100.0 %) — TERMINÉ le 2026-11-28.
 
-Présentées à la validation au dernier passage (2026-12-30) :
+Présentées à la validation au dernier passage (2026-12-31) :
 
-- mix(a=brk,b=illiq,gate=cot,hold=5,k=5,la=42,lb=21,sa=1,sb=1,w=0.4) → porte non, déflaté 0.007
-- mix(a=riskmom,b=illiq,gate=cot,hold=3,k=5,la=21,lb=7,sa=1,sb=1,w=0.4) → porte non, déflaté 0.001
-- mix(a=mom,b=illiq,gate=gpr,hold=2,k=5,la=21,lb=10,sa=1,sb=1,w=0.4) → porte non, déflaté 0.0
-- mix(a=illiq,b=z,hold=5,k=5,la=10,lb=28,sa=1,sb=1,w=0.6) → porte non, déflaté 0.0
-- mix(a=vwapd,b=illiq,gate=fng,hold=14,k=5,la=5,lb=28,sa=1,sb=1,w=0.6) → porte non, déflaté 0.0
-- mix(a=z,b=illiq,gate=news_tone,hold=5,k=5,la=42,lb=28,sa=1,sb=1,w=0.4) → porte non, déflaté 0.0
+- mix(a=z,b=illiq,gate=news_tone,hold=7,k=5,la=28,lb=21,sa=1,sb=1,w=0.4) → porte non, déflaté 0.0
+- mix(a=illiq,b=brk,gate=news_tone,hold=1,k=0,la=10,lb=7,sa=1,sb=1,w=0.7) → porte non, déflaté 0.0
+- mix(a=illiq,b=vwapd,gate=geo_news,hold=14,k=5,la=7,lb=42,sa=1,sb=1,w=0.6) → porte non, déflaté 0.0
+- mix(a=illiq,b=riskmom,gate=news_tone,hold=3,k=4,la=7,lb=42,sa=1,sb=1,w=0.5) → porte non, déflaté 0.001
+- mix(a=brk,b=illiq,gate=fomc,hold=5,k=4,la=42,lb=14,sa=1,sb=1,w=0.4) → porte non, déflaté 0.0
+- mix(a=illiq,b=z,gate=risk_on,hold=7,k=5,la=2,lb=21,sa=1,sb=1,w=0.6) → porte non, déflaté 0.004
 
 Règles nées ici, en paper trading :
 
-- blend(carry=10,gate=risk_on,hold=1,k=0,mom=14,w=0.7) — née le 2026-11-14, Sharpe déflaté 0.401
-- blend(carry=7,gate=premium,hold=5,k=0,mom=10,w=0.5) — née le 2026-11-14, Sharpe déflaté 0.344
+- blend(carry=10,gate=risk_on,hold=1,k=0,mom=14,w=0.7) — née le 2026-11-14, Sharpe déflaté 0.397
+- blend(carry=7,gate=premium,hold=5,k=0,mom=10,w=0.5) — née le 2026-11-14, Sharpe déflaté 0.345
 
 ## Livres de paper trading
 
 | règle | capital $ | jours | rendement % | pire baisse % | Sharpe | ordres | ordres ignorés (< 10 $) | état | test séquentiel | porte backtest |
 |---|---|---|---|---|---|---|---|---|---|---|
-| blend(carry=10,gate=risk_on,hold=1,k=0,mom=14,w=0.7) | 1000 | 46 | -3.82 | 5.2 | -3.71 | 254 | 416 | paper | continue | oui |
-| blend(carry=10,gate=risk_on,hold=1,k=0,mom=14,w=0.7) | 50 | 46 | 0.0 | 0.0 | – | 0 | 550 | paper | continue | oui |
-| blend(carry=7,gate=claude_risk,hold=1,k=0,mom=14,w=0.7) | 1000 | 46 | -8.42 | 10.52 | -4.09 | 297 | 366 | paper | continue | oui |
-| blend(carry=7,gate=claude_risk,hold=1,k=0,mom=14,w=0.7) | 50 | 46 | 0.0 | 0.0 | – | 0 | 550 | paper | continue | oui |
-| blend(carry=7,gate=claude_risk,hold=7,k=0,mom=14,w=0.5) | 1000 | 46 | -5.06 | 6.72 | -3.34 | 166 | 425 | paper | continue | oui |
-| blend(carry=7,gate=claude_risk,hold=7,k=0,mom=14,w=0.5) | 50 | 46 | 0.0 | 0.0 | – | 0 | 550 | paper | continue | oui |
-| blend(carry=7,gate=cot,hold=1,k=0,mom=14,w=0.7) | 1000 | 47 | -3.5 | 5.83 | -2.61 | 252 | 425 | paper | continue | oui |
-| blend(carry=7,gate=cot,hold=1,k=0,mom=14,w=0.7) | 50 | 47 | 0.0 | 0.0 | – | 0 | 562 | paper | continue | oui |
-| blend(carry=7,gate=cot,hold=7,k=0,mom=14,w=0.5) | 1000 | 47 | -3.5 | 4.49 | -3.84 | 108 | 495 | paper | continue | oui |
-| blend(carry=7,gate=cot,hold=7,k=0,mom=14,w=0.5) | 50 | 47 | 0.0 | 0.0 | – | 0 | 562 | paper | continue | oui |
-| blend(carry=7,gate=fng,hold=1,k=0,mom=14,w=0.7) | 1000 | 47 | -4.05 | 6.37 | -2.97 | 260 | 417 | paper | continue | oui |
-| blend(carry=7,gate=fng,hold=1,k=0,mom=14,w=0.7) | 50 | 47 | 0.0 | 0.0 | – | 0 | 562 | paper | continue | oui |
-| blend(carry=7,gate=fng,hold=7,k=0,mom=14,w=0.5) | 1000 | 47 | -4.0 | 4.99 | -4.23 | 118 | 485 | paper | continue | oui |
-| blend(carry=7,gate=fng,hold=7,k=0,mom=14,w=0.5) | 50 | 47 | 0.0 | 0.0 | – | 0 | 562 | paper | continue | oui |
-| blend(carry=7,gate=fomc,hold=1,k=0,mom=14,w=0.7) | 1000 | 47 | -6.07 | 9.8 | -2.82 | 279 | 398 | paper | continue | oui |
-| blend(carry=7,gate=fomc,hold=1,k=0,mom=14,w=0.7) | 50 | 47 | 0.0 | 0.0 | – | 0 | 562 | paper | continue | oui |
-| blend(carry=7,gate=fomc,hold=7,k=0,mom=14,w=0.5) | 1000 | 47 | -4.42 | 6.35 | -2.83 | 134 | 469 | paper | continue | oui |
-| blend(carry=7,gate=fomc,hold=7,k=0,mom=14,w=0.5) | 50 | 47 | 0.0 | 0.0 | – | 0 | 562 | paper | continue | oui |
-| blend(carry=7,gate=geo_news,hold=1,k=0,mom=14,w=0.7) | 1000 | 47 | -6.8 | 10.51 | -3.08 | 260 | 417 | paper | continue | oui |
-| blend(carry=7,gate=geo_news,hold=1,k=0,mom=14,w=0.7) | 50 | 47 | 0.0 | 0.0 | – | 0 | 562 | paper | continue | oui |
-| blend(carry=7,gate=geo_news,hold=7,k=0,mom=14,w=0.5) | 1000 | 47 | -5.0 | 6.92 | -3.08 | 118 | 485 | paper | continue | oui |
-| blend(carry=7,gate=geo_news,hold=7,k=0,mom=14,w=0.5) | 50 | 47 | 0.0 | 0.0 | – | 0 | 562 | paper | continue | oui |
-| blend(carry=7,gate=gpr,hold=1,k=0,mom=14,w=0.7) | 1000 | 47 | -6.8 | 10.51 | -3.08 | 260 | 417 | paper | continue | oui |
-| blend(carry=7,gate=gpr,hold=1,k=0,mom=14,w=0.7) | 50 | 47 | 0.0 | 0.0 | – | 0 | 562 | paper | continue | oui |
-| blend(carry=7,gate=gpr,hold=7,k=0,mom=14,w=0.5) | 1000 | 47 | -5.0 | 6.92 | -3.08 | 118 | 485 | paper | continue | oui |
-| blend(carry=7,gate=gpr,hold=7,k=0,mom=14,w=0.5) | 50 | 47 | 0.0 | 0.0 | – | 0 | 562 | paper | continue | oui |
-| blend(carry=7,gate=nasdaq,hold=1,k=0,mom=14,w=0.7) | 1000 | 47 | -3.34 | 5.27 | -3.05 | 244 | 433 | paper | continue | oui |
-| blend(carry=7,gate=nasdaq,hold=1,k=0,mom=14,w=0.7) | 50 | 47 | 0.0 | 0.0 | – | 0 | 562 | paper | continue | oui |
-| blend(carry=7,gate=nasdaq,hold=7,k=0,mom=14,w=0.5) | 1000 | 47 | -2.43 | 3.43 | -3.0 | 98 | 505 | paper | continue | oui |
-| blend(carry=7,gate=nasdaq,hold=7,k=0,mom=14,w=0.5) | 50 | 47 | 0.0 | 0.0 | – | 0 | 562 | paper | continue | oui |
-| blend(carry=7,gate=news_tone,hold=1,k=0,mom=14,w=0.7) | 1000 | 47 | -6.88 | 9.35 | -3.78 | 375 | 302 | paper | continue | oui |
-| blend(carry=7,gate=news_tone,hold=1,k=0,mom=14,w=0.7) | 50 | 47 | 0.0 | 0.0 | – | 0 | 562 | paper | continue | oui |
-| blend(carry=7,gate=news_tone,hold=7,k=0,mom=14,w=0.5) | 1000 | 47 | -3.23 | 4.36 | -2.79 | 248 | 355 | paper | continue | oui |
-| blend(carry=7,gate=news_tone,hold=7,k=0,mom=14,w=0.5) | 50 | 47 | 0.0 | 0.0 | – | 0 | 562 | paper | continue | oui |
-| blend(carry=7,gate=premium,hold=1,k=0,mom=14,w=0.7) | 1000 | 47 | -3.34 | 5.27 | -3.05 | 244 | 433 | paper | continue | oui |
-| blend(carry=7,gate=premium,hold=1,k=0,mom=14,w=0.7) | 50 | 47 | 0.0 | 0.0 | – | 0 | 562 | paper | continue | oui |
-| blend(carry=7,gate=premium,hold=5,k=0,mom=10,w=0.5) | 1000 | 46 | -3.64 | 4.94 | -4.14 | 145 | 470 | paper | continue | oui |
-| blend(carry=7,gate=premium,hold=5,k=0,mom=10,w=0.5) | 50 | 46 | 0.0 | 0.0 | – | 0 | 550 | paper | continue | oui |
-| blend(carry=7,gate=premium,hold=7,k=0,mom=14,w=0.5) | 1000 | 47 | -2.43 | 3.43 | -3.0 | 98 | 505 | paper | continue | oui |
-| blend(carry=7,gate=premium,hold=7,k=0,mom=14,w=0.5) | 50 | 47 | 0.0 | 0.0 | – | 0 | 562 | paper | continue | oui |
-| blend(carry=7,gate=risk_on,hold=1,k=0,mom=14,w=0.7) | 1000 | 47 | -3.34 | 5.27 | -3.05 | 244 | 433 | paper | continue | oui |
-| blend(carry=7,gate=risk_on,hold=1,k=0,mom=14,w=0.7) | 50 | 47 | 0.0 | 0.0 | – | 0 | 562 | paper | continue | oui |
-| blend(carry=7,gate=risk_on,hold=7,k=0,mom=14,w=0.5) | 1000 | 47 | -2.43 | 3.43 | -3.0 | 98 | 505 | paper | continue | oui |
-| blend(carry=7,gate=risk_on,hold=7,k=0,mom=14,w=0.5) | 50 | 47 | 0.0 | 0.0 | – | 0 | 562 | paper | continue | oui |
-| blend(carry=7,gate=stable,hold=1,k=0,mom=14,w=0.7) | 1000 | 47 | -3.34 | 5.27 | -3.05 | 244 | 433 | paper | continue | oui |
-| blend(carry=7,gate=stable,hold=1,k=0,mom=14,w=0.7) | 50 | 47 | 0.0 | 0.0 | – | 0 | 562 | paper | continue | oui |
-| blend(carry=7,gate=stable,hold=7,k=0,mom=14,w=0.5) | 1000 | 47 | -2.43 | 3.43 | -3.0 | 98 | 505 | paper | continue | oui |
-| blend(carry=7,gate=stable,hold=7,k=0,mom=14,w=0.5) | 50 | 47 | 0.0 | 0.0 | – | 0 | 562 | paper | continue | oui |
-| blend(carry=7,hold=1,k=0,mom=14,w=0.5) | 1000 | 47 | -3.55 | 7.42 | -1.94 | 270 | 425 | paper | continue | oui |
-| blend(carry=7,hold=1,k=0,mom=14,w=0.5) | 50 | 47 | 0.0 | 0.0 | – | 0 | 574 | paper | continue | oui |
-| blend(carry=7,hold=1,k=0,mom=14,w=0.7) | 1000 | 47 | -6.46 | 10.51 | -2.91 | 270 | 424 | paper | continue | oui |
-| blend(carry=7,hold=1,k=0,mom=14,w=0.7) | 50 | 47 | 0.0 | 0.0 | – | 0 | 574 | paper | continue | oui |
-| blend(carry=7,hold=1,k=3,mom=14,w=0.5) | 1000 | 47 | -3.43 | 10.54 | -1.31 | 182 | 194 | paper | continue | oui |
-| blend(carry=7,hold=1,k=3,mom=14,w=0.5) | 50 | 47 | 0.0 | 0.0 | – | 0 | 288 | paper | continue | oui |
-| blend(carry=7,hold=1,k=3,mom=14,w=0.7) | 1000 | 47 | -6.53 | 15.66 | -2.09 | 174 | 198 | paper | continue | non |
-| blend(carry=7,hold=1,k=3,mom=14,w=0.7) | 50 | 47 | 0.0 | 0.0 | – | 0 | 288 | paper | continue | non |
-| blend(carry=7,hold=7,k=0,mom=14,w=0.5) | 1000 | 47 | -4.29 | 6.92 | -2.58 | 118 | 497 | paper | continue | oui |
-| blend(carry=7,hold=7,k=0,mom=14,w=0.5) | 50 | 47 | 0.0 | 0.0 | – | 0 | 574 | paper | continue | oui |
-| blend(carry=7,hold=7,k=0,mom=14,w=0.7) | 1000 | 47 | -7.62 | 7.95 | -3.87 | 119 | 495 | paper | continue | oui |
-| blend(carry=7,hold=7,k=0,mom=14,w=0.7) | 50 | 47 | 0.0 | 0.0 | – | 0 | 574 | paper | continue | oui |
-| blend(carry=7,hold=7,k=3,mom=14,w=0.5) | 1000 | 47 | -5.11 | 7.36 | -2.36 | 62 | 254 | paper | continue | non |
-| blend(carry=7,hold=7,k=3,mom=14,w=0.5) | 50 | 47 | 0.0 | 0.0 | – | 0 | 288 | paper | continue | non |
-| blend(carry=7,hold=7,k=3,mom=14,w=0.7) | 1000 | 47 | -1.47 | 6.26 | -0.58 | 61 | 254 | paper | continue | non |
-| blend(carry=7,hold=7,k=3,mom=14,w=0.7) | 50 | 47 | 0.0 | 0.0 | – | 0 | 288 | paper | continue | non |
-| carry(carry=14,hold=7,k=0) | 1000 | 47 | 6.62 | 1.81 | 3.78 | 84 | 515 | paper | continue | oui |
-| carry(carry=14,hold=7,k=0) | 50 | 47 | 0.0 | 0.0 | – | 0 | 574 | paper | continue | oui |
-| carry(carry=14,hold=7,k=3) | 1000 | 47 | 15.08 | 1.57 | 6.93 | 39 | 265 | paper | continue | non |
-| carry(carry=14,hold=7,k=3) | 50 | 47 | 0.0 | 0.0 | – | 0 | 288 | paper | continue | non |
-| carry(carry=3,hold=7,k=0) | 1000 | 47 | 6.32 | 2.85 | 4.39 | 120 | 493 | paper | continue | oui |
-| carry(carry=3,hold=7,k=0) | 50 | 47 | 0.0 | 0.0 | – | 0 | 574 | paper | continue | oui |
-| carry(carry=3,hold=7,k=3) | 1000 | 47 | -0.05 | 6.84 | 0.07 | 59 | 255 | paper | continue | non |
-| carry(carry=3,hold=7,k=3) | 50 | 47 | 0.0 | 0.0 | – | 0 | 288 | paper | continue | non |
-| carry(carry=7,hold=7,k=0) | 1000 | 47 | 3.7 | 1.66 | 2.82 | 108 | 501 | paper | continue | oui |
-| carry(carry=7,hold=7,k=0) | 50 | 47 | 0.0 | 0.0 | – | 0 | 574 | paper | continue | oui |
-| carry(carry=7,hold=7,k=3) | 1000 | 47 | 13.19 | 2.48 | 6.34 | 55 | 257 | paper | continue | oui |
-| carry(carry=7,hold=7,k=3) | 50 | 47 | 0.0 | 0.0 | – | 0 | 288 | paper | continue | oui |
-| mix(a=brk,b=carry,hold=7,k=0,la=21,lb=7,sa=1,sb=1,w=0.5) | 1000 | 46 | -2.86 | 4.96 | -1.41 | 117 | 473 | paper | continue | oui |
-| mix(a=brk,b=carry,hold=7,k=0,la=21,lb=7,sa=1,sb=1,w=0.5) | 50 | 46 | 0.0 | 0.0 | – | 0 | 550 | paper | continue | oui |
-| mix(a=maxret,b=carry,hold=7,k=0,la=14,lb=7,sa=-1,sb=1,w=0.5) | 1000 | 46 | 3.69 | 2.93 | 2.77 | 114 | 475 | paper | continue | oui |
-| mix(a=maxret,b=carry,hold=7,k=0,la=14,lb=7,sa=-1,sb=1,w=0.5) | 50 | 46 | 0.0 | 0.0 | – | 0 | 550 | paper | continue | oui |
-| mix(a=spring,b=carry,hold=1,k=0,la=14,lb=7,sa=1,sb=1,w=0.5) | 1000 | 46 | 0.65 | 4.37 | 0.43 | 291 | 390 | paper | continue | non |
-| mix(a=spring,b=carry,hold=1,k=0,la=14,lb=7,sa=1,sb=1,w=0.5) | 50 | 46 | 0.0 | 0.0 | – | 0 | 550 | paper | continue | non |
-| mix(a=vol,b=mom,hold=7,k=0,la=28,lb=14,sa=-1,sb=1,w=0.5) | 1000 | 46 | -1.14 | 4.35 | -0.48 | 101 | 483 | paper | continue | non |
-| mix(a=vol,b=mom,hold=7,k=0,la=28,lb=14,sa=-1,sb=1,w=0.5) | 50 | 46 | 0.0 | 0.0 | – | 0 | 550 | paper | continue | non |
-| mix(a=vsurge,b=mom,hold=1,k=0,la=7,lb=14,sa=1,sb=1,w=0.5) | 1000 | 46 | -7.16 | 7.69 | -4.86 | 535 | 261 | paper | continue | non |
-| mix(a=vsurge,b=mom,hold=1,k=0,la=7,lb=14,sa=1,sb=1,w=0.5) | 50 | 46 | 0.0 | 0.0 | – | 0 | 550 | paper | continue | non |
-| mix(a=z,b=carry,hold=1,k=0,la=10,lb=7,sa=-1,sb=1,w=0.5) | 1000 | 46 | 5.89 | 1.91 | 3.21 | 415 | 327 | paper | continue | non |
-| mix(a=z,b=carry,hold=1,k=0,la=10,lb=7,sa=-1,sb=1,w=0.5) | 50 | 46 | 0.0 | 0.0 | – | 0 | 550 | paper | continue | non |
-| ml(hold=7,k=0,model=gbm) | 1000 | 47 | 5.08 | 2.08 | 3.28 | 155 | 466 | paper | continue | non |
-| ml(hold=7,k=0,model=gbm) | 50 | 47 | 0.0 | 0.0 | – | 0 | 562 | paper | continue | non |
-| ml(hold=7,k=0,model=ridge) | 1000 | 47 | 4.74 | 4.7 | 2.45 | 125 | 482 | paper | continue | non |
-| ml(hold=7,k=0,model=ridge) | 50 | 47 | 0.0 | 0.0 | – | 0 | 562 | paper | continue | non |
-| premium(hold=1) | 1000 | 47 | 0.0 | 0.0 | – | 0 | 0 | paper | continue | non |
-| premium(hold=1) | 50 | 47 | 0.0 | 0.0 | – | 0 | 0 | paper | continue | non |
-| trend(gate=nasdaq,hold=1,mom=14) | 1000 | 47 | -4.61 | 4.61 | -5.6 | 132 | 199 | paper | continue | non |
-| trend(gate=nasdaq,hold=1,mom=14) | 50 | 47 | 0.0 | 0.0 | – | 0 | 276 | paper | continue | non |
-| trend(gate=premium,hold=1,mom=14) | 1000 | 47 | -4.61 | 4.61 | -5.6 | 132 | 199 | paper | continue | non |
-| trend(gate=premium,hold=1,mom=14) | 50 | 47 | 0.0 | 0.0 | – | 0 | 276 | paper | continue | non |
-| trend(gate=risk_on,hold=1,mom=14) | 1000 | 47 | -4.61 | 4.61 | -5.6 | 132 | 199 | paper | continue | non |
-| trend(gate=risk_on,hold=1,mom=14) | 50 | 47 | 0.0 | 0.0 | – | 0 | 276 | paper | continue | non |
-| trend(hold=1,mom=14) | 1000 | 47 | -8.94 | 9.05 | -5.52 | 136 | 200 | paper | continue | non |
-| trend(hold=1,mom=14) | 50 | 47 | 0.0 | 0.0 | – | 0 | 279 | paper | continue | non |
-| trend(hold=1,mom=28) | 1000 | 47 | -0.28 | 0.44 | -1.93 | 8 | 8 | paper | continue | non |
-| trend(hold=1,mom=28) | 50 | 47 | 0.0 | 0.0 | – | 0 | 12 | paper | continue | non |
-| trend(hold=1,mom=7) | 1000 | 47 | -7.46 | 8.98 | -3.34 | 227 | 323 | paper | continue | non |
-| trend(hold=1,mom=7) | 50 | 47 | 0.0 | 0.0 | – | 0 | 440 | paper | continue | non |
-| ts(hold=1,l=10,s=-1,sig=z) | 1000 | 46 | -6.75 | 18.57 | -0.83 | 229 | 1149 | paper | continue | non |
-| ts(hold=1,l=10,s=-1,sig=z) | 50 | 46 | 0.0 | 0.0 | – | 0 | 1377 | paper | continue | non |
-| ts(hold=1,l=14,s=-1,sig=vwapd) | 1000 | 46 | -2.31 | 16.84 | -0.17 | 196 | 1182 | paper | continue | non |
-| ts(hold=1,l=14,s=-1,sig=vwapd) | 50 | 46 | 0.0 | 0.0 | – | 0 | 1378 | paper | continue | non |
-| ts(hold=1,l=14,s=1,sig=spring) | 1000 | 46 | 0.54 | 8.16 | 0.29 | 219 | 253 | paper | continue | non |
-| ts(hold=1,l=14,s=1,sig=spring) | 50 | 46 | 0.0 | 0.0 | – | 0 | 366 | paper | continue | non |
-| ts(hold=1,l=14,s=1,sig=vwapd) | 1000 | 46 | -1.89 | 11.89 | -0.1 | 196 | 1182 | paper | continue | non |
-| ts(hold=1,l=14,s=1,sig=vwapd) | 50 | 46 | 0.0 | 0.0 | – | 0 | 1378 | paper | continue | non |
-| ts(hold=1,l=21,s=1,sig=brk) | 1000 | 46 | 4.41 | 13.42 | 0.87 | 127 | 1251 | paper | continue | non |
-| ts(hold=1,l=21,s=1,sig=brk) | 50 | 46 | 0.0 | 0.0 | – | 0 | 1378 | paper | continue | non |
-| whales(hold=1,k=0) | 1000 | 46 | -3.53 | 3.53 | -4.58 | 82 | 19 | paper | continue | non |
-| whales(hold=1,k=0) | 50 | 46 | 0.0 | 0.0 | – | 0 | 60 | paper | continue | non |
-| whales(hold=1,k=3) | 1000 | 46 | -2.35 | 2.38 | -3.31 | 42 | 9 | paper | continue | non |
-| whales(hold=1,k=3) | 50 | 46 | 0.0 | 0.0 | – | 0 | 30 | paper | continue | non |
-| xsmom(hold=7,k=0,mom=14) | 1000 | 47 | -12.43 | 12.7 | -5.25 | 118 | 494 | paper | continue | non |
-| xsmom(hold=7,k=0,mom=14) | 50 | 47 | 0.0 | 0.0 | – | 0 | 574 | paper | continue | non |
-| xsmom(hold=7,k=0,mom=28) | 1000 | 47 | -2.55 | 7.27 | -1.27 | 91 | 512 | paper | continue | non |
-| xsmom(hold=7,k=0,mom=28) | 50 | 47 | 0.0 | 0.0 | – | 0 | 574 | paper | continue | non |
+| blend(carry=10,gate=risk_on,hold=1,k=0,mom=14,w=0.7) | 1000 | 47 | -3.28 | 5.2 | -3.06 | 258 | 426 | paper | continue | oui |
+| blend(carry=10,gate=risk_on,hold=1,k=0,mom=14,w=0.7) | 50 | 47 | 0.0 | 0.0 | – | 0 | 562 | paper | continue | oui |
+| blend(carry=7,gate=claude_risk,hold=1,k=0,mom=14,w=0.7) | 1000 | 47 | -7.63 | 10.52 | -3.58 | 301 | 376 | paper | continue | oui |
+| blend(carry=7,gate=claude_risk,hold=1,k=0,mom=14,w=0.7) | 50 | 47 | 0.0 | 0.0 | – | 0 | 562 | paper | continue | oui |
+| blend(carry=7,gate=claude_risk,hold=7,k=0,mom=14,w=0.5) | 1000 | 47 | -4.27 | 6.72 | -2.7 | 166 | 437 | paper | continue | oui |
+| blend(carry=7,gate=claude_risk,hold=7,k=0,mom=14,w=0.5) | 50 | 47 | 0.0 | 0.0 | – | 0 | 562 | paper | continue | oui |
+| blend(carry=7,gate=cot,hold=1,k=0,mom=14,w=0.7) | 1000 | 48 | -2.66 | 5.83 | -1.88 | 256 | 435 | paper | continue | oui |
+| blend(carry=7,gate=cot,hold=1,k=0,mom=14,w=0.7) | 50 | 48 | 0.0 | 0.0 | – | 0 | 574 | paper | continue | oui |
+| blend(carry=7,gate=cot,hold=7,k=0,mom=14,w=0.5) | 1000 | 48 | -2.69 | 4.49 | -2.72 | 108 | 507 | paper | continue | oui |
+| blend(carry=7,gate=cot,hold=7,k=0,mom=14,w=0.5) | 50 | 48 | 0.0 | 0.0 | – | 0 | 574 | paper | continue | oui |
+| blend(carry=7,gate=fng,hold=1,k=0,mom=14,w=0.7) | 1000 | 48 | -3.22 | 6.37 | -2.24 | 264 | 427 | paper | continue | oui |
+| blend(carry=7,gate=fng,hold=1,k=0,mom=14,w=0.7) | 50 | 48 | 0.0 | 0.0 | – | 0 | 574 | paper | continue | oui |
+| blend(carry=7,gate=fng,hold=7,k=0,mom=14,w=0.5) | 1000 | 48 | -3.19 | 4.99 | -3.13 | 118 | 497 | paper | continue | oui |
+| blend(carry=7,gate=fng,hold=7,k=0,mom=14,w=0.5) | 50 | 48 | 0.0 | 0.0 | – | 0 | 574 | paper | continue | oui |
+| blend(carry=7,gate=fomc,hold=1,k=0,mom=14,w=0.7) | 1000 | 48 | -5.25 | 9.8 | -2.36 | 283 | 408 | paper | continue | oui |
+| blend(carry=7,gate=fomc,hold=1,k=0,mom=14,w=0.7) | 50 | 48 | 0.0 | 0.0 | – | 0 | 574 | paper | continue | oui |
+| blend(carry=7,gate=fomc,hold=7,k=0,mom=14,w=0.5) | 1000 | 48 | -3.61 | 6.35 | -2.22 | 134 | 481 | paper | continue | oui |
+| blend(carry=7,gate=fomc,hold=7,k=0,mom=14,w=0.5) | 50 | 48 | 0.0 | 0.0 | – | 0 | 574 | paper | continue | oui |
+| blend(carry=7,gate=geo_news,hold=1,k=0,mom=14,w=0.7) | 1000 | 48 | -5.99 | 10.51 | -2.63 | 264 | 427 | paper | continue | oui |
+| blend(carry=7,gate=geo_news,hold=1,k=0,mom=14,w=0.7) | 50 | 48 | 0.0 | 0.0 | – | 0 | 574 | paper | continue | oui |
+| blend(carry=7,gate=geo_news,hold=7,k=0,mom=14,w=0.5) | 1000 | 48 | -4.2 | 6.92 | -2.49 | 118 | 497 | paper | continue | oui |
+| blend(carry=7,gate=geo_news,hold=7,k=0,mom=14,w=0.5) | 50 | 48 | 0.0 | 0.0 | – | 0 | 574 | paper | continue | oui |
+| blend(carry=7,gate=gpr,hold=1,k=0,mom=14,w=0.7) | 1000 | 48 | -5.99 | 10.51 | -2.63 | 264 | 427 | paper | continue | oui |
+| blend(carry=7,gate=gpr,hold=1,k=0,mom=14,w=0.7) | 50 | 48 | 0.0 | 0.0 | – | 0 | 574 | paper | continue | oui |
+| blend(carry=7,gate=gpr,hold=7,k=0,mom=14,w=0.5) | 1000 | 48 | -4.2 | 6.92 | -2.49 | 118 | 497 | paper | continue | oui |
+| blend(carry=7,gate=gpr,hold=7,k=0,mom=14,w=0.5) | 50 | 48 | 0.0 | 0.0 | – | 0 | 574 | paper | continue | oui |
+| blend(carry=7,gate=nasdaq,hold=1,k=0,mom=14,w=0.7) | 1000 | 48 | -2.88 | 5.27 | -2.55 | 248 | 443 | paper | continue | oui |
+| blend(carry=7,gate=nasdaq,hold=1,k=0,mom=14,w=0.7) | 50 | 48 | 0.0 | 0.0 | – | 0 | 574 | paper | continue | oui |
+| blend(carry=7,gate=nasdaq,hold=7,k=0,mom=14,w=0.5) | 1000 | 48 | -2.02 | 3.43 | -2.4 | 98 | 517 | paper | continue | oui |
+| blend(carry=7,gate=nasdaq,hold=7,k=0,mom=14,w=0.5) | 50 | 48 | 0.0 | 0.0 | – | 0 | 574 | paper | continue | oui |
+| blend(carry=7,gate=news_tone,hold=1,k=0,mom=14,w=0.7) | 1000 | 48 | -6.48 | 9.35 | -3.49 | 379 | 312 | paper | continue | oui |
+| blend(carry=7,gate=news_tone,hold=1,k=0,mom=14,w=0.7) | 50 | 48 | 0.0 | 0.0 | – | 0 | 574 | paper | continue | oui |
+| blend(carry=7,gate=news_tone,hold=7,k=0,mom=14,w=0.5) | 1000 | 48 | -2.83 | 4.36 | -2.37 | 248 | 367 | paper | continue | oui |
+| blend(carry=7,gate=news_tone,hold=7,k=0,mom=14,w=0.5) | 50 | 48 | 0.0 | 0.0 | – | 0 | 574 | paper | continue | oui |
+| blend(carry=7,gate=premium,hold=1,k=0,mom=14,w=0.7) | 1000 | 48 | -2.88 | 5.27 | -2.55 | 248 | 443 | paper | continue | oui |
+| blend(carry=7,gate=premium,hold=1,k=0,mom=14,w=0.7) | 50 | 48 | 0.0 | 0.0 | – | 0 | 574 | paper | continue | oui |
+| blend(carry=7,gate=premium,hold=5,k=0,mom=10,w=0.5) | 1000 | 47 | -3.83 | 5.13 | -4.32 | 145 | 482 | paper | continue | oui |
+| blend(carry=7,gate=premium,hold=5,k=0,mom=10,w=0.5) | 50 | 47 | 0.0 | 0.0 | – | 0 | 562 | paper | continue | oui |
+| blend(carry=7,gate=premium,hold=7,k=0,mom=14,w=0.5) | 1000 | 48 | -2.02 | 3.43 | -2.4 | 98 | 517 | paper | continue | oui |
+| blend(carry=7,gate=premium,hold=7,k=0,mom=14,w=0.5) | 50 | 48 | 0.0 | 0.0 | – | 0 | 574 | paper | continue | oui |
+| blend(carry=7,gate=risk_on,hold=1,k=0,mom=14,w=0.7) | 1000 | 48 | -2.88 | 5.27 | -2.55 | 248 | 443 | paper | continue | oui |
+| blend(carry=7,gate=risk_on,hold=1,k=0,mom=14,w=0.7) | 50 | 48 | 0.0 | 0.0 | – | 0 | 574 | paper | continue | oui |
+| blend(carry=7,gate=risk_on,hold=7,k=0,mom=14,w=0.5) | 1000 | 48 | -2.02 | 3.43 | -2.4 | 98 | 517 | paper | continue | oui |
+| blend(carry=7,gate=risk_on,hold=7,k=0,mom=14,w=0.5) | 50 | 48 | 0.0 | 0.0 | – | 0 | 574 | paper | continue | oui |
+| blend(carry=7,gate=stable,hold=1,k=0,mom=14,w=0.7) | 1000 | 48 | -2.88 | 5.27 | -2.55 | 248 | 443 | paper | continue | oui |
+| blend(carry=7,gate=stable,hold=1,k=0,mom=14,w=0.7) | 50 | 48 | 0.0 | 0.0 | – | 0 | 574 | paper | continue | oui |
+| blend(carry=7,gate=stable,hold=7,k=0,mom=14,w=0.5) | 1000 | 48 | -2.02 | 3.43 | -2.4 | 98 | 517 | paper | continue | oui |
+| blend(carry=7,gate=stable,hold=7,k=0,mom=14,w=0.5) | 50 | 48 | 0.0 | 0.0 | – | 0 | 574 | paper | continue | oui |
+| blend(carry=7,hold=1,k=0,mom=14,w=0.5) | 1000 | 48 | -3.08 | 7.42 | -1.65 | 278 | 433 | paper | continue | oui |
+| blend(carry=7,hold=1,k=0,mom=14,w=0.5) | 50 | 48 | 0.0 | 0.0 | – | 0 | 586 | paper | continue | oui |
+| blend(carry=7,hold=1,k=0,mom=14,w=0.7) | 1000 | 48 | -5.65 | 10.51 | -2.47 | 274 | 434 | paper | continue | oui |
+| blend(carry=7,hold=1,k=0,mom=14,w=0.7) | 50 | 48 | 0.0 | 0.0 | – | 0 | 586 | paper | continue | oui |
+| blend(carry=7,hold=1,k=3,mom=14,w=0.5) | 1000 | 48 | -3.59 | 10.54 | -1.36 | 184 | 199 | paper | continue | oui |
+| blend(carry=7,hold=1,k=3,mom=14,w=0.5) | 50 | 48 | 0.0 | 0.0 | – | 0 | 294 | paper | continue | oui |
+| blend(carry=7,hold=1,k=3,mom=14,w=0.7) | 1000 | 48 | -5.96 | 15.66 | -1.87 | 178 | 202 | paper | continue | non |
+| blend(carry=7,hold=1,k=3,mom=14,w=0.7) | 50 | 48 | 0.0 | 0.0 | – | 0 | 294 | paper | continue | non |
+| blend(carry=7,hold=7,k=0,mom=14,w=0.5) | 1000 | 48 | -3.48 | 6.92 | -2.01 | 118 | 509 | paper | continue | oui |
+| blend(carry=7,hold=7,k=0,mom=14,w=0.5) | 50 | 48 | 0.0 | 0.0 | – | 0 | 586 | paper | continue | oui |
+| blend(carry=7,hold=7,k=0,mom=14,w=0.7) | 1000 | 48 | -6.74 | 7.95 | -3.3 | 119 | 507 | paper | continue | oui |
+| blend(carry=7,hold=7,k=0,mom=14,w=0.7) | 50 | 48 | 0.0 | 0.0 | – | 0 | 586 | paper | continue | oui |
+| blend(carry=7,hold=7,k=3,mom=14,w=0.5) | 1000 | 48 | -5.0 | 7.36 | -2.28 | 62 | 260 | paper | continue | non |
+| blend(carry=7,hold=7,k=3,mom=14,w=0.5) | 50 | 48 | 0.0 | 0.0 | – | 0 | 294 | paper | continue | non |
+| blend(carry=7,hold=7,k=3,mom=14,w=0.7) | 1000 | 48 | -1.35 | 6.26 | -0.51 | 61 | 260 | paper | continue | non |
+| blend(carry=7,hold=7,k=3,mom=14,w=0.7) | 50 | 48 | 0.0 | 0.0 | – | 0 | 294 | paper | continue | non |
+| carry(carry=14,hold=7,k=0) | 1000 | 48 | 6.43 | 1.98 | 3.63 | 84 | 527 | paper | continue | oui |
+| carry(carry=14,hold=7,k=0) | 50 | 48 | 0.0 | 0.0 | – | 0 | 586 | paper | continue | oui |
+| carry(carry=14,hold=7,k=3) | 1000 | 48 | 13.96 | 2.27 | 6.24 | 39 | 271 | paper | continue | non |
+| carry(carry=14,hold=7,k=3) | 50 | 48 | 0.0 | 0.0 | – | 0 | 294 | paper | continue | non |
+| carry(carry=3,hold=7,k=0) | 1000 | 48 | 6.32 | 2.85 | 4.34 | 120 | 505 | paper | continue | oui |
+| carry(carry=3,hold=7,k=0) | 50 | 48 | 0.0 | 0.0 | – | 0 | 586 | paper | continue | oui |
+| carry(carry=3,hold=7,k=3) | 1000 | 48 | 0.56 | 6.84 | 0.32 | 59 | 261 | paper | continue | non |
+| carry(carry=3,hold=7,k=3) | 50 | 48 | 0.0 | 0.0 | – | 0 | 294 | paper | continue | non |
+| carry(carry=7,hold=7,k=0) | 1000 | 48 | 4.0 | 1.66 | 3.0 | 108 | 513 | paper | continue | oui |
+| carry(carry=7,hold=7,k=0) | 50 | 48 | 0.0 | 0.0 | – | 0 | 586 | paper | continue | oui |
+| carry(carry=7,hold=7,k=3) | 1000 | 48 | 12.85 | 2.48 | 6.09 | 55 | 263 | paper | continue | oui |
+| carry(carry=7,hold=7,k=3) | 50 | 48 | 0.0 | 0.0 | – | 0 | 294 | paper | continue | oui |
+| mix(a=brk,b=carry,hold=7,k=0,la=21,lb=7,sa=1,sb=1,w=0.5) | 1000 | 47 | -2.85 | 4.96 | -1.39 | 117 | 485 | paper | continue | oui |
+| mix(a=brk,b=carry,hold=7,k=0,la=21,lb=7,sa=1,sb=1,w=0.5) | 50 | 47 | 0.0 | 0.0 | – | 0 | 562 | paper | continue | oui |
+| mix(a=maxret,b=carry,hold=7,k=0,la=14,lb=7,sa=-1,sb=1,w=0.5) | 1000 | 47 | 2.77 | 3.14 | 2.01 | 114 | 487 | paper | continue | oui |
+| mix(a=maxret,b=carry,hold=7,k=0,la=14,lb=7,sa=-1,sb=1,w=0.5) | 50 | 47 | 0.0 | 0.0 | – | 0 | 562 | paper | continue | oui |
+| mix(a=spring,b=carry,hold=1,k=0,la=14,lb=7,sa=1,sb=1,w=0.5) | 1000 | 47 | -0.66 | 4.37 | -0.28 | 295 | 400 | paper | continue | non |
+| mix(a=spring,b=carry,hold=1,k=0,la=14,lb=7,sa=1,sb=1,w=0.5) | 50 | 47 | 0.0 | 0.0 | – | 0 | 562 | paper | continue | non |
+| mix(a=vol,b=mom,hold=7,k=0,la=28,lb=14,sa=-1,sb=1,w=0.5) | 1000 | 47 | -2.05 | 5.24 | -0.92 | 101 | 495 | paper | continue | non |
+| mix(a=vol,b=mom,hold=7,k=0,la=28,lb=14,sa=-1,sb=1,w=0.5) | 50 | 47 | 0.0 | 0.0 | – | 0 | 562 | paper | continue | non |
+| mix(a=vsurge,b=mom,hold=1,k=0,la=7,lb=14,sa=1,sb=1,w=0.5) | 1000 | 47 | -6.6 | 7.69 | -4.34 | 547 | 267 | paper | continue | non |
+| mix(a=vsurge,b=mom,hold=1,k=0,la=7,lb=14,sa=1,sb=1,w=0.5) | 50 | 47 | 0.0 | 0.0 | – | 0 | 562 | paper | continue | non |
+| mix(a=z,b=carry,hold=1,k=0,la=10,lb=7,sa=-1,sb=1,w=0.5) | 1000 | 47 | 4.82 | 2.57 | 2.57 | 423 | 335 | paper | continue | non |
+| mix(a=z,b=carry,hold=1,k=0,la=10,lb=7,sa=-1,sb=1,w=0.5) | 50 | 47 | 0.0 | 0.0 | – | 0 | 562 | paper | continue | non |
+| ml(hold=7,k=0,model=gbm) | 1000 | 48 | 4.35 | 2.08 | 2.75 | 159 | 476 | paper | continue | non |
+| ml(hold=7,k=0,model=gbm) | 50 | 48 | 0.0 | 0.0 | – | 0 | 574 | paper | continue | non |
+| ml(hold=7,k=0,model=ridge) | 1000 | 48 | 4.58 | 4.7 | 2.34 | 125 | 494 | paper | continue | non |
+| ml(hold=7,k=0,model=ridge) | 50 | 48 | 0.0 | 0.0 | – | 0 | 574 | paper | continue | non |
+| premium(hold=1) | 1000 | 48 | 0.0 | 0.0 | – | 0 | 0 | paper | continue | non |
+| premium(hold=1) | 50 | 48 | 0.0 | 0.0 | – | 0 | 0 | paper | continue | non |
+| trend(gate=nasdaq,hold=1,mom=14) | 1000 | 48 | -3.42 | 4.61 | -3.53 | 135 | 221 | paper | continue | non |
+| trend(gate=nasdaq,hold=1,mom=14) | 50 | 48 | 0.0 | 0.0 | – | 0 | 301 | paper | continue | non |
+| trend(gate=premium,hold=1,mom=14) | 1000 | 48 | -3.42 | 4.61 | -3.53 | 135 | 221 | paper | continue | non |
+| trend(gate=premium,hold=1,mom=14) | 50 | 48 | 0.0 | 0.0 | – | 0 | 301 | paper | continue | non |
+| trend(gate=risk_on,hold=1,mom=14) | 1000 | 48 | -3.42 | 4.61 | -3.53 | 135 | 221 | paper | continue | non |
+| trend(gate=risk_on,hold=1,mom=14) | 50 | 48 | 0.0 | 0.0 | – | 0 | 301 | paper | continue | non |
+| trend(hold=1,mom=14) | 1000 | 48 | -6.68 | 9.05 | -3.46 | 139 | 222 | paper | continue | non |
+| trend(hold=1,mom=14) | 50 | 48 | 0.0 | 0.0 | – | 0 | 304 | paper | continue | non |
+| trend(hold=1,mom=28) | 1000 | 48 | -0.28 | 0.44 | -1.94 | 10 | 8 | paper | continue | non |
+| trend(hold=1,mom=28) | 50 | 48 | 0.0 | 0.0 | – | 0 | 14 | paper | continue | non |
+| trend(hold=1,mom=7) | 1000 | 48 | -6.58 | 8.98 | -2.85 | 237 | 328 | paper | continue | non |
+| trend(hold=1,mom=7) | 50 | 48 | 0.0 | 0.0 | – | 0 | 455 | paper | continue | non |
+| ts(hold=1,l=10,s=-1,sig=z) | 1000 | 47 | -5.27 | 18.57 | -0.58 | 240 | 1168 | paper | continue | non |
+| ts(hold=1,l=10,s=-1,sig=z) | 50 | 47 | 0.0 | 0.0 | – | 0 | 1407 | paper | continue | non |
+| ts(hold=1,l=14,s=-1,sig=vwapd) | 1000 | 47 | -1.47 | 16.84 | -0.02 | 202 | 1206 | paper | continue | non |
+| ts(hold=1,l=14,s=-1,sig=vwapd) | 50 | 47 | 0.0 | 0.0 | – | 0 | 1408 | paper | continue | non |
+| ts(hold=1,l=14,s=1,sig=spring) | 1000 | 47 | 0.17 | 8.16 | 0.18 | 223 | 256 | paper | continue | non |
+| ts(hold=1,l=14,s=1,sig=spring) | 50 | 47 | 0.0 | 0.0 | – | 0 | 371 | paper | continue | non |
+| ts(hold=1,l=14,s=1,sig=vwapd) | 1000 | 47 | -2.79 | 12.7 | -0.25 | 202 | 1206 | paper | continue | non |
+| ts(hold=1,l=14,s=1,sig=vwapd) | 50 | 47 | 0.0 | 0.0 | – | 0 | 1408 | paper | continue | non |
+| ts(hold=1,l=21,s=1,sig=brk) | 1000 | 47 | 3.14 | 14.48 | 0.69 | 135 | 1273 | paper | continue | non |
+| ts(hold=1,l=21,s=1,sig=brk) | 50 | 47 | 0.0 | 0.0 | – | 0 | 1408 | paper | continue | non |
+| whales(hold=1,k=0) | 1000 | 47 | -3.53 | 3.53 | -4.53 | 82 | 19 | paper | continue | non |
+| whales(hold=1,k=0) | 50 | 47 | 0.0 | 0.0 | – | 0 | 60 | paper | continue | non |
+| whales(hold=1,k=3) | 1000 | 47 | -2.35 | 2.38 | -3.28 | 42 | 9 | paper | continue | non |
+| whales(hold=1,k=3) | 50 | 47 | 0.0 | 0.0 | – | 0 | 30 | paper | continue | non |
+| xsmom(hold=7,k=0,mom=14) | 1000 | 48 | -12.26 | 12.7 | -5.11 | 118 | 506 | paper | continue | non |
+| xsmom(hold=7,k=0,mom=14) | 50 | 48 | 0.0 | 0.0 | – | 0 | 586 | paper | continue | non |
+| xsmom(hold=7,k=0,mom=28) | 1000 | 48 | -3.11 | 7.81 | -1.54 | 91 | 524 | paper | continue | non |
+| xsmom(hold=7,k=0,mom=28) | 50 | 48 | 0.0 | 0.0 | – | 0 | 586 | paper | continue | non |
 
 ## Fiche de score du catalogue (62 règles, historique long)
 
 | règle | porte | Sharpe < 2024 | Sharpe ≥ 2024 | IC 95 % | rendement ≥ 2024 coûts ×2 % | baisse ≥ 2024 % | données propres (≥ 2026-07) % | Sharpe déflaté |
 |---|---|---|---|---|---|---|---|---|
-| blend(carry=7,gate=risk_on,hold=7,k=0,mom=14,w=0.5) | oui | 1.04 | 1.56 | [0.59, 2.62] | 116.4 | 12.5 | -9.0 | 0.395 |
-| blend(carry=10,gate=risk_on,hold=1,k=0,mom=14,w=0.7) | oui | 1.1 | 1.57 | [0.52, 2.56] | 95.6 | 18.2 | -8.6 | 0.401 |
-| blend(carry=7,gate=nasdaq,hold=1,k=0,mom=14,w=0.7) | oui | 1.21 | 1.56 | [0.49, 2.59] | 87.2 | 14.8 | -12.7 | 0.393 |
-| blend(carry=7,gate=premium,hold=5,k=0,mom=10,w=0.5) | oui | 0.82 | 1.48 | [0.46, 2.61] | 77.3 | 11.3 | -2.8 | 0.344 |
-| blend(carry=7,gate=stable,hold=7,k=0,mom=14,w=0.5) | oui | 1.0 | 1.44 | [0.45, 2.52] | 106.9 | 12.4 | -9.8 | 0.324 |
-| blend(carry=7,gate=cot,hold=7,k=0,mom=14,w=0.5) | oui | 1.03 | 1.4 | [0.45, 2.38] | 80.3 | 10.7 | -6.9 | 0.296 |
-| mix(a=brk,b=carry,hold=7,k=0,la=21,lb=7,sa=1,sb=1,w=0.5) | oui | 1.51 | 1.34 | [0.43, 2.36] | 92.7 | 13.6 | -11.3 | 0.263 |
+| blend(carry=7,gate=risk_on,hold=7,k=0,mom=14,w=0.5) | oui | 1.04 | 1.55 | [0.58, 2.6] | 115.3 | 12.5 | -9.0 | 0.39 |
+| blend(carry=10,gate=risk_on,hold=1,k=0,mom=14,w=0.7) | oui | 1.1 | 1.56 | [0.51, 2.56] | 94.8 | 18.2 | -8.6 | 0.397 |
+| blend(carry=7,gate=nasdaq,hold=1,k=0,mom=14,w=0.7) | oui | 1.21 | 1.56 | [0.49, 2.59] | 87.2 | 14.8 | -12.7 | 0.394 |
+| blend(carry=7,gate=premium,hold=5,k=0,mom=10,w=0.5) | oui | 0.82 | 1.48 | [0.46, 2.61] | 77.3 | 11.3 | -2.8 | 0.345 |
+| blend(carry=7,gate=cot,hold=7,k=0,mom=14,w=0.5) | oui | 1.03 | 1.4 | [0.45, 2.38] | 80.3 | 10.7 | -6.9 | 0.297 |
+| blend(carry=7,gate=stable,hold=7,k=0,mom=14,w=0.5) | oui | 1.0 | 1.44 | [0.44, 2.51] | 105.8 | 12.9 | -9.8 | 0.32 |
+| mix(a=brk,b=carry,hold=7,k=0,la=21,lb=7,sa=1,sb=1,w=0.5) | oui | 1.51 | 1.34 | [0.43, 2.36] | 92.7 | 13.6 | -11.3 | 0.264 |
 | blend(carry=7,gate=premium,hold=7,k=0,mom=14,w=0.5) | oui | 0.95 | 1.5 | [0.41, 2.57] | 83.0 | 10.2 | -7.1 | 0.354 |
 | blend(carry=7,gate=gpr,hold=1,k=0,mom=14,w=0.7) | oui | 1.32 | 1.5 | [0.41, 2.53] | 83.4 | 14.9 | -12.1 | 0.354 |
 | blend(carry=7,gate=fng,hold=1,k=0,mom=14,w=0.7) | oui | 1.41 | 1.51 | [0.41, 2.52] | 58.2 | 12.1 | -10.4 | 0.361 |
-| blend(carry=7,gate=risk_on,hold=1,k=0,mom=14,w=0.7) | oui | 1.14 | 1.49 | [0.4, 2.52] | 81.2 | 14.8 | -9.4 | 0.351 |
 | carry(carry=7,hold=7,k=0) | oui | 0.7 | 1.23 | [0.39, 2.07] | 70.4 | 12.6 | 0.6 | 0.199 |
-| blend(carry=7,hold=1,k=0,mom=14,w=0.7) | oui | 1.28 | 1.44 | [0.33, 2.48] | 76.1 | 15.1 | -12.1 | 0.315 |
+| blend(carry=7,gate=risk_on,hold=1,k=0,mom=14,w=0.7) | oui | 1.14 | 1.49 | [0.39, 2.52] | 80.4 | 14.8 | -9.4 | 0.348 |
+| blend(carry=7,hold=1,k=0,mom=14,w=0.7) | oui | 1.28 | 1.44 | [0.33, 2.48] | 76.1 | 15.1 | -12.1 | 0.316 |
 | blend(carry=7,gate=nasdaq,hold=7,k=0,mom=14,w=0.5) | oui | 1.14 | 1.39 | [0.33, 2.47] | 95.0 | 17.1 | -15.2 | 0.287 |
 | blend(carry=7,gate=gpr,hold=7,k=0,mom=14,w=0.5) | oui | 1.16 | 1.36 | [0.33, 2.45] | 98.6 | 15.8 | -13.9 | 0.272 |
-| blend(carry=7,gate=fng,hold=7,k=0,mom=14,w=0.5) | oui | 0.96 | 1.35 | [0.33, 2.42] | 64.5 | 12.6 | -9.7 | 0.267 |
+| blend(carry=7,gate=fng,hold=7,k=0,mom=14,w=0.5) | oui | 0.96 | 1.35 | [0.33, 2.42] | 64.5 | 12.6 | -9.7 | 0.268 |
 | blend(carry=7,gate=geo_news,hold=1,k=0,mom=14,w=0.7) | oui | 1.28 | 1.43 | [0.33, 2.46] | 74.9 | 15.1 | -12.1 | 0.31 |
-| blend(carry=7,gate=claude_risk,hold=1,k=0,mom=14,w=0.7) | oui | 1.28 | 1.44 | [0.33, 2.48] | 76.1 | 15.1 | -12.1 | 0.315 |
-| blend(carry=7,gate=stable,hold=1,k=0,mom=14,w=0.7) | oui | 1.16 | 1.39 | [0.31, 2.44] | 70.0 | 14.6 | -9.8 | 0.287 |
+| blend(carry=7,gate=claude_risk,hold=1,k=0,mom=14,w=0.7) | oui | 1.28 | 1.44 | [0.33, 2.48] | 76.1 | 15.1 | -12.1 | 0.316 |
 | blend(carry=7,hold=1,k=0,mom=14,w=0.5) | oui | 1.66 | 1.21 | [0.3, 2.18] | 46.9 | 11.2 | -1.0 | 0.193 |
-| blend(carry=7,hold=7,k=0,mom=14,w=0.5) | oui | 1.15 | 1.33 | [0.29, 2.46] | 97.5 | 15.8 | -13.9 | 0.259 |
-| blend(carry=7,gate=claude_risk,hold=7,k=0,mom=14,w=0.5) | oui | 1.15 | 1.33 | [0.29, 2.46] | 97.5 | 15.8 | -13.9 | 0.259 |
+| blend(carry=7,gate=stable,hold=1,k=0,mom=14,w=0.7) | oui | 1.16 | 1.38 | [0.3, 2.43] | 69.3 | 14.6 | -9.8 | 0.284 |
+| blend(carry=7,hold=7,k=0,mom=14,w=0.5) | oui | 1.15 | 1.33 | [0.29, 2.46] | 97.5 | 15.8 | -13.9 | 0.26 |
+| blend(carry=7,gate=claude_risk,hold=7,k=0,mom=14,w=0.5) | oui | 1.15 | 1.33 | [0.29, 2.46] | 97.5 | 15.8 | -13.9 | 0.26 |
 | blend(carry=7,gate=geo_news,hold=7,k=0,mom=14,w=0.5) | oui | 1.14 | 1.33 | [0.28, 2.45] | 96.4 | 15.8 | -13.9 | 0.257 |
-| blend(carry=7,gate=premium,hold=1,k=0,mom=14,w=0.7) | oui | 1.08 | 1.38 | [0.28, 2.43] | 56.8 | 16.1 | -6.1 | 0.279 |
+| blend(carry=7,gate=premium,hold=1,k=0,mom=14,w=0.7) | oui | 1.08 | 1.38 | [0.28, 2.43] | 56.8 | 16.1 | -6.1 | 0.28 |
 | blend(carry=7,gate=news_tone,hold=7,k=0,mom=14,w=0.5) | oui | 1.1 | 1.26 | [0.26, 2.3] | 57.2 | 15.7 | -13.8 | 0.221 |
-| blend(carry=7,gate=cot,hold=1,k=0,mom=14,w=0.7) | oui | 1.18 | 1.26 | [0.26, 2.25] | 50.0 | 14.4 | -9.1 | 0.216 |
+| blend(carry=7,gate=cot,hold=1,k=0,mom=14,w=0.7) | oui | 1.18 | 1.26 | [0.26, 2.25] | 50.0 | 14.4 | -9.1 | 0.217 |
 | blend(carry=7,hold=1,k=3,mom=14,w=0.5) | oui | 1.35 | 1.2 | [0.25, 2.26] | 69.8 | 20.9 | -1.5 | 0.183 |
-| carry(carry=3,hold=7,k=0) | oui | 0.63 | 1.21 | [0.24, 2.31] | 61.6 | 14.9 | -13.0 | 0.193 |
-| blend(carry=7,gate=fomc,hold=1,k=0,mom=14,w=0.7) | oui | 1.29 | 1.32 | [0.22, 2.35] | 60.2 | 17.1 | -14.9 | 0.245 |
+| carry(carry=3,hold=7,k=0) | oui | 0.63 | 1.21 | [0.24, 2.31] | 61.6 | 14.9 | -13.0 | 0.194 |
+| blend(carry=7,gate=fomc,hold=1,k=0,mom=14,w=0.7) | oui | 1.29 | 1.32 | [0.22, 2.35] | 60.2 | 17.1 | -14.9 | 0.246 |
 | blend(carry=7,gate=fomc,hold=7,k=0,mom=14,w=0.5) | oui | 1.18 | 1.23 | [0.21, 2.34] | 82.6 | 17.1 | -14.6 | 0.207 |
-| blend(carry=7,hold=7,k=0,mom=14,w=0.7) | oui | 0.88 | 1.24 | [0.18, 2.32] | 96.1 | 15.9 | -9.8 | 0.211 |
+| blend(carry=7,hold=7,k=0,mom=14,w=0.7) | oui | 0.88 | 1.24 | [0.18, 2.32] | 96.1 | 15.9 | -9.8 | 0.212 |
 | carry(carry=14,hold=7,k=0) | oui | 0.42 | 1.07 | [0.09, 2.09] | 58.2 | 13.6 | -1.9 | 0.136 |
 | blend(carry=7,gate=news_tone,hold=1,k=0,mom=14,w=0.7) | oui | 1.34 | 1.12 | [0.07, 2.15] | 29.2 | 16.4 | -14.2 | 0.153 |
 | mix(a=maxret,b=carry,hold=7,k=0,la=14,lb=7,sa=-1,sb=1,w=0.5) | oui | 0.21 | 0.98 | [0.05, 2.0] | 54.4 | 13.1 | -0.8 | 0.104 |
@@ -244,11 +244,11 @@ Règles nées ici, en paper trading :
 | ml(hold=7,k=0,model=ridge) | non | 0.8 | 0.66 | [-0.36, 1.72] | 28.4 | 23.6 | -18.2 | 0.036 |
 | mix(a=spring,b=carry,hold=1,k=0,la=14,lb=7,sa=1,sb=1,w=0.5) | non | 0.42 | 0.62 | [-0.36, 1.62] | -5.6 | 13.1 | 3.1 | 0.03 |
 | premium(hold=1) | non | 1.4 | 0.66 | [-0.42, 1.7] | 63.3 | 26.6 | 0.0 | 0.035 |
-| ml(hold=7,k=0,model=gbm) | non | -0.09 | 0.56 | [-0.47, 1.69] | 17.1 | 22.1 | -18.8 | 0.025 |
+| ml(hold=7,k=0,model=gbm) | non | -0.09 | 0.65 | [-0.42, 1.79] | 23.1 | 21.4 | -16.9 | 0.035 |
 | ts(hold=1,l=14,s=1,sig=spring) | non | -1.07 | 0.14 | [-0.84, 1.09] | -9.0 | 20.9 | 3.3 | 0.004 |
 | ts(hold=1,l=21,s=1,sig=brk) | non | 0.67 | 0.2 | [-0.92, 1.33] | -20.4 | 62.9 | 2.6 | 0.005 |
 | trend(gate=premium,hold=1,mom=14) | non | 1.27 | 0.3 | [-0.95, 1.57] | 7.1 | 49.2 | 6.4 | 0.009 |
-| trend(gate=risk_on,hold=1,mom=14) | non | 1.31 | 0.23 | [-1.05, 1.5] | -3.4 | 53.9 | 6.3 | 0.006 |
+| trend(gate=risk_on,hold=1,mom=14) | non | 1.31 | 0.23 | [-1.05, 1.5] | -3.5 | 54.0 | 6.3 | 0.006 |
 | mix(a=vsurge,b=mom,hold=1,k=0,la=7,lb=14,sa=1,sb=1,w=0.5) | non | 0.46 | -0.09 | [-1.07, 0.93] | -53.6 | 39.4 | -1.7 | 0.001 |
 | ts(hold=1,l=14,s=1,sig=vwapd) | non | 0.46 | -0.05 | [-1.09, 1.06] | -49.4 | 61.2 | -10.5 | 0.001 |
 | trend(gate=nasdaq,hold=1,mom=14) | non | 1.5 | 0.17 | [-1.11, 1.46] | -9.3 | 55.8 | 8.5 | 0.004 |
@@ -262,9 +262,6 @@ Règles nées ici, en paper trading :
 
 ## Journal des décisions (les 40 dernières)
 
-- 2026-12-17 — fiche de score recalculée sur 2020-01 → 2026-11 : 35 règles sur 62 passent la porte
-- 2026-12-18 — modèles ML ré-entraînés sur 62102 exemples
-- 2026-12-18 — ÉVOLUTION : 175920 règles explorées en 10995 générations, 6 présentées à la validation (0 en attente du prochain examen), 2 règles nées en service (97538937 explorées et 226 présentées depuis le début)
 - 2026-12-18 — fiche de score recalculée sur 2020-01 → 2026-11 : 35 règles sur 62 passent la porte
 - 2026-12-19 — modèles ML ré-entraînés sur 62102 exemples
 - 2026-12-19 — ÉVOLUTION : 213296 règles explorées en 13331 générations, 6 présentées à la validation (0 en attente du prochain examen), 2 règles nées en service (97752233 explorées et 232 présentées depuis le début)
@@ -302,3 +299,6 @@ Règles nées ici, en paper trading :
 - 2026-12-30 — modèles ML ré-entraînés sur 62102 exemples
 - 2026-12-30 — ÉVOLUTION : 120848 règles explorées en 7553 générations, 6 présentées à la validation (0 en attente du prochain examen), 2 règles nées en service (99604297 explorées et 298 présentées depuis le début)
 - 2026-12-30 — fiche de score recalculée sur 2020-01 → 2026-11 : 35 règles sur 62 passent la porte
+- 2026-12-31 — modèles ML ré-entraînés sur 62102 exemples
+- 2026-12-31 — ÉVOLUTION : 188240 règles explorées en 11765 générations, 6 présentées à la validation (0 en attente du prochain examen), 2 règles nées en service (99792537 explorées et 304 présentées depuis le début)
+- 2026-12-31 — fiche de score recalculée sur 2020-01 → 2026-11 : 35 règles sur 62 passent la porte
