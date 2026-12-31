@@ -1,18 +1,1 @@
-{
- "answered_at": "2026-12-30T23:41:27Z",
- "answers": {
-  "risk_check": {
-   "level": "none",
-   "summary": "Aucun événement grave daté des dernières 24 h trouvé (pas de piratage d'exchange, panne d'Hyperliquid, décrochage de stablecoin, choc réglementaire ni escalade majeure). Vague de piratages de Noël (24-27/12), plus ancienne et sans lien avec Hyperliquid.",
-   "sources": [
-    "https://en.cryptonomist.ch/2026/12/28/christmas-crypto-hacks/"
-   ]
-  },
-  "keel_status": {
-   "return_pct": -5.63,
-   "max_dd_pct": 8.59,
-   "days": 48,
-   "note": "Paper simulé 1000 $ depuis le 13/11 ; 48 évaluations, 47 jours ; écart au backtest Keel -21,6 bps (suivi correct) ; 56 % des ordres sous le minimum de 10 $."
-  }
- }
-}
+{"answered_at": "2026-12-31T23:45:00Z", "answers": {"risk_check": {"level": "none", "summary": "Aucun événement grave daté des dernières 24 heures trouvé (pas de piratage d'exchange, de panne d'Hyperliquid, de décrochage de stablecoin ni de choc réglementaire ou militaire majeur nouveau). Une vague de piratages de projets crypto autour de Noël (25-28/12) est signalée, hors fenêtre de 24 h.", "sources": ["https://cryptobriefing.com/crypto-worst-christmas-hacks-record/"]}, "keel_status": {"return_pct": -5.49, "max_dd_pct": 8.59, "days": 49, "note": "Paper simulé, capital 1000 $, depuis le 13/11 (48 jours, 49 évaluations). Drawdown courant 6,7 %. Écart au backtest Keel de -18,5 bps. 52 % des ordres récents refusés (< 10 $ minimum)."}}}
