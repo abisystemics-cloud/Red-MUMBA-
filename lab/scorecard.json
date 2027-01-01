@@ -19,28 +19,28 @@
     "turnover_per_month": 13.6
    },
    "post": {
-    "sharpe": 1.21,
+    "sharpe": 1.19,
     "return_pct": 101.3,
-    "cagr_pct": 27.1,
+    "cagr_pct": 26.2,
     "max_dd_pct": 11.2,
-    "orders_per_month": 166.0,
-    "turnover_per_month": 13.9
+    "orders_per_month": 161.0,
+    "turnover_per_month": 13.5
    },
    "clean": {
-    "sharpe": -0.06,
+    "sharpe": -0.05,
     "return_pct": -1.0,
-    "cagr_pct": -2.3,
+    "cagr_pct": -2.0,
     "max_dd_pct": 10.8,
-    "orders_per_month": 153.0,
-    "turnover_per_month": 12.8
+    "orders_per_month": 127.0,
+    "turnover_per_month": 10.7
    },
    "post_cost_x2_return_pct": 46.9,
    "post_sharpe_ci95": [
-    0.3,
-    2.18
+    0.21,
+    2.1
    ],
-   "post_daily_vol": 0.01144731822594315,
-   "deflated_sharpe": 0.193,
+   "post_daily_vol": 0.011284751493320701,
+   "deflated_sharpe": 0.191,
    "gate": true
   },
   "blend(carry=7,hold=1,k=3,mom=14,w=0.5)": {
@@ -61,28 +61,28 @@
     "turnover_per_month": 14.8
    },
    "post": {
-    "sharpe": 1.2,
+    "sharpe": 1.18,
     "return_pct": 150.7,
-    "cagr_pct": 37.0,
+    "cagr_pct": 35.8,
     "max_dd_pct": 20.9,
-    "orders_per_month": 103.0,
-    "turnover_per_month": 17.1
+    "orders_per_month": 100.0,
+    "turnover_per_month": 16.6
    },
    "clean": {
     "sharpe": -0.02,
     "return_pct": -1.5,
-    "cagr_pct": -3.6,
+    "cagr_pct": -3.0,
     "max_dd_pct": 11.3,
-    "orders_per_month": 91.0,
-    "turnover_per_month": 15.2
+    "orders_per_month": 76.0,
+    "turnover_per_month": 12.6
    },
    "post_cost_x2_return_pct": 69.8,
    "post_sharpe_ci95": [
-    0.25,
-    2.26
+    0.14,
+    2.13
    ],
-   "post_daily_vol": 0.015756431050509976,
-   "deflated_sharpe": 0.183,
+   "post_daily_vol": 0.015532654821709185,
+   "deflated_sharpe": 0.182,
    "gate": true
   },
   "blend(carry=7,hold=7,k=0,mom=14,w=0.5)": {
@@ -103,28 +103,28 @@
     "turnover_per_month": 4.6
    },
    "post": {
-    "sharpe": 1.33,
+    "sharpe": 1.31,
     "return_pct": 119.3,
-    "cagr_pct": 30.9,
-    "max_dd_pct": 15.8,
-    "orders_per_month": 53.0,
-    "turnover_per_month": 4.6
-   },
-   "clean": {
-    "sharpe": -1.89,
-    "return_pct": -13.9,
-    "cagr_pct": -30.0,
+    "cagr_pct": 29.9,
     "max_dd_pct": 15.8,
     "orders_per_month": 51.0,
     "turnover_per_month": 4.5
    },
+   "clean": {
+    "sharpe": -1.72,
+    "return_pct": -13.9,
+    "cagr_pct": -25.7,
+    "max_dd_pct": 15.8,
+    "orders_per_month": 42.0,
+    "turnover_per_month": 3.7
+   },
    "post_cost_x2_return_pct": 97.5,
    "post_sharpe_ci95": [
-    0.29,
-    2.46
+    0.25,
+    2.31
    ],
-   "post_daily_vol": 0.011527673037333238,
-   "deflated_sharpe": 0.26,
+   "post_daily_vol": 0.01136410677169504,
+   "deflated_sharpe": 0.258,
    "gate": true
   },
   "blend(carry=7,hold=7,k=3,mom=14,w=0.5)": {
@@ -145,28 +145,28 @@
     "turnover_per_month": 4.9
    },
    "post": {
-    "sharpe": 1.03,
+    "sharpe": 1.01,
     "return_pct": 123.3,
-    "cagr_pct": 31.7,
+    "cagr_pct": 30.7,
     "max_dd_pct": 22.4,
-    "orders_per_month": 32.0,
-    "turnover_per_month": 5.5
+    "orders_per_month": 31.0,
+    "turnover_per_month": 5.3
    },
    "clean": {
-    "sharpe": -1.51,
+    "sharpe": -1.38,
     "return_pct": -15.1,
-    "cagr_pct": -32.3,
+    "cagr_pct": -27.7,
     "max_dd_pct": 19.2,
-    "orders_per_month": 30.0,
-    "turnover_per_month": 5.0
+    "orders_per_month": 25.0,
+    "turnover_per_month": 4.2
    },
    "post_cost_x2_return_pct": 97.3,
    "post_sharpe_ci95": [
-    -0.01,
-    2.09
+    -0.05,
+    2.01
    ],
-   "post_daily_vol": 0.016569499719254494,
-   "deflated_sharpe": 0.118,
+   "post_daily_vol": 0.01633393914792292,
+   "deflated_sharpe": 0.117,
    "gate": false
   },
   "blend(carry=7,hold=1,k=0,mom=14,w=0.7)": {
@@ -187,28 +187,28 @@
     "turnover_per_month": 15.0
    },
    "post": {
-    "sharpe": 1.44,
+    "sharpe": 1.42,
     "return_pct": 144.6,
-    "cagr_pct": 35.9,
+    "cagr_pct": 34.7,
     "max_dd_pct": 15.1,
-    "orders_per_month": 173.0,
-    "turnover_per_month": 14.4
+    "orders_per_month": 168.0,
+    "turnover_per_month": 14.0
    },
    "clean": {
-    "sharpe": -1.6,
+    "sharpe": -1.46,
     "return_pct": -12.1,
-    "cagr_pct": -26.5,
+    "cagr_pct": -22.6,
     "max_dd_pct": 14.9,
-    "orders_per_month": 153.0,
-    "turnover_per_month": 12.8
+    "orders_per_month": 127.0,
+    "turnover_per_month": 10.7
    },
    "post_cost_x2_return_pct": 76.1,
    "post_sharpe_ci95": [
-    0.33,
-    2.48
+    0.32,
+    2.42
    ],
-   "post_daily_vol": 0.0121530745363349,
-   "deflated_sharpe": 0.316,
+   "post_daily_vol": 0.011980767636787445,
+   "deflated_sharpe": 0.314,
    "gate": true
   },
   "blend(carry=7,hold=1,k=3,mom=14,w=0.7)": {
@@ -229,27 +229,27 @@
     "turnover_per_month": 16.1
    },
    "post": {
-    "sharpe": 0.72,
+    "sharpe": 0.71,
     "return_pct": 66.9,
-    "cagr_pct": 19.2,
+    "cagr_pct": 18.6,
     "max_dd_pct": 30.9,
-    "orders_per_month": 104.0,
-    "turnover_per_month": 17.3
+    "orders_per_month": 101.0,
+    "turnover_per_month": 16.9
    },
    "clean": {
-    "sharpe": -2.36,
+    "sharpe": -2.15,
     "return_pct": -23.1,
-    "cagr_pct": -46.6,
+    "cagr_pct": -40.7,
     "max_dd_pct": 24.8,
-    "orders_per_month": 106.0,
-    "turnover_per_month": 17.6
+    "orders_per_month": 88.0,
+    "turnover_per_month": 14.7
    },
    "post_cost_x2_return_pct": 12.5,
    "post_sharpe_ci95": [
-    -0.34,
+    -0.42,
     1.8
    ],
-   "post_daily_vol": 0.01640508472508842,
+   "post_daily_vol": 0.01617152052697082,
    "deflated_sharpe": 0.042,
    "gate": false
   },
@@ -271,28 +271,28 @@
     "turnover_per_month": 4.8
    },
    "post": {
-    "sharpe": 1.24,
+    "sharpe": 1.22,
     "return_pct": 118.1,
-    "cagr_pct": 30.6,
+    "cagr_pct": 29.7,
     "max_dd_pct": 15.9,
-    "orders_per_month": 53.0,
-    "turnover_per_month": 4.7
+    "orders_per_month": 51.0,
+    "turnover_per_month": 4.5
    },
    "clean": {
-    "sharpe": -1.27,
+    "sharpe": -1.16,
     "return_pct": -9.8,
-    "cagr_pct": -21.8,
+    "cagr_pct": -18.5,
     "max_dd_pct": 15.6,
-    "orders_per_month": 51.0,
-    "turnover_per_month": 4.6
+    "orders_per_month": 42.0,
+    "turnover_per_month": 3.8
    },
    "post_cost_x2_return_pct": 96.1,
    "post_sharpe_ci95": [
-    0.18,
-    2.32
+    0.11,
+    2.26
    ],
-   "post_daily_vol": 0.012488046858839627,
-   "deflated_sharpe": 0.212,
+   "post_daily_vol": 0.012310740226584172,
+   "deflated_sharpe": 0.21,
    "gate": true
   },
   "blend(carry=7,hold=7,k=3,mom=14,w=0.7)": {
@@ -313,28 +313,28 @@
     "turnover_per_month": 5.1
    },
    "post": {
-    "sharpe": 1.12,
+    "sharpe": 1.11,
     "return_pct": 148.8,
-    "cagr_pct": 36.7,
+    "cagr_pct": 35.5,
     "max_dd_pct": 29.3,
-    "orders_per_month": 33.0,
-    "turnover_per_month": 5.6
+    "orders_per_month": 32.0,
+    "turnover_per_month": 5.4
    },
    "clean": {
-    "sharpe": -0.68,
+    "sharpe": -0.62,
     "return_pct": -8.1,
-    "cagr_pct": -18.3,
+    "cagr_pct": -15.4,
     "max_dd_pct": 17.0,
-    "orders_per_month": 31.0,
-    "turnover_per_month": 5.2
+    "orders_per_month": 25.0,
+    "turnover_per_month": 4.3
    },
    "post_cost_x2_return_pct": 119.3,
    "post_sharpe_ci95": [
-    -0.01,
-    2.24
+    -0.03,
+    2.18
    ],
-   "post_daily_vol": 0.016975356502784176,
-   "deflated_sharpe": 0.151,
+   "post_daily_vol": 0.016734160175730504,
+   "deflated_sharpe": 0.149,
    "gate": false
   },
   "carry(carry=3,hold=7,k=0)": {
@@ -353,28 +353,28 @@
     "turnover_per_month": 4.6
    },
    "post": {
-    "sharpe": 1.21,
+    "sharpe": 1.19,
     "return_pct": 79.8,
-    "cagr_pct": 22.3,
+    "cagr_pct": 21.6,
     "max_dd_pct": 14.9,
-    "orders_per_month": 53.0,
-    "turnover_per_month": 4.7
+    "orders_per_month": 51.0,
+    "turnover_per_month": 4.6
    },
    "clean": {
-    "sharpe": -1.84,
+    "sharpe": -1.68,
     "return_pct": -13.0,
-    "cagr_pct": -28.2,
+    "cagr_pct": -24.1,
     "max_dd_pct": 14.9,
-    "orders_per_month": 50.0,
-    "turnover_per_month": 4.6
+    "orders_per_month": 42.0,
+    "turnover_per_month": 3.8
    },
    "post_cost_x2_return_pct": 61.6,
    "post_sharpe_ci95": [
-    0.24,
-    2.31
+    0.19,
+    2.2
    ],
-   "post_daily_vol": 0.009417745653535096,
-   "deflated_sharpe": 0.194,
+   "post_daily_vol": 0.009284002728802365,
+   "deflated_sharpe": 0.192,
    "gate": true
   },
   "carry(carry=3,hold=7,k=3)": {
@@ -393,27 +393,27 @@
     "turnover_per_month": 5.1
    },
    "post": {
-    "sharpe": 0.86,
+    "sharpe": 0.85,
     "return_pct": 78.7,
-    "cagr_pct": 22.0,
+    "cagr_pct": 21.3,
     "max_dd_pct": 25.5,
     "orders_per_month": 31.0,
-    "turnover_per_month": 5.4
+    "turnover_per_month": 5.2
    },
    "clean": {
-    "sharpe": -2.03,
+    "sharpe": -1.85,
     "return_pct": -16.8,
-    "cagr_pct": -35.6,
+    "cagr_pct": -30.6,
     "max_dd_pct": 19.9,
-    "orders_per_month": 29.0,
-    "turnover_per_month": 5.0
+    "orders_per_month": 24.0,
+    "turnover_per_month": 4.1
    },
    "post_cost_x2_return_pct": 58.2,
    "post_sharpe_ci95": [
-    -0.15,
-    1.89
+    -0.1,
+    1.79
    ],
-   "post_daily_vol": 0.014274937391707859,
+   "post_daily_vol": 0.014071828558555866,
    "deflated_sharpe": 0.067,
    "gate": false
   },
@@ -433,28 +433,28 @@
     "turnover_per_month": 4.1
    },
    "post": {
-    "sharpe": 1.23,
+    "sharpe": 1.22,
     "return_pct": 86.8,
-    "cagr_pct": 23.9,
+    "cagr_pct": 23.1,
     "max_dd_pct": 12.6,
-    "orders_per_month": 46.0,
-    "turnover_per_month": 4.0
+    "orders_per_month": 45.0,
+    "turnover_per_month": 3.9
    },
    "clean": {
-    "sharpe": 0.17,
+    "sharpe": 0.16,
     "return_pct": 0.6,
-    "cagr_pct": 1.5,
+    "cagr_pct": 1.2,
     "max_dd_pct": 5.1,
-    "orders_per_month": 44.0,
-    "turnover_per_month": 3.9
+    "orders_per_month": 36.0,
+    "turnover_per_month": 3.3
    },
    "post_cost_x2_return_pct": 70.4,
    "post_sharpe_ci95": [
-    0.39,
-    2.07
+    0.34,
+    2.09
    ],
-   "post_daily_vol": 0.009823182604418394,
-   "deflated_sharpe": 0.199,
+   "post_daily_vol": 0.00968370706040664,
+   "deflated_sharpe": 0.198,
    "gate": true
   },
   "carry(carry=7,hold=7,k=3)": {
@@ -473,28 +473,28 @@
     "turnover_per_month": 4.5
    },
    "post": {
-    "sharpe": 1.05,
+    "sharpe": 1.04,
     "return_pct": 92.5,
-    "cagr_pct": 25.2,
+    "cagr_pct": 24.4,
     "max_dd_pct": 19.6,
-    "orders_per_month": 30.0,
-    "turnover_per_month": 5.1
+    "orders_per_month": 29.0,
+    "turnover_per_month": 4.9
    },
    "clean": {
-    "sharpe": -0.65,
+    "sharpe": -0.59,
     "return_pct": -6.2,
-    "cagr_pct": -14.2,
+    "cagr_pct": -11.9,
     "max_dd_pct": 11.7,
-    "orders_per_month": 28.0,
-    "turnover_per_month": 4.7
+    "orders_per_month": 23.0,
+    "turnover_per_month": 3.9
    },
    "post_cost_x2_return_pct": 71.6,
    "post_sharpe_ci95": [
-    0.02,
-    2.01
+    0.03,
+    2.0
    ],
-   "post_daily_vol": 0.012631752983826978,
-   "deflated_sharpe": 0.13,
+   "post_daily_vol": 0.012452197241973337,
+   "deflated_sharpe": 0.129,
    "gate": true
   },
   "carry(carry=14,hold=7,k=0)": {
@@ -513,28 +513,28 @@
     "turnover_per_month": 2.9
    },
    "post": {
-    "sharpe": 1.07,
+    "sharpe": 1.05,
     "return_pct": 67.9,
-    "cagr_pct": 19.4,
+    "cagr_pct": 18.8,
     "max_dd_pct": 13.6,
-    "orders_per_month": 31.0,
+    "orders_per_month": 30.0,
     "turnover_per_month": 2.6
    },
    "clean": {
-    "sharpe": -0.2,
+    "sharpe": -0.18,
     "return_pct": -1.9,
-    "cagr_pct": -4.4,
+    "cagr_pct": -3.7,
     "max_dd_pct": 6.6,
-    "orders_per_month": 31.0,
-    "turnover_per_month": 2.6
+    "orders_per_month": 26.0,
+    "turnover_per_month": 2.2
    },
    "post_cost_x2_return_pct": 58.2,
    "post_sharpe_ci95": [
-    0.09,
-    2.09
+    0.07,
+    2.04
    ],
-   "post_daily_vol": 0.009509991887807236,
-   "deflated_sharpe": 0.136,
+   "post_daily_vol": 0.009374824217693664,
+   "deflated_sharpe": 0.135,
    "gate": true
   },
   "carry(carry=14,hold=7,k=3)": {
@@ -553,28 +553,28 @@
     "turnover_per_month": 3.0
    },
    "post": {
-    "sharpe": 0.9,
+    "sharpe": 0.89,
     "return_pct": 84.4,
-    "cagr_pct": 23.3,
+    "cagr_pct": 22.6,
     "max_dd_pct": 21.0,
-    "orders_per_month": 21.0,
-    "turnover_per_month": 3.5
+    "orders_per_month": 20.0,
+    "turnover_per_month": 3.4
    },
    "clean": {
-    "sharpe": 0.17,
+    "sharpe": 0.15,
     "return_pct": 0.5,
-    "cagr_pct": 1.3,
+    "cagr_pct": 1.1,
     "max_dd_pct": 17.0,
-    "orders_per_month": 20.0,
-    "turnover_per_month": 3.3
+    "orders_per_month": 17.0,
+    "turnover_per_month": 2.8
    },
    "post_cost_x2_return_pct": 70.3,
    "post_sharpe_ci95": [
-    -0.08,
-    1.84
+    -0.0,
+    1.86
    ],
-   "post_daily_vol": 0.014419287134061003,
-   "deflated_sharpe": 0.081,
+   "post_daily_vol": 0.01421415803059319,
+   "deflated_sharpe": 0.08,
    "gate": false
   },
   "xsmom(hold=7,k=0,mom=14)": {
@@ -593,27 +593,27 @@
     "turnover_per_month": 4.8
    },
    "post": {
-    "sharpe": 0.79,
+    "sharpe": 0.78,
     "return_pct": 61.9,
-    "cagr_pct": 18.0,
+    "cagr_pct": 17.4,
     "max_dd_pct": 25.0,
-    "orders_per_month": 51.0,
-    "turnover_per_month": 4.6
+    "orders_per_month": 49.0,
+    "turnover_per_month": 4.5
    },
    "clean": {
-    "sharpe": -1.55,
+    "sharpe": -1.41,
     "return_pct": -13.6,
-    "cagr_pct": -29.4,
+    "cagr_pct": -25.1,
     "max_dd_pct": 17.2,
-    "orders_per_month": 50.0,
-    "turnover_per_month": 4.4
+    "orders_per_month": 41.0,
+    "turnover_per_month": 3.7
    },
    "post_cost_x2_return_pct": 45.9,
    "post_sharpe_ci95": [
-    -0.32,
-    2.01
+    -0.35,
+    1.9
    ],
-   "post_daily_vol": 0.01295059954918341,
+   "post_daily_vol": 0.012766274618938263,
    "deflated_sharpe": 0.058,
    "gate": false
   },
@@ -635,25 +635,25 @@
    "post": {
     "sharpe": -0.07,
     "return_pct": -13.6,
-    "cagr_pct": -4.9,
+    "cagr_pct": -4.8,
     "max_dd_pct": 36.1,
-    "orders_per_month": 38.0,
-    "turnover_per_month": 3.3
+    "orders_per_month": 37.0,
+    "turnover_per_month": 3.2
    },
    "clean": {
-    "sharpe": -1.56,
+    "sharpe": -1.42,
     "return_pct": -14.7,
-    "cagr_pct": -31.7,
+    "cagr_pct": -27.1,
     "max_dd_pct": 17.0,
-    "orders_per_month": 39.0,
-    "turnover_per_month": 3.3
+    "orders_per_month": 33.0,
+    "turnover_per_month": 2.8
    },
    "post_cost_x2_return_pct": -19.9,
    "post_sharpe_ci95": [
     -1.13,
-    1.02
+    0.98
    ],
-   "post_daily_vol": 0.013294323169785129,
+   "post_daily_vol": 0.013104790090645364,
    "deflated_sharpe": 0.001,
    "gate": false
   },
@@ -674,25 +674,25 @@
    "post": {
     "sharpe": 0.07,
     "return_pct": -12.4,
-    "cagr_pct": -4.4,
+    "cagr_pct": -4.3,
     "max_dd_pct": 63.7,
-    "orders_per_month": 155.0,
-    "turnover_per_month": 5.2
+    "orders_per_month": 151.0,
+    "turnover_per_month": 5.0
    },
    "clean": {
-    "sharpe": 1.23,
+    "sharpe": 1.12,
     "return_pct": 16.5,
-    "cagr_pct": 43.9,
+    "cagr_pct": 35.3,
     "max_dd_pct": 14.3,
-    "orders_per_month": 133.0,
-    "turnover_per_month": 4.4
+    "orders_per_month": 111.0,
+    "turnover_per_month": 3.7
    },
    "post_cost_x2_return_pct": -22.2,
    "post_sharpe_ci95": [
-    -1.19,
-    1.32
+    -1.24,
+    1.29
    ],
-   "post_daily_vol": 0.019769763840551922,
+   "post_daily_vol": 0.019487912204128627,
    "deflated_sharpe": 0.002,
    "gate": false
   },
@@ -711,27 +711,27 @@
     "turnover_per_month": 3.7
    },
    "post": {
-    "sharpe": 0.17,
+    "sharpe": 0.16,
     "return_pct": -3.7,
-    "cagr_pct": -1.3,
+    "cagr_pct": -1.2,
     "max_dd_pct": 58.0,
-    "orders_per_month": 106.0,
-    "turnover_per_month": 3.5
+    "orders_per_month": 103.0,
+    "turnover_per_month": 3.4
    },
    "clean": {
-    "sharpe": 0.97,
+    "sharpe": 0.88,
     "return_pct": 11.9,
-    "cagr_pct": 30.6,
+    "cagr_pct": 24.9,
     "max_dd_pct": 13.6,
-    "orders_per_month": 100.0,
-    "turnover_per_month": 3.3
+    "orders_per_month": 83.0,
+    "turnover_per_month": 2.8
    },
    "post_cost_x2_return_pct": -11.2,
    "post_sharpe_ci95": [
-    -1.12,
-    1.39
+    -1.05,
+    1.4
    ],
-   "post_daily_vol": 0.02052185022778496,
+   "post_daily_vol": 0.020229294335067545,
    "deflated_sharpe": 0.004,
    "gate": false
   },
@@ -750,27 +750,27 @@
     "turnover_per_month": 2.4
    },
    "post": {
-    "sharpe": 0.12,
+    "sharpe": 0.11,
     "return_pct": -7.7,
-    "cagr_pct": -2.7,
+    "cagr_pct": -2.6,
     "max_dd_pct": 59.3,
-    "orders_per_month": 77.0,
-    "turnover_per_month": 2.6
+    "orders_per_month": 75.0,
+    "turnover_per_month": 2.5
    },
    "clean": {
-    "sharpe": 1.11,
+    "sharpe": 1.01,
     "return_pct": 16.6,
-    "cagr_pct": 44.2,
+    "cagr_pct": 35.6,
     "max_dd_pct": 14.2,
-    "orders_per_month": 57.0,
-    "turnover_per_month": 1.9
+    "orders_per_month": 47.0,
+    "turnover_per_month": 1.6
    },
    "post_cost_x2_return_pct": -13.0,
    "post_sharpe_ci95": [
-    -1.16,
-    1.29
+    -1.22,
+    1.35
    ],
-   "post_daily_vol": 0.019824414920782175,
+   "post_daily_vol": 0.019541790853173816,
    "deflated_sharpe": 0.003,
    "gate": false
   },
@@ -793,28 +793,28 @@
     "turnover_per_month": 4.3
    },
    "post": {
-    "sharpe": 1.39,
+    "sharpe": 1.37,
     "return_pct": 116.2,
-    "cagr_pct": 30.3,
+    "cagr_pct": 29.3,
     "max_dd_pct": 17.1,
-    "orders_per_month": 61.0,
-    "turnover_per_month": 4.6
+    "orders_per_month": 59.0,
+    "turnover_per_month": 4.4
    },
    "clean": {
-    "sharpe": -2.19,
+    "sharpe": -2.0,
     "return_pct": -15.2,
-    "cagr_pct": -32.5,
+    "cagr_pct": -27.9,
     "max_dd_pct": 17.1,
-    "orders_per_month": 71.0,
-    "turnover_per_month": 5.1
+    "orders_per_month": 59.0,
+    "turnover_per_month": 4.2
    },
    "post_cost_x2_return_pct": 95.0,
    "post_sharpe_ci95": [
-    0.33,
-    2.47
+    0.3,
+    2.37
    ],
-   "post_daily_vol": 0.010775334459887712,
-   "deflated_sharpe": 0.287,
+   "post_daily_vol": 0.010622504115963048,
+   "deflated_sharpe": 0.285,
    "gate": true
   },
   "blend(carry=7,gate=stable,hold=7,k=0,mom=14,w=0.5)": {
@@ -836,28 +836,28 @@
     "turnover_per_month": 4.2
    },
    "post": {
-    "sharpe": 1.44,
-    "return_pct": 128.1,
-    "cagr_pct": 32.7,
-    "max_dd_pct": 12.9,
-    "orders_per_month": 61.0,
-    "turnover_per_month": 4.5
+    "sharpe": 1.42,
+    "return_pct": 128.2,
+    "cagr_pct": 31.6,
+    "max_dd_pct": 12.8,
+    "orders_per_month": 59.0,
+    "turnover_per_month": 4.4
    },
    "clean": {
-    "sharpe": -1.43,
+    "sharpe": -1.3,
     "return_pct": -9.8,
-    "cagr_pct": -21.8,
+    "cagr_pct": -18.5,
     "max_dd_pct": 12.3,
-    "orders_per_month": 59.0,
-    "turnover_per_month": 3.6
+    "orders_per_month": 49.0,
+    "turnover_per_month": 3.0
    },
-   "post_cost_x2_return_pct": 105.8,
+   "post_cost_x2_return_pct": 105.9,
    "post_sharpe_ci95": [
-    0.44,
-    2.51
+    0.39,
+    2.4
    ],
-   "post_daily_vol": 0.01112536455217423,
-   "deflated_sharpe": 0.32,
+   "post_daily_vol": 0.010967591462337882,
+   "deflated_sharpe": 0.318,
    "gate": true
   },
   "blend(carry=7,gate=premium,hold=7,k=0,mom=14,w=0.5)": {
@@ -879,28 +879,28 @@
     "turnover_per_month": 4.6
    },
    "post": {
-    "sharpe": 1.5,
+    "sharpe": 1.48,
     "return_pct": 99.4,
-    "cagr_pct": 26.7,
+    "cagr_pct": 25.8,
     "max_dd_pct": 10.2,
-    "orders_per_month": 64.0,
-    "turnover_per_month": 3.8
+    "orders_per_month": 63.0,
+    "turnover_per_month": 3.7
    },
    "clean": {
-    "sharpe": -1.89,
+    "sharpe": -1.72,
     "return_pct": -7.1,
-    "cagr_pct": -16.0,
+    "cagr_pct": -13.5,
     "max_dd_pct": 8.1,
-    "orders_per_month": 51.0,
-    "turnover_per_month": 2.2
+    "orders_per_month": 42.0,
+    "turnover_per_month": 1.9
    },
    "post_cost_x2_return_pct": 83.0,
    "post_sharpe_ci95": [
-    0.41,
-    2.57
+    0.43,
+    2.49
    ],
-   "post_daily_vol": 0.008744922232209396,
-   "deflated_sharpe": 0.354,
+   "post_daily_vol": 0.008620997967760741,
+   "deflated_sharpe": 0.352,
    "gate": true
   },
   "blend(carry=7,gate=cot,hold=7,k=0,mom=14,w=0.5)": {
@@ -922,28 +922,28 @@
     "turnover_per_month": 4.1
    },
    "post": {
-    "sharpe": 1.4,
+    "sharpe": 1.38,
     "return_pct": 96.9,
-    "cagr_pct": 26.1,
+    "cagr_pct": 25.3,
     "max_dd_pct": 10.7,
-    "orders_per_month": 66.0,
-    "turnover_per_month": 3.9
+    "orders_per_month": 64.0,
+    "turnover_per_month": 3.8
    },
    "clean": {
-    "sharpe": -0.99,
+    "sharpe": -0.9,
     "return_pct": -6.9,
-    "cagr_pct": -15.8,
+    "cagr_pct": -13.3,
     "max_dd_pct": 10.7,
-    "orders_per_month": 65.0,
-    "turnover_per_month": 4.1
+    "orders_per_month": 54.0,
+    "turnover_per_month": 3.4
    },
    "post_cost_x2_return_pct": 80.3,
    "post_sharpe_ci95": [
-    0.45,
-    2.38
+    0.41,
+    2.3
    ],
-   "post_daily_vol": 0.009260475168249592,
-   "deflated_sharpe": 0.297,
+   "post_daily_vol": 0.009129144209363144,
+   "deflated_sharpe": 0.295,
    "gate": true
   },
   "blend(carry=7,gate=gpr,hold=7,k=0,mom=14,w=0.5)": {
@@ -965,28 +965,28 @@
     "turnover_per_month": 4.6
    },
    "post": {
-    "sharpe": 1.36,
+    "sharpe": 1.34,
     "return_pct": 120.6,
-    "cagr_pct": 31.1,
+    "cagr_pct": 30.1,
     "max_dd_pct": 15.8,
-    "orders_per_month": 56.0,
-    "turnover_per_month": 4.6
+    "orders_per_month": 55.0,
+    "turnover_per_month": 4.5
    },
    "clean": {
-    "sharpe": -1.89,
+    "sharpe": -1.72,
     "return_pct": -13.9,
-    "cagr_pct": -30.0,
+    "cagr_pct": -25.7,
     "max_dd_pct": 15.8,
-    "orders_per_month": 51.0,
-    "turnover_per_month": 4.5
+    "orders_per_month": 42.0,
+    "turnover_per_month": 3.7
    },
    "post_cost_x2_return_pct": 98.6,
    "post_sharpe_ci95": [
-    0.33,
-    2.45
+    0.27,
+    2.31
    ],
-   "post_daily_vol": 0.011389716749144638,
-   "deflated_sharpe": 0.272,
+   "post_daily_vol": 0.011228134344764582,
+   "deflated_sharpe": 0.27,
    "gate": true
   },
   "blend(carry=7,gate=fomc,hold=7,k=0,mom=14,w=0.5)": {
@@ -1008,28 +1008,28 @@
     "turnover_per_month": 5.0
    },
    "post": {
-    "sharpe": 1.23,
+    "sharpe": 1.21,
     "return_pct": 104.1,
-    "cagr_pct": 27.7,
+    "cagr_pct": 26.8,
     "max_dd_pct": 17.1,
-    "orders_per_month": 65.0,
-    "turnover_per_month": 4.9
+    "orders_per_month": 63.0,
+    "turnover_per_month": 4.8
    },
    "clean": {
-    "sharpe": -2.03,
+    "sharpe": -1.85,
     "return_pct": -14.6,
-    "cagr_pct": -31.4,
+    "cagr_pct": -26.9,
     "max_dd_pct": 16.5,
-    "orders_per_month": 61.0,
-    "turnover_per_month": 4.7
+    "orders_per_month": 51.0,
+    "turnover_per_month": 3.9
    },
    "post_cost_x2_return_pct": 82.6,
    "post_sharpe_ci95": [
-    0.21,
-    2.34
+    0.14,
+    2.2
    ],
-   "post_daily_vol": 0.01140864201801015,
-   "deflated_sharpe": 0.207,
+   "post_daily_vol": 0.011246651527672772,
+   "deflated_sharpe": 0.206,
    "gate": true
   },
   "blend(carry=7,gate=risk_on,hold=7,k=0,mom=14,w=0.5)": {
@@ -1051,28 +1051,28 @@
     "turnover_per_month": 4.6
    },
    "post": {
-    "sharpe": 1.55,
-    "return_pct": 138.6,
-    "cagr_pct": 34.7,
+    "sharpe": 1.53,
+    "return_pct": 138.7,
+    "cagr_pct": 33.6,
     "max_dd_pct": 12.5,
-    "orders_per_month": 63.0,
-    "turnover_per_month": 4.5
+    "orders_per_month": 61.0,
+    "turnover_per_month": 4.4
    },
    "clean": {
-    "sharpe": -1.25,
+    "sharpe": -1.14,
     "return_pct": -9.0,
-    "cagr_pct": -20.1,
+    "cagr_pct": -17.0,
     "max_dd_pct": 12.5,
-    "orders_per_month": 64.0,
-    "turnover_per_month": 4.3
+    "orders_per_month": 53.0,
+    "turnover_per_month": 3.6
    },
-   "post_cost_x2_return_pct": 115.3,
+   "post_cost_x2_return_pct": 115.5,
    "post_sharpe_ci95": [
-    0.58,
-    2.6
+    0.49,
+    2.5
    ],
-   "post_daily_vol": 0.01077816782085435,
-   "deflated_sharpe": 0.39,
+   "post_daily_vol": 0.010625454332750823,
+   "deflated_sharpe": 0.388,
    "gate": true
   },
   "blend(carry=7,gate=news_tone,hold=7,k=0,mom=14,w=0.5)": {
@@ -1094,28 +1094,28 @@
     "turnover_per_month": 4.7
    },
    "post": {
-    "sharpe": 1.26,
+    "sharpe": 1.25,
     "return_pct": 76.0,
-    "cagr_pct": 21.4,
-    "max_dd_pct": 15.7,
-    "orders_per_month": 87.0,
-    "turnover_per_month": 5.0
-   },
-   "clean": {
-    "sharpe": -2.43,
-    "return_pct": -13.8,
-    "cagr_pct": -29.9,
+    "cagr_pct": 20.7,
     "max_dd_pct": 15.7,
     "orders_per_month": 85.0,
     "turnover_per_month": 4.8
    },
+   "clean": {
+    "sharpe": -2.21,
+    "return_pct": -13.8,
+    "cagr_pct": -25.6,
+    "max_dd_pct": 15.7,
+    "orders_per_month": 71.0,
+    "turnover_per_month": 4.0
+   },
    "post_cost_x2_return_pct": 57.2,
    "post_sharpe_ci95": [
-    0.26,
-    2.3
+    0.21,
+    2.23
    ],
-   "post_daily_vol": 0.008582267520710424,
-   "deflated_sharpe": 0.221,
+   "post_daily_vol": 0.008460435387850728,
+   "deflated_sharpe": 0.219,
    "gate": true
   },
   "blend(carry=7,gate=geo_news,hold=7,k=0,mom=14,w=0.5)": {
@@ -1137,28 +1137,28 @@
     "turnover_per_month": 4.5
    },
    "post": {
-    "sharpe": 1.33,
+    "sharpe": 1.31,
     "return_pct": 118.4,
-    "cagr_pct": 30.7,
+    "cagr_pct": 29.7,
     "max_dd_pct": 15.8,
-    "orders_per_month": 54.0,
-    "turnover_per_month": 4.7
+    "orders_per_month": 53.0,
+    "turnover_per_month": 4.5
    },
    "clean": {
-    "sharpe": -1.89,
+    "sharpe": -1.72,
     "return_pct": -13.9,
-    "cagr_pct": -30.0,
+    "cagr_pct": -25.7,
     "max_dd_pct": 15.8,
-    "orders_per_month": 51.0,
-    "turnover_per_month": 4.5
+    "orders_per_month": 42.0,
+    "turnover_per_month": 3.7
    },
    "post_cost_x2_return_pct": 96.4,
    "post_sharpe_ci95": [
-    0.28,
-    2.45
+    0.24,
+    2.31
    ],
-   "post_daily_vol": 0.01151687373607067,
-   "deflated_sharpe": 0.257,
+   "post_daily_vol": 0.01135345462110223,
+   "deflated_sharpe": 0.255,
    "gate": true
   },
   "blend(carry=7,gate=fng,hold=7,k=0,mom=14,w=0.5)": {
@@ -1180,28 +1180,28 @@
     "turnover_per_month": 5.5
    },
    "post": {
-    "sharpe": 1.35,
+    "sharpe": 1.33,
     "return_pct": 86.7,
-    "cagr_pct": 23.9,
+    "cagr_pct": 23.1,
     "max_dd_pct": 12.6,
-    "orders_per_month": 104.0,
-    "turnover_per_month": 5.6
+    "orders_per_month": 101.0,
+    "turnover_per_month": 5.4
    },
    "clean": {
-    "sharpe": -1.45,
+    "sharpe": -1.32,
     "return_pct": -9.7,
-    "cagr_pct": -21.6,
+    "cagr_pct": -18.3,
     "max_dd_pct": 11.5,
-    "orders_per_month": 98.0,
-    "turnover_per_month": 5.6
+    "orders_per_month": 81.0,
+    "turnover_per_month": 4.7
    },
    "post_cost_x2_return_pct": 64.5,
    "post_sharpe_ci95": [
-    0.33,
-    2.42
+    0.3,
+    2.3
    ],
-   "post_daily_vol": 0.008847339300178884,
-   "deflated_sharpe": 0.268,
+   "post_daily_vol": 0.008721820823892891,
+   "deflated_sharpe": 0.266,
    "gate": true
   },
   "blend(carry=7,gate=nasdaq,hold=1,k=0,mom=14,w=0.7)": {
@@ -1223,28 +1223,28 @@
     "turnover_per_month": 12.8
    },
    "post": {
-    "sharpe": 1.56,
+    "sharpe": 1.54,
     "return_pct": 154.3,
-    "cagr_pct": 37.7,
+    "cagr_pct": 36.5,
     "max_dd_pct": 14.8,
-    "orders_per_month": 179.0,
-    "turnover_per_month": 13.5
+    "orders_per_month": 174.0,
+    "turnover_per_month": 13.1
    },
    "clean": {
-    "sharpe": -1.76,
+    "sharpe": -1.61,
     "return_pct": -12.7,
-    "cagr_pct": -27.7,
+    "cagr_pct": -23.6,
     "max_dd_pct": 14.4,
-    "orders_per_month": 170.0,
-    "turnover_per_month": 12.8
+    "orders_per_month": 141.0,
+    "turnover_per_month": 10.7
    },
    "post_cost_x2_return_pct": 87.2,
    "post_sharpe_ci95": [
-    0.49,
-    2.59
+    0.45,
+    2.56
    ],
-   "post_daily_vol": 0.011559994661776589,
-   "deflated_sharpe": 0.394,
+   "post_daily_vol": 0.011396258832474995,
+   "deflated_sharpe": 0.391,
    "gate": true
   },
   "blend(carry=7,gate=stable,hold=1,k=0,mom=14,w=0.7)": {
@@ -1266,28 +1266,28 @@
     "turnover_per_month": 12.6
    },
    "post": {
-    "sharpe": 1.38,
-    "return_pct": 130.2,
-    "cagr_pct": 33.1,
+    "sharpe": 1.36,
+    "return_pct": 130.5,
+    "cagr_pct": 32.1,
     "max_dd_pct": 14.6,
-    "orders_per_month": 179.0,
-    "turnover_per_month": 13.5
+    "orders_per_month": 174.0,
+    "turnover_per_month": 13.1
    },
    "clean": {
-    "sharpe": -1.44,
+    "sharpe": -1.32,
     "return_pct": -9.8,
-    "cagr_pct": -21.9,
+    "cagr_pct": -18.5,
     "max_dd_pct": 14.6,
-    "orders_per_month": 161.0,
-    "turnover_per_month": 10.0
+    "orders_per_month": 134.0,
+    "turnover_per_month": 8.3
    },
-   "post_cost_x2_return_pct": 69.3,
+   "post_cost_x2_return_pct": 69.5,
    "post_sharpe_ci95": [
-    0.3,
-    2.43
+    0.27,
+    2.35
    ],
-   "post_daily_vol": 0.011773570167343652,
-   "deflated_sharpe": 0.284,
+   "post_daily_vol": 0.011606364000997522,
+   "deflated_sharpe": 0.283,
    "gate": true
   },
   "blend(carry=7,gate=premium,hold=1,k=0,mom=14,w=0.7)": {
@@ -1309,28 +1309,28 @@
     "turnover_per_month": 14.0
    },
    "post": {
-    "sharpe": 1.38,
+    "sharpe": 1.36,
     "return_pct": 100.2,
-    "cagr_pct": 26.8,
+    "cagr_pct": 26.0,
     "max_dd_pct": 16.1,
-    "orders_per_month": 182.0,
-    "turnover_per_month": 10.7
+    "orders_per_month": 177.0,
+    "turnover_per_month": 10.4
    },
    "clean": {
-    "sharpe": -1.6,
+    "sharpe": -1.46,
     "return_pct": -6.1,
-    "cagr_pct": -13.9,
+    "cagr_pct": -11.7,
     "max_dd_pct": 7.7,
-    "orders_per_month": 153.0,
-    "turnover_per_month": 6.4
+    "orders_per_month": 127.0,
+    "turnover_per_month": 5.3
    },
    "post_cost_x2_return_pct": 56.8,
    "post_sharpe_ci95": [
-    0.28,
-    2.43
+    0.24,
+    2.38
    ],
-   "post_daily_vol": 0.009658680023584637,
-   "deflated_sharpe": 0.28,
+   "post_daily_vol": 0.009521681417392297,
+   "deflated_sharpe": 0.278,
    "gate": true
   },
   "blend(carry=7,gate=cot,hold=1,k=0,mom=14,w=0.7)": {
@@ -1352,28 +1352,28 @@
     "turnover_per_month": 12.2
    },
    "post": {
-    "sharpe": 1.26,
+    "sharpe": 1.24,
     "return_pct": 91.0,
-    "cagr_pct": 24.8,
+    "cagr_pct": 24.0,
     "max_dd_pct": 14.4,
-    "orders_per_month": 183.0,
-    "turnover_per_month": 10.6
+    "orders_per_month": 177.0,
+    "turnover_per_month": 10.3
    },
    "clean": {
-    "sharpe": -1.31,
+    "sharpe": -1.19,
     "return_pct": -9.1,
-    "cagr_pct": -20.4,
+    "cagr_pct": -17.3,
     "max_dd_pct": 14.4,
-    "orders_per_month": 163.0,
-    "turnover_per_month": 10.8
+    "orders_per_month": 136.0,
+    "turnover_per_month": 8.9
    },
    "post_cost_x2_return_pct": 50.0,
    "post_sharpe_ci95": [
-    0.26,
-    2.25
+    0.23,
+    2.19
    ],
-   "post_daily_vol": 0.00996600447198215,
-   "deflated_sharpe": 0.217,
+   "post_daily_vol": 0.009824525079448837,
+   "deflated_sharpe": 0.215,
    "gate": true
   },
   "blend(carry=7,gate=gpr,hold=1,k=0,mom=14,w=0.7)": {
@@ -1395,28 +1395,28 @@
     "turnover_per_month": 14.4
    },
    "post": {
-    "sharpe": 1.5,
+    "sharpe": 1.48,
     "return_pct": 152.2,
-    "cagr_pct": 37.3,
+    "cagr_pct": 36.1,
     "max_dd_pct": 14.9,
-    "orders_per_month": 175.0,
-    "turnover_per_month": 14.0
+    "orders_per_month": 170.0,
+    "turnover_per_month": 13.6
    },
    "clean": {
-    "sharpe": -1.6,
+    "sharpe": -1.46,
     "return_pct": -12.1,
-    "cagr_pct": -26.5,
+    "cagr_pct": -22.6,
     "max_dd_pct": 14.9,
-    "orders_per_month": 153.0,
-    "turnover_per_month": 12.8
+    "orders_per_month": 127.0,
+    "turnover_per_month": 10.7
    },
    "post_cost_x2_return_pct": 83.4,
    "post_sharpe_ci95": [
     0.41,
-    2.53
+    2.47
    ],
-   "post_daily_vol": 0.012006936403675221,
-   "deflated_sharpe": 0.354,
+   "post_daily_vol": 0.011836783391253956,
+   "deflated_sharpe": 0.352,
    "gate": true
   },
   "blend(carry=7,gate=fomc,hold=1,k=0,mom=14,w=0.7)": {
@@ -1438,28 +1438,28 @@
     "turnover_per_month": 15.2
    },
    "post": {
-    "sharpe": 1.32,
+    "sharpe": 1.3,
     "return_pct": 123.0,
-    "cagr_pct": 31.6,
+    "cagr_pct": 30.6,
     "max_dd_pct": 17.1,
-    "orders_per_month": 184.0,
-    "turnover_per_month": 14.5
+    "orders_per_month": 178.0,
+    "turnover_per_month": 14.1
    },
    "clean": {
-    "sharpe": -2.1,
+    "sharpe": -1.92,
     "return_pct": -14.9,
-    "cagr_pct": -32.0,
+    "cagr_pct": -27.5,
     "max_dd_pct": 15.8,
-    "orders_per_month": 163.0,
-    "turnover_per_month": 13.0
+    "orders_per_month": 136.0,
+    "turnover_per_month": 10.8
    },
    "post_cost_x2_return_pct": 60.2,
    "post_sharpe_ci95": [
-    0.22,
-    2.35
+    0.2,
+    2.3
    ],
-   "post_daily_vol": 0.011970795749409112,
-   "deflated_sharpe": 0.246,
+   "post_daily_vol": 0.01180092168631021,
+   "deflated_sharpe": 0.244,
    "gate": true
   },
   "blend(carry=7,gate=risk_on,hold=1,k=0,mom=14,w=0.7)": {
@@ -1481,28 +1481,28 @@
     "turnover_per_month": 14.0
    },
    "post": {
-    "sharpe": 1.49,
-    "return_pct": 143.9,
-    "cagr_pct": 35.7,
+    "sharpe": 1.47,
+    "return_pct": 144.1,
+    "cagr_pct": 34.6,
     "max_dd_pct": 14.8,
-    "orders_per_month": 180.0,
-    "turnover_per_month": 13.3
+    "orders_per_month": 175.0,
+    "turnover_per_month": 12.9
    },
    "clean": {
-    "sharpe": -1.31,
+    "sharpe": -1.2,
     "return_pct": -9.4,
-    "cagr_pct": -21.1,
+    "cagr_pct": -17.9,
     "max_dd_pct": 14.8,
-    "orders_per_month": 163.0,
-    "turnover_per_month": 11.6
+    "orders_per_month": 136.0,
+    "turnover_per_month": 9.6
    },
-   "post_cost_x2_return_pct": 80.4,
+   "post_cost_x2_return_pct": 80.6,
    "post_sharpe_ci95": [
     0.39,
-    2.52
+    2.49
    ],
-   "post_daily_vol": 0.01160813499863991,
-   "deflated_sharpe": 0.348,
+   "post_daily_vol": 0.011443402193931834,
+   "deflated_sharpe": 0.347,
    "gate": true
   },
   "blend(carry=7,gate=news_tone,hold=1,k=0,mom=14,w=0.7)": {
@@ -1524,28 +1524,28 @@
     "turnover_per_month": 12.7
    },
    "post": {
-    "sharpe": 1.12,
+    "sharpe": 1.11,
     "return_pct": 70.4,
-    "cagr_pct": 20.0,
+    "cagr_pct": 19.4,
     "max_dd_pct": 16.4,
-    "orders_per_month": 200.0,
-    "turnover_per_month": 12.1
+    "orders_per_month": 195.0,
+    "turnover_per_month": 11.8
    },
    "clean": {
-    "sharpe": -2.46,
+    "sharpe": -2.24,
     "return_pct": -14.2,
-    "cagr_pct": -30.5,
+    "cagr_pct": -26.1,
     "max_dd_pct": 14.9,
-    "orders_per_month": 180.0,
-    "turnover_per_month": 10.9
+    "orders_per_month": 150.0,
+    "turnover_per_month": 9.0
    },
    "post_cost_x2_return_pct": 29.2,
    "post_sharpe_ci95": [
-    0.07,
-    2.15
+    0.05,
+    2.11
    ],
-   "post_daily_vol": 0.009249640473083326,
-   "deflated_sharpe": 0.153,
+   "post_daily_vol": 0.00911821408937725,
+   "deflated_sharpe": 0.151,
    "gate": true
   },
   "blend(carry=7,gate=geo_news,hold=1,k=0,mom=14,w=0.7)": {
@@ -1567,28 +1567,28 @@
     "turnover_per_month": 14.3
    },
    "post": {
-    "sharpe": 1.43,
+    "sharpe": 1.41,
     "return_pct": 143.0,
-    "cagr_pct": 35.6,
+    "cagr_pct": 34.4,
     "max_dd_pct": 15.1,
-    "orders_per_month": 174.0,
-    "turnover_per_month": 14.5
+    "orders_per_month": 169.0,
+    "turnover_per_month": 14.1
    },
    "clean": {
-    "sharpe": -1.6,
+    "sharpe": -1.46,
     "return_pct": -12.1,
-    "cagr_pct": -26.5,
+    "cagr_pct": -22.6,
     "max_dd_pct": 14.9,
-    "orders_per_month": 153.0,
-    "turnover_per_month": 12.8
+    "orders_per_month": 127.0,
+    "turnover_per_month": 10.7
    },
    "post_cost_x2_return_pct": 74.9,
    "post_sharpe_ci95": [
-    0.33,
-    2.46
+    0.29,
+    2.42
    ],
-   "post_daily_vol": 0.01215148763968338,
-   "deflated_sharpe": 0.31,
+   "post_daily_vol": 0.011979191020786567,
+   "deflated_sharpe": 0.308,
    "gate": true
   },
   "blend(carry=7,gate=fng,hold=1,k=0,mom=14,w=0.7)": {
@@ -1610,28 +1610,28 @@
     "turnover_per_month": 13.0
    },
    "post": {
-    "sharpe": 1.51,
+    "sharpe": 1.49,
     "return_pct": 111.5,
-    "cagr_pct": 29.3,
+    "cagr_pct": 28.3,
     "max_dd_pct": 12.1,
-    "orders_per_month": 214.0,
-    "turnover_per_month": 12.8
+    "orders_per_month": 208.0,
+    "turnover_per_month": 12.4
    },
    "clean": {
-    "sharpe": -1.6,
+    "sharpe": -1.46,
     "return_pct": -10.4,
-    "cagr_pct": -23.1,
+    "cagr_pct": -19.7,
     "max_dd_pct": 12.1,
-    "orders_per_month": 193.0,
-    "turnover_per_month": 12.7
+    "orders_per_month": 161.0,
+    "turnover_per_month": 10.5
    },
    "post_cost_x2_return_pct": 58.2,
    "post_sharpe_ci95": [
-    0.41,
-    2.52
+    0.45,
+    2.5
    ],
-   "post_daily_vol": 0.009476667698483992,
-   "deflated_sharpe": 0.361,
+   "post_daily_vol": 0.009342384348373478,
+   "deflated_sharpe": 0.359,
    "gate": true
   },
   "trend(gate=nasdaq,hold=1,mom=14)": {
@@ -1652,25 +1652,25 @@
    "post": {
     "sharpe": 0.17,
     "return_pct": -2.2,
-    "cagr_pct": -0.8,
+    "cagr_pct": -0.7,
     "max_dd_pct": 55.8,
-    "orders_per_month": 110.0,
-    "turnover_per_month": 3.3
+    "orders_per_month": 107.0,
+    "turnover_per_month": 3.2
    },
    "clean": {
-    "sharpe": 0.76,
+    "sharpe": 0.69,
     "return_pct": 8.5,
-    "cagr_pct": 21.6,
+    "cagr_pct": 17.7,
     "max_dd_pct": 13.6,
-    "orders_per_month": 110.0,
-    "turnover_per_month": 3.4
+    "orders_per_month": 91.0,
+    "turnover_per_month": 2.8
    },
    "post_cost_x2_return_pct": -9.3,
    "post_sharpe_ci95": [
-    -1.11,
-    1.46
+    -1.04,
+    1.39
    ],
-   "post_daily_vol": 0.019638857221592806,
+   "post_daily_vol": 0.019358890177808185,
    "deflated_sharpe": 0.004,
    "gate": false
   },
@@ -1692,25 +1692,25 @@
    "post": {
     "sharpe": 0.3,
     "return_pct": 13.9,
-    "cagr_pct": 4.6,
+    "cagr_pct": 4.4,
     "max_dd_pct": 49.2,
-    "orders_per_month": 118.0,
-    "turnover_per_month": 2.7
+    "orders_per_month": 114.0,
+    "turnover_per_month": 2.6
    },
    "clean": {
-    "sharpe": 0.97,
+    "sharpe": 0.88,
     "return_pct": 6.4,
-    "cagr_pct": 15.9,
+    "cagr_pct": 13.0,
     "max_dd_pct": 7.0,
-    "orders_per_month": 100.0,
-    "turnover_per_month": 1.7
+    "orders_per_month": 83.0,
+    "turnover_per_month": 1.4
    },
    "post_cost_x2_return_pct": 7.1,
    "post_sharpe_ci95": [
-    -0.95,
-    1.57
+    -0.97,
+    1.56
    ],
-   "post_daily_vol": 0.01788456563617124,
+   "post_daily_vol": 0.01762965110884613,
    "deflated_sharpe": 0.009,
    "gate": false
   },
@@ -1730,27 +1730,27 @@
     "turnover_per_month": 3.6
    },
    "post": {
-    "sharpe": 0.23,
-    "return_pct": 4.1,
-    "cagr_pct": 1.4,
+    "sharpe": 0.22,
+    "return_pct": 4.0,
+    "cagr_pct": 1.3,
     "max_dd_pct": 54.0,
-    "orders_per_month": 118.0,
-    "turnover_per_month": 3.3
+    "orders_per_month": 114.0,
+    "turnover_per_month": 3.2
    },
    "clean": {
-    "sharpe": 0.64,
+    "sharpe": 0.59,
     "return_pct": 6.3,
-    "cagr_pct": 15.8,
+    "cagr_pct": 13.0,
     "max_dd_pct": 12.8,
-    "orders_per_month": 112.0,
-    "turnover_per_month": 3.0
+    "orders_per_month": 93.0,
+    "turnover_per_month": 2.5
    },
-   "post_cost_x2_return_pct": -3.5,
+   "post_cost_x2_return_pct": -3.6,
    "post_sharpe_ci95": [
-    -1.05,
-    1.5
+    -1.02,
+    1.43
    ],
-   "post_daily_vol": 0.01954060488583515,
+   "post_daily_vol": 0.019262004457502004,
    "deflated_sharpe": 0.006,
    "gate": false
   },
@@ -1770,10 +1770,10 @@
    "post": {
     "sharpe": 0.66,
     "return_pct": 67.3,
-    "cagr_pct": 19.3,
+    "cagr_pct": 18.7,
     "max_dd_pct": 26.6,
     "orders_per_month": 3.0,
-    "turnover_per_month": 1.1
+    "turnover_per_month": 1.0
    },
    "clean": {
     "sharpe": 0.0,
@@ -1785,10 +1785,10 @@
    },
    "post_cost_x2_return_pct": 63.3,
    "post_sharpe_ci95": [
-    -0.42,
-    1.7
+    -0.37,
+    1.65
    ],
-   "post_daily_vol": 0.019077186698047588,
+   "post_daily_vol": 0.018805527869893587,
    "deflated_sharpe": 0.035,
    "gate": false
   },
@@ -1808,27 +1808,27 @@
     "turnover_per_month": 4.4
    },
    "post": {
-    "sharpe": 0.66,
+    "sharpe": 0.65,
     "return_pct": 43.2,
-    "cagr_pct": 13.1,
+    "cagr_pct": 12.7,
     "max_dd_pct": 23.6,
-    "orders_per_month": 55.0,
-    "turnover_per_month": 4.8
-   },
-   "clean": {
-    "sharpe": -2.27,
-    "return_pct": -18.2,
-    "cagr_pct": -38.2,
-    "max_dd_pct": 19.3,
     "orders_per_month": 53.0,
     "turnover_per_month": 4.6
    },
+   "clean": {
+    "sharpe": -2.07,
+    "return_pct": -18.2,
+    "cagr_pct": -32.9,
+    "max_dd_pct": 19.3,
+    "orders_per_month": 44.0,
+    "turnover_per_month": 3.9
+   },
    "post_cost_x2_return_pct": 28.4,
    "post_sharpe_ci95": [
-    -0.36,
-    1.72
+    -0.38,
+    1.67
    ],
-   "post_daily_vol": 0.011646040000951065,
+   "post_daily_vol": 0.011480199884120763,
    "deflated_sharpe": 0.036,
    "gate": false
   },
@@ -1848,28 +1848,28 @@
     "turnover_per_month": 4.1
    },
    "post": {
-    "sharpe": 0.65,
+    "sharpe": 0.64,
     "return_pct": 37.4,
-    "cagr_pct": 11.5,
+    "cagr_pct": 11.2,
     "max_dd_pct": 21.4,
-    "orders_per_month": 54.0,
-    "turnover_per_month": 4.8
+    "orders_per_month": 53.0,
+    "turnover_per_month": 4.7
    },
    "clean": {
-    "sharpe": -2.35,
+    "sharpe": -2.14,
     "return_pct": -16.9,
-    "cagr_pct": -35.7,
+    "cagr_pct": -30.7,
     "max_dd_pct": 21.4,
-    "orders_per_month": 45.0,
-    "turnover_per_month": 4.0
+    "orders_per_month": 37.0,
+    "turnover_per_month": 3.3
    },
    "post_cost_x2_return_pct": 23.1,
    "post_sharpe_ci95": [
-    -0.42,
-    1.79
+    -0.58,
+    1.8
    ],
-   "post_daily_vol": 0.01037283061674291,
-   "deflated_sharpe": 0.035,
+   "post_daily_vol": 0.01022450214608006,
+   "deflated_sharpe": 0.034,
    "gate": false
   },
   "whales(hold=1,k=0)": {
@@ -1969,28 +1969,28 @@
     "turnover_per_month": 4.6
    },
    "post": {
-    "sharpe": 1.33,
+    "sharpe": 1.31,
     "return_pct": 119.3,
-    "cagr_pct": 30.9,
-    "max_dd_pct": 15.8,
-    "orders_per_month": 53.0,
-    "turnover_per_month": 4.6
-   },
-   "clean": {
-    "sharpe": -1.89,
-    "return_pct": -13.9,
-    "cagr_pct": -30.0,
+    "cagr_pct": 29.9,
     "max_dd_pct": 15.8,
     "orders_per_month": 51.0,
     "turnover_per_month": 4.5
    },
+   "clean": {
+    "sharpe": -1.72,
+    "return_pct": -13.9,
+    "cagr_pct": -25.7,
+    "max_dd_pct": 15.8,
+    "orders_per_month": 42.0,
+    "turnover_per_month": 3.7
+   },
    "post_cost_x2_return_pct": 97.5,
    "post_sharpe_ci95": [
-    0.29,
-    2.46
+    0.25,
+    2.31
    ],
-   "post_daily_vol": 0.011527673037333238,
-   "deflated_sharpe": 0.26,
+   "post_daily_vol": 0.01136410677169504,
+   "deflated_sharpe": 0.258,
    "gate": true
   },
   "blend(carry=7,gate=claude_risk,hold=1,k=0,mom=14,w=0.7)": {
@@ -2012,28 +2012,28 @@
     "turnover_per_month": 15.0
    },
    "post": {
-    "sharpe": 1.44,
+    "sharpe": 1.42,
     "return_pct": 144.6,
-    "cagr_pct": 35.9,
+    "cagr_pct": 34.7,
     "max_dd_pct": 15.1,
-    "orders_per_month": 173.0,
-    "turnover_per_month": 14.4
+    "orders_per_month": 168.0,
+    "turnover_per_month": 14.0
    },
    "clean": {
-    "sharpe": -1.6,
+    "sharpe": -1.46,
     "return_pct": -12.1,
-    "cagr_pct": -26.5,
+    "cagr_pct": -22.6,
     "max_dd_pct": 14.9,
-    "orders_per_month": 153.0,
-    "turnover_per_month": 12.8
+    "orders_per_month": 127.0,
+    "turnover_per_month": 10.7
    },
    "post_cost_x2_return_pct": 76.1,
    "post_sharpe_ci95": [
-    0.33,
-    2.48
+    0.32,
+    2.42
    ],
-   "post_daily_vol": 0.0121530745363349,
-   "deflated_sharpe": 0.316,
+   "post_daily_vol": 0.011980767636787445,
+   "deflated_sharpe": 0.314,
    "gate": true
   },
   "ts(hold=1,l=14,s=1,sig=spring)": {
@@ -2057,23 +2057,23 @@
     "return_pct": 1.3,
     "cagr_pct": 0.4,
     "max_dd_pct": 20.9,
-    "orders_per_month": 139.0,
-    "turnover_per_month": 4.7
+    "orders_per_month": 135.0,
+    "turnover_per_month": 4.6
    },
    "clean": {
-    "sharpe": 0.56,
+    "sharpe": 0.51,
     "return_pct": 3.3,
-    "cagr_pct": 8.1,
+    "cagr_pct": 6.7,
     "max_dd_pct": 11.7,
-    "orders_per_month": 126.0,
-    "turnover_per_month": 4.2
+    "orders_per_month": 104.0,
+    "turnover_per_month": 3.5
    },
    "post_cost_x2_return_pct": -9.0,
    "post_sharpe_ci95": [
-    -0.84,
-    1.09
+    -0.86,
+    1.24
    ],
-   "post_daily_vol": 0.013385007547506602,
+   "post_daily_vol": 0.013194189780660661,
    "deflated_sharpe": 0.004,
    "gate": false
   },
@@ -2096,25 +2096,25 @@
    "post": {
     "sharpe": -0.05,
     "return_pct": -38.2,
-    "cagr_pct": -15.2,
+    "cagr_pct": -14.8,
     "max_dd_pct": 61.2,
-    "orders_per_month": 133.0,
-    "turnover_per_month": 8.8
+    "orders_per_month": 129.0,
+    "turnover_per_month": 8.6
    },
    "clean": {
-    "sharpe": -0.59,
+    "sharpe": -0.54,
     "return_pct": -10.5,
-    "cagr_pct": -23.2,
+    "cagr_pct": -19.7,
     "max_dd_pct": 17.1,
-    "orders_per_month": 123.0,
-    "turnover_per_month": 8.0
+    "orders_per_month": 102.0,
+    "turnover_per_month": 6.7
    },
    "post_cost_x2_return_pct": -49.4,
    "post_sharpe_ci95": [
-    -1.09,
-    1.06
+    -1.08,
+    0.89
    ],
-   "post_daily_vol": 0.027746390676363215,
+   "post_daily_vol": 0.027350815941210863,
    "deflated_sharpe": 0.001,
    "gate": false
   },
@@ -2137,26 +2137,26 @@
    "post": {
     "sharpe": -0.21,
     "return_pct": -52.4,
-    "cagr_pct": -22.5,
+    "cagr_pct": -21.9,
     "max_dd_pct": 65.7,
-    "orders_per_month": 133.0,
-    "turnover_per_month": 8.8
+    "orders_per_month": 129.0,
+    "turnover_per_month": 8.6
    },
    "clean": {
-    "sharpe": 0.23,
+    "sharpe": 0.21,
     "return_pct": 0.8,
-    "cagr_pct": 1.9,
+    "cagr_pct": 1.6,
     "max_dd_pct": 16.9,
-    "orders_per_month": 123.0,
-    "turnover_per_month": 8.0
+    "orders_per_month": 102.0,
+    "turnover_per_month": 6.7
    },
    "post_cost_x2_return_pct": -61.1,
    "post_sharpe_ci95": [
-    -1.28,
-    0.82
+    -1.12,
+    0.77
    ],
-   "post_daily_vol": 0.027762614722190534,
-   "deflated_sharpe": 0.001,
+   "post_daily_vol": 0.027366854730059016,
+   "deflated_sharpe": 0.0,
    "gate": false
   },
   "ts(hold=1,l=21,s=1,sig=brk)": {
@@ -2178,25 +2178,25 @@
    "post": {
     "sharpe": 0.2,
     "return_pct": -7.0,
-    "cagr_pct": -2.5,
+    "cagr_pct": -2.4,
     "max_dd_pct": 62.9,
-    "orders_per_month": 103.0,
-    "turnover_per_month": 6.8
+    "orders_per_month": 100.0,
+    "turnover_per_month": 6.6
    },
    "clean": {
-    "sharpe": 0.35,
+    "sharpe": 0.32,
     "return_pct": 2.6,
-    "cagr_pct": 6.4,
+    "cagr_pct": 5.3,
     "max_dd_pct": 13.2,
-    "orders_per_month": 91.0,
-    "turnover_per_month": 5.8
+    "orders_per_month": 76.0,
+    "turnover_per_month": 4.9
    },
    "post_cost_x2_return_pct": -20.4,
    "post_sharpe_ci95": [
-    -0.92,
-    1.33
+    -0.95,
+    1.24
    ],
-   "post_daily_vol": 0.02656599332962857,
+   "post_daily_vol": 0.026187287610436073,
    "deflated_sharpe": 0.005,
    "gate": false
   },
@@ -2219,25 +2219,25 @@
    "post": {
     "sharpe": -0.13,
     "return_pct": -46.9,
-    "cagr_pct": -19.5,
+    "cagr_pct": -19.0,
     "max_dd_pct": 61.9,
-    "orders_per_month": 158.0,
-    "turnover_per_month": 10.5
+    "orders_per_month": 154.0,
+    "turnover_per_month": 10.2
    },
    "clean": {
-    "sharpe": 0.25,
+    "sharpe": 0.23,
     "return_pct": 1.1,
-    "cagr_pct": 2.6,
+    "cagr_pct": 2.1,
     "max_dd_pct": 21.2,
-    "orders_per_month": 145.0,
-    "turnover_per_month": 9.4
+    "orders_per_month": 120.0,
+    "turnover_per_month": 7.9
    },
    "post_cost_x2_return_pct": -58.2,
    "post_sharpe_ci95": [
-    -1.22,
-    0.84
+    -1.01,
+    0.82
    ],
-   "post_daily_vol": 0.028157482273598194,
+   "post_daily_vol": 0.02775606347139583,
    "deflated_sharpe": 0.001,
    "gate": false
   },
@@ -2265,25 +2265,25 @@
    "post": {
     "sharpe": -0.52,
     "return_pct": -28.0,
-    "cagr_pct": -10.7,
+    "cagr_pct": -10.4,
     "max_dd_pct": 31.9,
-    "orders_per_month": 237.0,
-    "turnover_per_month": 19.9
+    "orders_per_month": 230.0,
+    "turnover_per_month": 19.3
    },
    "clean": {
-    "sharpe": -1.4,
+    "sharpe": -1.27,
     "return_pct": -11.6,
-    "cagr_pct": -25.5,
+    "cagr_pct": -21.7,
     "max_dd_pct": 14.9,
-    "orders_per_month": 185.0,
-    "turnover_per_month": 15.5
+    "orders_per_month": 154.0,
+    "turnover_per_month": 12.8
    },
    "post_cost_x2_return_pct": -54.2,
    "post_sharpe_ci95": [
-    -1.56,
-    0.49
+    -1.61,
+    0.53
    ],
-   "post_daily_vol": 0.009603388489202351,
+   "post_daily_vol": 0.009466574422450871,
    "deflated_sharpe": 0.0,
    "gate": false
   },
@@ -2309,28 +2309,28 @@
     "turnover_per_month": 4.6
    },
    "post": {
-    "sharpe": 1.34,
+    "sharpe": 1.32,
     "return_pct": 114.2,
-    "cagr_pct": 29.8,
+    "cagr_pct": 28.9,
     "max_dd_pct": 13.6,
-    "orders_per_month": 53.0,
-    "turnover_per_month": 4.6
+    "orders_per_month": 52.0,
+    "turnover_per_month": 4.5
    },
    "clean": {
-    "sharpe": -2.2,
+    "sharpe": -2.0,
     "return_pct": -11.3,
-    "cagr_pct": -24.9,
+    "cagr_pct": -21.1,
     "max_dd_pct": 12.8,
-    "orders_per_month": 50.0,
-    "turnover_per_month": 4.4
+    "orders_per_month": 42.0,
+    "turnover_per_month": 3.7
    },
    "post_cost_x2_return_pct": 92.7,
    "post_sharpe_ci95": [
-    0.43,
-    2.36
+    0.28,
+    2.24
    ],
-   "post_daily_vol": 0.011102565675560835,
-   "deflated_sharpe": 0.264,
+   "post_daily_vol": 0.010945036633487,
+   "deflated_sharpe": 0.262,
    "gate": true
   },
   "mix(a=vsurge,b=mom,hold=1,k=0,la=7,lb=14,sa=1,sb=1,w=0.5)": {
@@ -2357,25 +2357,25 @@
    "post": {
     "sharpe": -0.09,
     "return_pct": -12.3,
-    "cagr_pct": -4.4,
+    "cagr_pct": -4.3,
     "max_dd_pct": 39.4,
-    "orders_per_month": 327.0,
-    "turnover_per_month": 28.0
+    "orders_per_month": 318.0,
+    "turnover_per_month": 27.2
    },
    "clean": {
-    "sharpe": -0.16,
+    "sharpe": -0.14,
     "return_pct": -1.7,
-    "cagr_pct": -3.9,
+    "cagr_pct": -3.3,
     "max_dd_pct": 10.5,
-    "orders_per_month": 277.0,
-    "turnover_per_month": 23.9
+    "orders_per_month": 230.0,
+    "turnover_per_month": 19.9
    },
    "post_cost_x2_return_pct": -53.6,
    "post_sharpe_ci95": [
     -1.07,
-    0.93
+    0.92
    ],
-   "post_daily_vol": 0.011585104418982086,
+   "post_daily_vol": 0.011419940771094117,
    "deflated_sharpe": 0.001,
    "gate": false
   },
@@ -2401,27 +2401,27 @@
     "turnover_per_month": 15.8
    },
    "post": {
-    "sharpe": 0.62,
+    "sharpe": 0.61,
     "return_pct": 32.2,
-    "cagr_pct": 10.0,
+    "cagr_pct": 9.7,
     "max_dd_pct": 13.1,
-    "orders_per_month": 177.0,
-    "turnover_per_month": 14.8
+    "orders_per_month": 172.0,
+    "turnover_per_month": 14.4
    },
    "clean": {
-    "sharpe": 0.49,
+    "sharpe": 0.45,
     "return_pct": 3.1,
-    "cagr_pct": 7.5,
+    "cagr_pct": 6.2,
     "max_dd_pct": 7.0,
-    "orders_per_month": 147.0,
-    "turnover_per_month": 12.3
+    "orders_per_month": 122.0,
+    "turnover_per_month": 10.2
    },
    "post_cost_x2_return_pct": -5.6,
    "post_sharpe_ci95": [
     -0.36,
-    1.62
+    1.61
    ],
-   "post_daily_vol": 0.009447396235380988,
+   "post_daily_vol": 0.009312844605919295,
    "deflated_sharpe": 0.03,
    "gate": false
   },
@@ -2447,28 +2447,28 @@
     "turnover_per_month": 4.1
    },
    "post": {
-    "sharpe": 1.04,
+    "sharpe": 1.02,
     "return_pct": 97.5,
-    "cagr_pct": 26.3,
+    "cagr_pct": 25.4,
     "max_dd_pct": 27.3,
-    "orders_per_month": 44.0,
-    "turnover_per_month": 3.7
+    "orders_per_month": 42.0,
+    "turnover_per_month": 3.6
    },
    "clean": {
-    "sharpe": -1.32,
+    "sharpe": -1.2,
     "return_pct": -12.3,
-    "cagr_pct": -26.9,
+    "cagr_pct": -22.9,
     "max_dd_pct": 19.4,
-    "orders_per_month": 38.0,
-    "turnover_per_month": 3.3
+    "orders_per_month": 32.0,
+    "turnover_per_month": 2.7
    },
    "post_cost_x2_return_pct": 81.6,
    "post_sharpe_ci95": [
-    -0.18,
-    2.3
+    -0.07,
+    2.2
    ],
-   "post_daily_vol": 0.013405735464325629,
-   "deflated_sharpe": 0.128,
+   "post_daily_vol": 0.013215165251885415,
+   "deflated_sharpe": 0.127,
    "gate": false
   },
   "mix(a=maxret,b=carry,hold=7,k=0,la=14,lb=7,sa=-1,sb=1,w=0.5)": {
@@ -2493,28 +2493,28 @@
     "turnover_per_month": 4.2
    },
    "post": {
-    "sharpe": 0.98,
+    "sharpe": 0.96,
     "return_pct": 69.9,
-    "cagr_pct": 19.9,
+    "cagr_pct": 19.3,
     "max_dd_pct": 13.1,
-    "orders_per_month": 49.0,
-    "turnover_per_month": 4.2
+    "orders_per_month": 47.0,
+    "turnover_per_month": 4.1
    },
    "clean": {
     "sharpe": -0.01,
     "return_pct": -0.8,
-    "cagr_pct": -1.9,
+    "cagr_pct": -1.6,
     "max_dd_pct": 8.8,
-    "orders_per_month": 48.0,
-    "turnover_per_month": 4.2
+    "orders_per_month": 40.0,
+    "turnover_per_month": 3.5
    },
    "post_cost_x2_return_pct": 54.4,
    "post_sharpe_ci95": [
-    0.05,
-    2.0
+    0.07,
+    1.97
    ],
-   "post_daily_vol": 0.010871963404987214,
-   "deflated_sharpe": 0.104,
+   "post_daily_vol": 0.010717360951212227,
+   "deflated_sharpe": 0.103,
    "gate": true
   },
   "blend(carry=10,gate=risk_on,hold=1,k=0,mom=14,w=0.7)": {
@@ -2536,28 +2536,28 @@
     "turnover_per_month": 13.8
    },
    "post": {
-    "sharpe": 1.56,
-    "return_pct": 160.9,
-    "cagr_pct": 38.9,
+    "sharpe": 1.54,
+    "return_pct": 161.2,
+    "cagr_pct": 37.7,
     "max_dd_pct": 18.2,
-    "orders_per_month": 175.0,
-    "turnover_per_month": 12.9
+    "orders_per_month": 170.0,
+    "turnover_per_month": 12.5
    },
    "clean": {
-    "sharpe": -1.09,
+    "sharpe": -1.0,
     "return_pct": -8.6,
-    "cagr_pct": -19.3,
+    "cagr_pct": -16.4,
     "max_dd_pct": 10.6,
-    "orders_per_month": 168.0,
-    "turnover_per_month": 12.0
+    "orders_per_month": 140.0,
+    "turnover_per_month": 10.0
    },
-   "post_cost_x2_return_pct": 94.8,
+   "post_cost_x2_return_pct": 95.1,
    "post_sharpe_ci95": [
-    0.51,
-    2.56
+    0.52,
+    2.55
    ],
-   "post_daily_vol": 0.01185438426219163,
-   "deflated_sharpe": 0.397,
+   "post_daily_vol": 0.011686266021510473,
+   "deflated_sharpe": 0.396,
    "gate": true
   },
   "blend(carry=7,gate=premium,hold=5,k=0,mom=10,w=0.5)": {
@@ -2579,36 +2579,36 @@
     "turnover_per_month": 6.2
    },
    "post": {
-    "sharpe": 1.48,
+    "sharpe": 1.46,
     "return_pct": 97.7,
-    "cagr_pct": 26.3,
+    "cagr_pct": 25.5,
     "max_dd_pct": 11.3,
-    "orders_per_month": 81.0,
-    "turnover_per_month": 4.8
+    "orders_per_month": 79.0,
+    "turnover_per_month": 4.6
    },
    "clean": {
-    "sharpe": -0.76,
+    "sharpe": -0.7,
     "return_pct": -2.8,
-    "cagr_pct": -6.5,
+    "cagr_pct": -5.4,
     "max_dd_pct": 4.1,
-    "orders_per_month": 65.0,
-    "turnover_per_month": 2.8
+    "orders_per_month": 54.0,
+    "turnover_per_month": 2.3
    },
    "post_cost_x2_return_pct": 77.3,
    "post_sharpe_ci95": [
-    0.46,
-    2.61
+    0.36,
+    2.55
    ],
-   "post_daily_vol": 0.00875028180760523,
-   "deflated_sharpe": 0.345,
+   "post_daily_vol": 0.008626263509127692,
+   "deflated_sharpe": 0.343,
    "gate": true
   }
  },
- "var_trials": 0.0009219439206730148,
+ "var_trials": 0.0008961606672074634,
  "sqrt365": 19.1049731745428,
- "n_trials": 364,
+ "n_trials": 370,
  "history": [
   "2020-01",
-  "2026-11"
+  "2026-12"
  ]
 }
