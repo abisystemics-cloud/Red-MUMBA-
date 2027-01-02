@@ -40,7 +40,7 @@
     2.1
    ],
    "post_daily_vol": 0.011284751493320701,
-   "deflated_sharpe": 0.191,
+   "deflated_sharpe": 0.19,
    "gate": true
   },
   "blend(carry=7,hold=1,k=3,mom=14,w=0.5)": {
@@ -82,7 +82,7 @@
     2.13
    ],
    "post_daily_vol": 0.015532654821709185,
-   "deflated_sharpe": 0.182,
+   "deflated_sharpe": 0.18,
    "gate": true
   },
   "blend(carry=7,hold=7,k=0,mom=14,w=0.5)": {
@@ -124,7 +124,7 @@
     2.31
    ],
    "post_daily_vol": 0.01136410677169504,
-   "deflated_sharpe": 0.258,
+   "deflated_sharpe": 0.256,
    "gate": true
   },
   "blend(carry=7,hold=7,k=3,mom=14,w=0.5)": {
@@ -166,7 +166,7 @@
     2.01
    ],
    "post_daily_vol": 0.01633393914792292,
-   "deflated_sharpe": 0.117,
+   "deflated_sharpe": 0.116,
    "gate": false
   },
   "blend(carry=7,hold=1,k=0,mom=14,w=0.7)": {
@@ -208,7 +208,7 @@
     2.42
    ],
    "post_daily_vol": 0.011980767636787445,
-   "deflated_sharpe": 0.314,
+   "deflated_sharpe": 0.312,
    "gate": true
   },
   "blend(carry=7,hold=1,k=3,mom=14,w=0.7)": {
@@ -292,7 +292,7 @@
     2.26
    ],
    "post_daily_vol": 0.012310740226584172,
-   "deflated_sharpe": 0.21,
+   "deflated_sharpe": 0.209,
    "gate": true
   },
   "blend(carry=7,hold=7,k=3,mom=14,w=0.7)": {
@@ -334,7 +334,7 @@
     2.18
    ],
    "post_daily_vol": 0.016734160175730504,
-   "deflated_sharpe": 0.149,
+   "deflated_sharpe": 0.148,
    "gate": false
   },
   "carry(carry=3,hold=7,k=0)": {
@@ -374,7 +374,7 @@
     2.2
    ],
    "post_daily_vol": 0.009284002728802365,
-   "deflated_sharpe": 0.192,
+   "deflated_sharpe": 0.191,
    "gate": true
   },
   "carry(carry=3,hold=7,k=3)": {
@@ -414,7 +414,7 @@
     1.79
    ],
    "post_daily_vol": 0.014071828558555866,
-   "deflated_sharpe": 0.067,
+   "deflated_sharpe": 0.066,
    "gate": false
   },
   "carry(carry=7,hold=7,k=0)": {
@@ -454,7 +454,7 @@
     2.09
    ],
    "post_daily_vol": 0.00968370706040664,
-   "deflated_sharpe": 0.198,
+   "deflated_sharpe": 0.196,
    "gate": true
   },
   "carry(carry=7,hold=7,k=3)": {
@@ -494,7 +494,7 @@
     2.0
    ],
    "post_daily_vol": 0.012452197241973337,
-   "deflated_sharpe": 0.129,
+   "deflated_sharpe": 0.128,
    "gate": true
   },
   "carry(carry=14,hold=7,k=0)": {
@@ -534,7 +534,7 @@
     2.04
    ],
    "post_daily_vol": 0.009374824217693664,
-   "deflated_sharpe": 0.135,
+   "deflated_sharpe": 0.134,
    "gate": true
   },
   "carry(carry=14,hold=7,k=3)": {
@@ -574,7 +574,7 @@
     1.86
    ],
    "post_daily_vol": 0.01421415803059319,
-   "deflated_sharpe": 0.08,
+   "deflated_sharpe": 0.079,
    "gate": false
   },
   "xsmom(hold=7,k=0,mom=14)": {
@@ -614,7 +614,7 @@
     1.9
    ],
    "post_daily_vol": 0.012766274618938263,
-   "deflated_sharpe": 0.058,
+   "deflated_sharpe": 0.057,
    "gate": false
   },
   "xsmom(hold=7,k=0,mom=28)": {
@@ -814,7 +814,7 @@
     2.37
    ],
    "post_daily_vol": 0.010622504115963048,
-   "deflated_sharpe": 0.285,
+   "deflated_sharpe": 0.284,
    "gate": true
   },
   "blend(carry=7,gate=stable,hold=7,k=0,mom=14,w=0.5)": {
@@ -857,7 +857,7 @@
     2.4
    ],
    "post_daily_vol": 0.010967591462337882,
-   "deflated_sharpe": 0.318,
+   "deflated_sharpe": 0.317,
    "gate": true
   },
   "blend(carry=7,gate=premium,hold=7,k=0,mom=14,w=0.5)": {
@@ -900,7 +900,7 @@
     2.49
    ],
    "post_daily_vol": 0.008620997967760741,
-   "deflated_sharpe": 0.352,
+   "deflated_sharpe": 0.35,
    "gate": true
   },
   "blend(carry=7,gate=cot,hold=7,k=0,mom=14,w=0.5)": {
@@ -943,7 +943,7 @@
     2.3
    ],
    "post_daily_vol": 0.009129144209363144,
-   "deflated_sharpe": 0.295,
+   "deflated_sharpe": 0.293,
    "gate": true
   },
   "blend(carry=7,gate=gpr,hold=7,k=0,mom=14,w=0.5)": {
@@ -986,7 +986,7 @@
     2.31
    ],
    "post_daily_vol": 0.011228134344764582,
-   "deflated_sharpe": 0.27,
+   "deflated_sharpe": 0.269,
    "gate": true
   },
   "blend(carry=7,gate=fomc,hold=7,k=0,mom=14,w=0.5)": {
@@ -1029,7 +1029,7 @@
     2.2
    ],
    "post_daily_vol": 0.011246651527672772,
-   "deflated_sharpe": 0.206,
+   "deflated_sharpe": 0.204,
    "gate": true
   },
   "blend(carry=7,gate=risk_on,hold=7,k=0,mom=14,w=0.5)": {
@@ -1072,7 +1072,7 @@
     2.5
    ],
    "post_daily_vol": 0.010625454332750823,
-   "deflated_sharpe": 0.388,
+   "deflated_sharpe": 0.386,
    "gate": true
   },
   "blend(carry=7,gate=news_tone,hold=7,k=0,mom=14,w=0.5)": {
@@ -1115,7 +1115,7 @@
     2.23
    ],
    "post_daily_vol": 0.008460435387850728,
-   "deflated_sharpe": 0.219,
+   "deflated_sharpe": 0.218,
    "gate": true
   },
   "blend(carry=7,gate=geo_news,hold=7,k=0,mom=14,w=0.5)": {
@@ -1158,7 +1158,7 @@
     2.31
    ],
    "post_daily_vol": 0.01135345462110223,
-   "deflated_sharpe": 0.255,
+   "deflated_sharpe": 0.253,
    "gate": true
   },
   "blend(carry=7,gate=fng,hold=7,k=0,mom=14,w=0.5)": {
@@ -1201,7 +1201,7 @@
     2.3
    ],
    "post_daily_vol": 0.008721820823892891,
-   "deflated_sharpe": 0.266,
+   "deflated_sharpe": 0.264,
    "gate": true
   },
   "blend(carry=7,gate=nasdaq,hold=1,k=0,mom=14,w=0.7)": {
@@ -1244,7 +1244,7 @@
     2.56
    ],
    "post_daily_vol": 0.011396258832474995,
-   "deflated_sharpe": 0.391,
+   "deflated_sharpe": 0.389,
    "gate": true
   },
   "blend(carry=7,gate=stable,hold=1,k=0,mom=14,w=0.7)": {
@@ -1287,7 +1287,7 @@
     2.35
    ],
    "post_daily_vol": 0.011606364000997522,
-   "deflated_sharpe": 0.283,
+   "deflated_sharpe": 0.281,
    "gate": true
   },
   "blend(carry=7,gate=premium,hold=1,k=0,mom=14,w=0.7)": {
@@ -1330,7 +1330,7 @@
     2.38
    ],
    "post_daily_vol": 0.009521681417392297,
-   "deflated_sharpe": 0.278,
+   "deflated_sharpe": 0.276,
    "gate": true
   },
   "blend(carry=7,gate=cot,hold=1,k=0,mom=14,w=0.7)": {
@@ -1373,7 +1373,7 @@
     2.19
    ],
    "post_daily_vol": 0.009824525079448837,
-   "deflated_sharpe": 0.215,
+   "deflated_sharpe": 0.214,
    "gate": true
   },
   "blend(carry=7,gate=gpr,hold=1,k=0,mom=14,w=0.7)": {
@@ -1416,7 +1416,7 @@
     2.47
    ],
    "post_daily_vol": 0.011836783391253956,
-   "deflated_sharpe": 0.352,
+   "deflated_sharpe": 0.35,
    "gate": true
   },
   "blend(carry=7,gate=fomc,hold=1,k=0,mom=14,w=0.7)": {
@@ -1459,7 +1459,7 @@
     2.3
    ],
    "post_daily_vol": 0.01180092168631021,
-   "deflated_sharpe": 0.244,
+   "deflated_sharpe": 0.242,
    "gate": true
   },
   "blend(carry=7,gate=risk_on,hold=1,k=0,mom=14,w=0.7)": {
@@ -1502,7 +1502,7 @@
     2.49
    ],
    "post_daily_vol": 0.011443402193931834,
-   "deflated_sharpe": 0.347,
+   "deflated_sharpe": 0.345,
    "gate": true
   },
   "blend(carry=7,gate=news_tone,hold=1,k=0,mom=14,w=0.7)": {
@@ -1545,7 +1545,7 @@
     2.11
    ],
    "post_daily_vol": 0.00911821408937725,
-   "deflated_sharpe": 0.151,
+   "deflated_sharpe": 0.15,
    "gate": true
   },
   "blend(carry=7,gate=geo_news,hold=1,k=0,mom=14,w=0.7)": {
@@ -1588,7 +1588,7 @@
     2.42
    ],
    "post_daily_vol": 0.011979191020786567,
-   "deflated_sharpe": 0.308,
+   "deflated_sharpe": 0.306,
    "gate": true
   },
   "blend(carry=7,gate=fng,hold=1,k=0,mom=14,w=0.7)": {
@@ -1631,7 +1631,7 @@
     2.5
    ],
    "post_daily_vol": 0.009342384348373478,
-   "deflated_sharpe": 0.359,
+   "deflated_sharpe": 0.357,
    "gate": true
   },
   "trend(gate=nasdaq,hold=1,mom=14)": {
@@ -1789,7 +1789,7 @@
     1.65
    ],
    "post_daily_vol": 0.018805527869893587,
-   "deflated_sharpe": 0.035,
+   "deflated_sharpe": 0.034,
    "gate": false
   },
   "ml(hold=7,k=0,model=ridge)": {
@@ -1829,7 +1829,7 @@
     1.67
    ],
    "post_daily_vol": 0.011480199884120763,
-   "deflated_sharpe": 0.036,
+   "deflated_sharpe": 0.035,
    "gate": false
   },
   "ml(hold=7,k=0,model=gbm)": {
@@ -1990,7 +1990,7 @@
     2.31
    ],
    "post_daily_vol": 0.01136410677169504,
-   "deflated_sharpe": 0.258,
+   "deflated_sharpe": 0.256,
    "gate": true
   },
   "blend(carry=7,gate=claude_risk,hold=1,k=0,mom=14,w=0.7)": {
@@ -2033,7 +2033,7 @@
     2.42
    ],
    "post_daily_vol": 0.011980767636787445,
-   "deflated_sharpe": 0.314,
+   "deflated_sharpe": 0.312,
    "gate": true
   },
   "ts(hold=1,l=14,s=1,sig=spring)": {
@@ -2330,7 +2330,7 @@
     2.24
    ],
    "post_daily_vol": 0.010945036633487,
-   "deflated_sharpe": 0.262,
+   "deflated_sharpe": 0.26,
    "gate": true
   },
   "mix(a=vsurge,b=mom,hold=1,k=0,la=7,lb=14,sa=1,sb=1,w=0.5)": {
@@ -2422,7 +2422,7 @@
     1.61
    ],
    "post_daily_vol": 0.009312844605919295,
-   "deflated_sharpe": 0.03,
+   "deflated_sharpe": 0.029,
    "gate": false
   },
   "mix(a=vol,b=mom,hold=7,k=0,la=28,lb=14,sa=-1,sb=1,w=0.5)": {
@@ -2468,7 +2468,7 @@
     2.2
    ],
    "post_daily_vol": 0.013215165251885415,
-   "deflated_sharpe": 0.127,
+   "deflated_sharpe": 0.126,
    "gate": false
   },
   "mix(a=maxret,b=carry,hold=7,k=0,la=14,lb=7,sa=-1,sb=1,w=0.5)": {
@@ -2514,7 +2514,7 @@
     1.97
    ],
    "post_daily_vol": 0.010717360951212227,
-   "deflated_sharpe": 0.103,
+   "deflated_sharpe": 0.102,
    "gate": true
   },
   "blend(carry=10,gate=risk_on,hold=1,k=0,mom=14,w=0.7)": {
@@ -2557,7 +2557,7 @@
     2.55
    ],
    "post_daily_vol": 0.011686266021510473,
-   "deflated_sharpe": 0.396,
+   "deflated_sharpe": 0.394,
    "gate": true
   },
   "blend(carry=7,gate=premium,hold=5,k=0,mom=10,w=0.5)": {
@@ -2600,13 +2600,13 @@
     2.55
    ],
    "post_daily_vol": 0.008626263509127692,
-   "deflated_sharpe": 0.343,
+   "deflated_sharpe": 0.341,
    "gate": true
   }
  },
  "var_trials": 0.0008961606672074634,
  "sqrt365": 19.1049731745428,
- "n_trials": 370,
+ "n_trials": 376,
  "history": [
   "2020-01",
   "2026-12"
